@@ -10,9 +10,11 @@
 
 Golden Breeze 专为交易领域中专业 AI 智能体的协同作业而打造。用户可通过统一的控制台（Control Desk）全面治理各个智能体、分配任务并管理已连接交易账户的访问权限：涵盖从市场分析、决策制定、持仓管理与风险控制，到深度研究、策略工程、隔离验证以及版本化策略目录的完整流程。
 
-[**下载 Windows 版 (v0.21.1-alpha)**](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.21.1-alpha/GoldenBreeze-FirstInstall-0.21.1-alpha.exe) · [**网页展台 (英文)**](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [网页展台 (乌克兰文)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [网页展台 (俄文)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [版本发布 v0.21.1-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.21.1-alpha) · [状态与路线图（英文）](docs/en/roadmap.md) · [快速上手指南（英文）](docs/en/first-start.md) · [合作伙伴与赞助商](#合作伙伴与赞助商)
+[**下载 Windows 版 (v0.21.1-alpha)**](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.21.1-alpha/GoldenBreeze-FirstInstall-0.21.1-alpha.exe) · [**下载 macOS 版：Apple Silicon**](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.0-alpha/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-arm64.dmg) · [**Intel**](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.0-alpha/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-x64.dmg) · [**网页展台 (英文)**](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [网页展台 (乌克兰文)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [网页展台 (俄文)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [版本发布 v0.21.1-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.21.1-alpha) · [状态与路线图（英文）](docs/en/roadmap.md) · [快速上手指南（英文）](docs/en/first-start.md) · [合作伙伴与赞助商](#合作伙伴与赞助商)
 
 > **Alpha · v0.21.1-alpha（发布于 2026 年 11 月 26 日；展台快照截至 2026 年 11 月 26 日）。** Releases 中已发布首次安装包 `GoldenBreeze-FirstInstall-0.21.1-alpha.exe`（`stable` 通道，Windows x64）；其大小、SHA-256 及首次安装清单签名已与发布元数据核对。在 `0.13.0-alpha`–`0.16.0-alpha` 功能（策略目录、统一控制台、扩展的市场数据、基于历史的 Replay 信号检查、“关于”窗口与诊断报告）的基础上，`0.17` 系列版本新增：在对话中选择已连接的 CLI、API 及本地 Ollama AI 内核，带机器人运行日志的决策记忆分类，无需手动行为审查的 FTMO 准入，按需连接 MT5 并独立设置内核紧急停止的有序控制台，以及不再闪现窗口的后台 CLI 调用。v0.17.3 新增：在控制台显示已连接账户的余额和净值、打开提供商官方页面的“创建 API 密钥”按钮、API 提供商与 Ollama 的模型列表刷新，并修复了 Claude API 在对话和交易循环中的问题。v0.18 新增：多个智能体并行运行各自的交易循环并拥有独立的账户快照、按账户共享的风险控制、每个账户独立的后台 MT5 实例，以及固定显示的运行中智能体面板；完成此次更新后，如需回到 0.17.3 或更早版本，必须恢复更新前创建的备份。v0.18.1 修复了 FTMO 评估阶段与登录错误的识别、保护性跟踪期间普通停止的处理，以及策略检查数量和版本名称。v0.19 新增图形化控制台：来自 MT5 终端的实时 K 线图，叠加所应用策略的线条，标注策略信号、AI 内核决策与经纪商确认的成交，显示持仓线，并可按“策略 → 内核 → 经纪商”链路解读决策；另有“实时报价”“市场与时段背景”“事件流”卡片，以及面向工作会话的控制台布局。v0.19.1 修复绑定账户的智能体订单送达经纪商的问题，以及通过独立后台进程连接的账户的就绪检查与账户模式检查。v0.19.2 是不含新功能的修复版本：它让账户能力检查能够读取通过独立后台进程连接的账户，在重新连接后刷新账户类型检查与账户标签，在二次风险检查中计入佣金预留，在实时图表中显示用户自编策略的计算结果，并将“服务检查”和执行许可绑定到所选智能体。v0.20.0 是对用户而言不含新功能的版本：它修复聊天回答下的来源卡片（指向智能体实际读取的那部分知识库文档，搜索找到但智能体未打开的部分单独列出，此前保存的回答按保存时的样子显示），并且只包含模拟盘交易模拟器的服务端部分；程序中尚无模拟盘交易模式。v0.21.1 是 v0.21 内容的首次发布（已打标签的 v0.21.0-alpha 因构建检查未通过，从未向用户发布）；已有的“多时间框架确认突破”策略现在可在经纪商的黄金品种上运行（包括带经纪商后缀的名称，如 XAUUSD.a 或 XAUUSDm；周期 M5）；内置策略在安装后即可在 Studio 中看到；聊天中的主智能体读取平台数据（其读取的内容列在回答下方的“平台数据”卡片中），并且从不交易，也不选择、应用或启动策略或智能体；聊天界面已简化并带有“停止”按钮；新智能体草稿中预先选定了基础策略；聊天可在任意已连接内核上工作，具有更长的深度思考等待时间和具体的错误原因。Releases 中没有单独发布的 v0.19.0：0.18.1 之后的下一个面向用户的版本是 0.19.1。展台尚未发布 v0.21 的实时验收报告：下文所述安装、更新及 `FTMO-Demo` 检查属于此前的 v0.14.0-alpha 安装包（2026 年 11 月 12 日快照）；不声明已在 `Real` 账户上完成实盘交易验收。
+
+> macOS（Apple Silicon 与 Intel）已提供 **v0.22.0-alpha**；Windows 版 0.22.0-alpha 尚未发布，Windows 当前仍为 **v0.21.1-alpha**。
 
 ---
 
@@ -114,6 +116,46 @@ Get-FileHash .\GoldenBreeze-FirstInstall-0.21.1-alpha.exe -Algorithm SHA256
 - 该 `.exe` 二进制文件暂未签署付费 Windows **Authenticode** 证书，因此在首次安装时 Windows SmartScreen 可能会弹出手动确认提示（在核对 `SHA-256` 校验和无误后，点击*“更多信息” → “仍要运行”*）。
 - 首次安装完成后，`stable` 通道更新将通过 HTTPS 进行传输，更新时利用 **Ed25519** 加密清单签名进行安全校验，只需点击**“立即更新”**按钮即可完成升级，无需访问 GitHub。
 - 安装和启动应用程序绝不会自动开始交易或建仓：交易时段必须由用户在控制台显式手动启动。
+
+- Windows 版 0.22.0-alpha 尚未发布：Windows 当前仍为 v0.21.1-alpha，上文的链接、文件名和 `SHA-256` 不变。macOS 安装包在 v0.22.0-alpha 发布版中（见下方“下载 macOS 版”一节）。
+[查看详细安装与首次启动指南（英文，`docs/en/first-start.md`） →](docs/en/first-start.md)
+
+---
+
+## 下载 macOS 版（v0.22.0-alpha）
+
+发布版 **[Golden Breeze v0.22.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.0-alpha)** 是首个包含 macOS 安装包的版本（`stable` 通道，`alpha` 预发布）。该版本仅包含 macOS 安装包；Windows 版 0.22.0-alpha 尚未发布，Windows 当前仍为 v0.21.1-alpha（见上一节）。需要 macOS 14.0 或更高版本；应用名为 `Golden Breeze.app`。
+
+**如何确认处理器类型：** 苹果菜单 → “关于本机”——显示 Apple 芯片（M1 及更新）即为 Apple Silicon，显示 Intel 处理器即为 Intel。
+
+- **Apple Silicon（`mac-arm64`）:** [`GoldenBreeze-FirstInstall-0.22.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.0-alpha/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-arm64.dmg) (`614,197,096` 字节 / `585.7 MiB`)
+- **SHA-256 (`mac-arm64`):** `5482f7aaa363dc0b7567c3875ea30a5e4e1e1dbeb6d43e9c9f8cabec0995c879`
+- **校验和文件:** [`GoldenBreeze-FirstInstall-0.22.0-alpha-mac-arm64.dmg.sha256`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.0-alpha/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-arm64.dmg.sha256)
+
+- **Intel（`mac-x64`）:** [`GoldenBreeze-FirstInstall-0.22.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.0-alpha/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-x64.dmg) (`654,455,687` 字节 / `624.1 MiB`)
+- **SHA-256 (`mac-x64`):** `daa7e34f3a2bd0ffd14965594ade3cded4b89d196e2879bdfee2c6220cbe5440`
+- **校验和文件:** [`GoldenBreeze-FirstInstall-0.22.0-alpha-mac-x64.dmg.sha256`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.0-alpha/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-x64.dmg.sha256)
+
+打开镜像前，请在 macOS 终端中校验 `SHA-256`（使用您下载的文件名；结果必须与上方给出的值一致）：
+
+```bash
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-arm64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-x64.dmg
+```
+
+**在 macOS 上安装**
+
+1. 下载适合您平台的 `.dmg` 镜像并校验 `SHA-256`。镜像本身不带代码签名，因此其真实性仅由校验和确认。
+2. 打开镜像，将 `Golden Breeze.app` 复制到“应用程序”文件夹。
+3. **首次启动。** 应用使用项目自有的长期证书签名，没有 Apple Developer ID，也未经 Apple 公证，因此 macOS 不会自动打开它。请按 Apple 对“未识别开发者”应用的说明操作：先尝试打开应用并关闭警告，然后打开“系统设置” → “隐私与安全性”，在安全性部分点击 Golden Breeze 提示旁的“仍要打开”并确认。窗口的确切文字因 macOS 版本而异。
+4. 首次连接账户时，macOS 可能弹出系统访问请求——请允许。
+5. **用于交易**需要 MetaQuotes 的 macOS 版 MetaTrader 5（从 MetaQuotes 网站或您的经纪商网站获取；App Store 中的是手机版，不适用）：安装后启动一次并登录账户，之后 Golden Breeze 会自行准备自己的终端副本。Apple Silicon 的 Mac 还需要 Rosetta：`softwareupdate --install-rosetta`。
+
+**已验证的内容与不作承诺的内容**
+
+- **已实机验证：** 在一台 Mac（Apple Silicon，macOS 27）上完成安装、连接 FTMO 演示账户和一笔演示交易。
+- **仅在构建服务器上验证：** Intel 安装包已在 GitHub 构建服务器上构建并通过验收（安装、启动、重新安装）；尚未在真实的 Intel Mac 上实机验证。
+- **不承诺 macOS 自动更新。** 0.22.0-alpha 客户端会向更新服务器查询，但发布时尚未启用向其交付 macOS 安装包：请从本页面下载下一个版本。
 
 [查看详细安装与首次启动指南（英文，`docs/en/first-start.md`） →](docs/en/first-start.md)
 

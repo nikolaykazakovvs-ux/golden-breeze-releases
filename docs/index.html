@@ -22,10 +22,10 @@
     <div class="container access-banner__inner">
       <span class="access-banner__badge">
         <span class="access-banner__dot" aria-hidden="true"></span>
-        Мультиагентная торговая платформа · Windows x64 · Срез на 26 ноября 2026
+        Мультиагентная торговая платформа · Windows x64 · macOS · Срез на 26 ноября 2026
       </span>
       <span>
-        Актуальный выпуск: <strong>v0.21.1-alpha</strong> (Pre-release, FirstInstall, опубликован 26.11.2026) · <a href="#download">Скачать и проверить SHA-256</a>
+        Актуальный выпуск: <strong>v0.21.1-alpha</strong> (Pre-release, FirstInstall, опубликован 26.11.2026) · macOS: <strong>v0.22.0-alpha</strong> · <a href="#download">Скачать и проверить SHA-256</a>
       </span>
     </div>
   </div>
@@ -136,6 +136,18 @@
             </a>
             <a
               class="btn btn--secondary"
+              href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.0-alpha/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-arm64.dmg"
+            >
+              Скачать для macOS (Apple Silicon)
+            </a>
+            <a
+              class="btn btn--secondary"
+              href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.0-alpha/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-x64.dmg"
+            >
+              Скачать для macOS (Intel)
+            </a>
+            <a
+              class="btn btn--secondary"
               href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.21.1-alpha"
             >
               Выпуск v0.21.1-alpha (Alpha)
@@ -146,7 +158,7 @@
           </div>
 
           <p class="hero__note">
-            Предварительный выпуск <strong>v0.21.1-alpha</strong> (канал <code>stable</code>, Windows x64). Установщик включает собственное окружение и не запускает торговлю автоматически.
+            Предварительный выпуск <strong>v0.21.1-alpha</strong> (канал <code>stable</code>, Windows x64). Установщик включает собственное окружение и не запускает торговлю автоматически. Для macOS (Apple Silicon и Intel) доступен выпуск <strong>v0.22.0-alpha</strong>; для Windows версия 0.22.0-alpha не опубликована, актуален <strong>v0.21.1-alpha</strong>.
           </p>
         </div>
 
@@ -193,11 +205,36 @@
             Сверка SHA-256 подтверждает точное совпадение скачанных байтов с опубликованным файлом выпуска.
           </p>
 
+          <p class="release-card__meta">macOS · выпуск v0.22.0-alpha (только пакеты macOS)</p>
+
+          <div class="hash-box">
+            <div class="hash-box__header">
+              <span class="hash-box__label">SHA-256 файла GoldenBreeze-FirstInstall-0.22.0-alpha-mac-arm64.dmg (585,7 МиБ (614 197 096 Б))</span>
+              <button class="copy-btn" type="button" data-copy-target="hero-sha256-mac-arm64">
+                Копировать SHA-256
+              </button>
+            </div>
+            <code id="hero-sha256-mac-arm64" class="hash-box__code">5482f7aaa363dc0b7567c3875ea30a5e4e1e1dbeb6d43e9c9f8cabec0995c879</code>
+          </div>
+
+          <div class="hash-box">
+            <div class="hash-box__header">
+              <span class="hash-box__label">SHA-256 файла GoldenBreeze-FirstInstall-0.22.0-alpha-mac-x64.dmg (624,1 МиБ (654 455 687 Б))</span>
+              <button class="copy-btn" type="button" data-copy-target="hero-sha256-mac-x64">
+                Копировать SHA-256
+              </button>
+            </div>
+            <code id="hero-sha256-mac-x64" class="hash-box__code">daa7e34f3a2bd0ffd14965594ade3cded4b89d196e2879bdfee2c6220cbe5440</code>
+          </div>
+
+
           <div class="release-card__links">
             <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.21.1-alpha/GoldenBreeze-FirstInstall-0.21.1-alpha.exe.sha256">Файл .sha256</a>
             <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.21.1-alpha/build-manifest.json">build-manifest.json</a>
             <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.21.1-alpha/first-install.json">first-install.json</a>
             <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.21.1-alpha/first-install.json.sig">Подпись манифеста .sig</a>
+            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.0-alpha/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-arm64.dmg.sha256">.sha256 · mac-arm64</a>
+            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.0-alpha/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-x64.dmg.sha256">.sha256 · mac-x64</a>
             <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases">Все выпуски</a>
           </div>
         </aside>
@@ -760,7 +797,7 @@
               </p>
             </div>
             <p class="feature-card__boundary">
-              <strong>Статус и приёмка:</strong> v0.21.1-alpha опубликован; размер, SHA-256 и подпись манифеста первичной установки сверены с метаданными выпуска. Исторически для опубликованного установщика v0.14.0-alpha (stable) в облачном Windows-окружении подтверждены чистая установка, удаление и обновление 0.13 → 0.14 с сохранением данных; на локальном стенде Windows x64 на приёмочной сборке подтверждены обновление с сохранением сессии FTMO и возврат к рабочей сборке 0.14 по кнопке в окне восстановления при сбое тестового пакета (откат опубликованной сборки stable 0.14 → 0.13 отдельно не проверялся).
+              <strong>Статус и приёмка:</strong> v0.21.1-alpha опубликован; размер, SHA-256 и подпись манифеста первичной установки сверены с метаданными выпуска. Исторически для опубликованного установщика v0.14.0-alpha (stable) в облачном Windows-окружении подтверждены чистая установка, удаление и обновление 0.13 → 0.14 с сохранением данных; на локальном стенде Windows x64 на приёмочной сборке подтверждены обновление с сохранением сессии FTMO и возврат к рабочей сборке 0.14 по кнопке в окне восстановления при сбое тестового пакета (откат опубликованной сборки stable 0.14 → 0.13 отдельно не проверялся). Пакеты macOS (Apple Silicon и Intel) — в выпуске v0.22.0-alpha; для Windows версия 0.22.0-alpha не опубликована.
             </p>
           </article>
 
@@ -911,7 +948,7 @@
               <span class="matrix-item__col-label">Граница готовности и приёмки</span>
               <p class="matrix-item__text">
                 Для установщика <code>v0.21.1-alpha</code> сверены опубликованные размер, SHA-256 и подпись манифеста первичной установки; отдельные результаты проверок установки и обновления <code>v0.21</code> на витрине не заявляются. Исторически для опубликованного установщика <code>v0.14.0-alpha</code> (канал <code>stable</code>) в облачном окружении Windows подтверждены чистая установка, полное удаление NSIS и живое обновление <code>0.13.0-alpha → 0.14.0-alpha</code> по кнопке с сохранением базы данных, стратегий и настроек. На локальном стенде Windows x64 на выделенной приёмочной сборке той же ревизии кода подтверждены холодный старт, завершение без остаточных процессов, обновление <code>0.13 → 0.14</code> с сохранением сессии FTMO и возврат к рабочей сборке <code>0.14</code> по кнопке в окне восстановления при сбое тестового пакета обновления (откат опубликованной продуктовой сборки <code>0.14.0-alpha → 0.13.0-alpha</code> отдельно не проверялся).
-              </p>
+               Пакеты macOS (Apple Silicon и Intel) — в выпуске v0.22.0-alpha; для Windows версия 0.22.0-alpha не опубликована.</p>
             </div>
           </article>
 
@@ -1247,7 +1284,7 @@
     <section id="download" class="section" aria-labelledby="download-title">
       <div class="container">
         <div class="section__header">
-          <span class="section__eyebrow">Дистрибутив Windows x64 · Установка и обновления</span>
+          <span class="section__eyebrow">Дистрибутив Windows x64 · macOS · Установка и обновления</span>
           <h2 id="download-title" class="section__title">
             Скачать Golden Breeze и начать работу
           </h2>
@@ -1286,6 +1323,7 @@
             </div>
 
             <ul class="checklist" style="margin-bottom: 0;">
+              <li>Версия 0.22.0-alpha для Windows не опубликована: для Windows актуален выпуск v0.21.1-alpha, его ссылка, имя файла и <code>SHA-256</code> выше не меняются. Пакеты macOS — в выпуске v0.22.0-alpha (раздел «Скачать для macOS» ниже).</li>
               <li>
                 Эталонный SHA-256 для <code>v0.21.1-alpha</code>:<br>
                 <code>911dbea44aec8063fbcaf0fb3b49a2d730afbec32540d0af6d8cb6cf1177c615</code>
@@ -1320,6 +1358,54 @@
           </div>
         </div>
 
+        <div class="two-col-grid" id="download-macos">
+          <div class="panel-card panel-card--highlight">
+            <h3 class="panel-card__title">3. Скачать для macOS и сверить SHA-256</h3>
+            <p>Выпуск <strong><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.0-alpha">Golden Breeze v0.22.0-alpha</a></strong> — первый с пакетами для macOS (канал <code>stable</code>, предварительный <code>alpha</code>-выпуск). Он содержит только пакеты macOS; версия 0.22.0-alpha для Windows не опубликована, для Windows по-прежнему актуален выпуск v0.21.1-alpha (раздел выше). Требуется macOS 14.0 или новее; приложение называется <code>Golden Breeze.app</code>.</p>
+            <p><strong>Какой у вас процессор:</strong> меню Apple → «Об этом Mac» — если указан чип Apple (M1 и новее), вам нужен Apple Silicon, если указан процессор Intel — Intel.</p>
+            <ul class="checklist">
+              <li>
+                <strong>Apple Silicon (<code>mac-arm64</code>):</strong><br>
+                <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.0-alpha/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-arm64.dmg">GoldenBreeze-FirstInstall-0.22.0-alpha-mac-arm64.dmg</a> (<code>614 197 096</code> байт / <code>585,7 МиБ</code>) · <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.0-alpha/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-arm64.dmg.sha256">.sha256</a><br>
+                SHA-256: <code>5482f7aaa363dc0b7567c3875ea30a5e4e1e1dbeb6d43e9c9f8cabec0995c879</code>
+              </li>
+              <li>
+                <strong>Intel (<code>mac-x64</code>):</strong><br>
+                <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.0-alpha/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-x64.dmg">GoldenBreeze-FirstInstall-0.22.0-alpha-mac-x64.dmg</a> (<code>654 455 687</code> байт / <code>624,1 МиБ</code>) · <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.0-alpha/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-x64.dmg.sha256">.sha256</a><br>
+                SHA-256: <code>daa7e34f3a2bd0ffd14965594ade3cded4b89d196e2879bdfee2c6220cbe5440</code>
+              </li>
+            </ul>
+            <p>Сверка <code>SHA-256</code> в Терминале macOS перед открытием образа (подставьте имя скачанного файла; значение должно совпасть с указанным выше):</p>
+            <div class="cmd-block">
+              <div class="cmd-block__top">
+                <span>macOS Terminal — SHA-256</span>
+                <button class="copy-btn" type="button" data-copy-target="mac-verify-cmd">
+                  Копировать команду
+                </button>
+              </div>
+              <pre id="mac-verify-cmd">shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-arm64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-x64.dmg</pre>
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <h3 class="panel-card__title">4. Первый запуск на macOS и что проверено</h3>
+            <ul class="checklist">
+              <li>Скачайте образ <code>.dmg</code> своей платформы и сверьте <code>SHA-256</code>. Сам образ кодовой подписи не несёт, поэтому подлинность подтверждается только контрольной суммой.</li>
+              <li>Откройте образ и скопируйте <code>Golden Breeze.app</code> в папку «Программы».</li>
+              <li><strong>Первый запуск.</strong> Приложение подписано постоянным собственным сертификатом проекта, без Apple Developer ID и без нотарификации Apple, поэтому macOS не откроет его сама. Действуйте так, как Apple описывает запуск приложений от неустановленного разработчика: попробуйте открыть приложение и закройте предупреждение, затем откройте «Системные настройки» → «Конфиденциальность и безопасность», в разделе безопасности нажмите «Всё равно открыть» рядом с сообщением о Golden Breeze и подтвердите запуск. Точный текст окон зависит от версии macOS.</li>
+              <li>При первом подключении счёта macOS может показать системный запрос доступа — разрешите его.</li>
+              <li><strong>Для торговли</strong> нужен MetaTrader 5 для macOS от MetaQuotes (с сайта MetaQuotes или брокера; версия из App Store — мобильная и не подходит): установите его, один раз запустите и войдите в счёт — дальше Golden Breeze готовит собственные копии терминала сам. На Mac с Apple Silicon также нужна Rosetta: <code>softwareupdate --install-rosetta</code>.</li>
+            </ul>
+            <p><strong>Что проверено и чего не обещаем</strong></p>
+            <ul class="checklist" style="margin-bottom: 0;">
+              <li><strong>Проверено вживую</strong> на одном Mac (Apple Silicon, macOS 27): установка, подключение демо-счёта FTMO и одна демо-сделка.</li>
+              <li><strong>Только на сервере сборки:</strong> пакет Intel собран и принят на сервере сборки GitHub (установка, запуск, переустановка); на настоящем Mac с Intel вживую не проверялся.</li>
+              <li><strong>Автообновление на macOS не обещается.</strong> Клиент 0.22.0-alpha обращается к серверу обновлений, но доставка пакетов macOS на него на момент публикации не включена: следующую версию скачайте с этой страницы.</li>
+            </ul>
+          </div>
+        </div>
+
         <!-- Таблица опубликованных релизов -->
         <div class="table-wrap" role="region" aria-label="История опубликованных выпусков в репозитории" tabindex="0">
           <table class="releases-table">
@@ -1333,6 +1419,26 @@
               </tr>
             </thead>
             <tbody>
+              <tr>
+                <td>
+                  <strong>v0.22.0-alpha</strong><br>
+                  <span class="badge badge--released">Pre-release (macOS)</span>
+                </td>
+                <td>—</td>
+                <td>
+                  <code>GoldenBreeze-FirstInstall-0.22.0-alpha-mac-arm64.dmg</code><br>
+                  <code>GoldenBreeze-FirstInstall-0.22.0-alpha-mac-x64.dmg</code><br>
+                  Канал: <code>stable</code>
+                </td>
+                <td>
+                  Первый выпуск с пакетами для macOS: Apple Silicon (<code>mac-arm64</code>) и Intel (<code>mac-x64</code>); минимальная версия macOS — 14.0. Файлов Windows в этом выпуске нет: для Windows актуален <code>v0.21.1-alpha</code>. Установка, подключение демо-счёта FTMO и одна демо-сделка проверены вживую на одном Mac с Apple Silicon; пакет Intel принят только на сервере сборки GitHub, на настоящем Mac с Intel вживую не проверялся. Автообновление на macOS не обещается. Контрольные суммы SHA-256 — в блоке загрузки macOS выше.
+                </td>
+                <td>
+                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.0-alpha">Страница релиза</a><br>
+                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.0-alpha/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-arm64.dmg">Скачать .dmg (Apple Silicon)</a><br>
+                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.0-alpha/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-x64.dmg">Скачать .dmg (Intel)</a>
+                </td>
+              </tr>
               <tr>
                 <td>
                   <strong>v0.21.1-alpha</strong><br>
@@ -1752,7 +1858,7 @@
           </p>
           <p style="margin: 0; font-size: 0.82rem; color: var(--text-muted);">
             Опубликованный выпуск: <code>v0.21.1-alpha</code> (26.11.2026; размер, SHA-256 и подпись манифеста сверены 26.11.2026) · Срез витрины: 26.11.2026
-          </p>
+           · macOS: <code>v0.22.0-alpha</code></p>
         </div>
 
         <div>
@@ -1772,6 +1878,7 @@
           <div class="site-footer__title">Выпуски и обратная связь</div>
           <ul class="site-footer__links">
             <li><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.21.1-alpha">Выпуск v0.21.1-alpha (FirstInstall)</a></li>
+            <li><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.0-alpha">Выпуск v0.22.0-alpha (macOS)</a></li>
             <li><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases">Все выпуски (Releases)</a></li>
             <li><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues">Вопросы, баг-репорты и партнёрство (Issues)</a></li>
           </ul>

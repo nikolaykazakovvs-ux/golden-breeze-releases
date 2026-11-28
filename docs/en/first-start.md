@@ -4,6 +4,8 @@
 
 **Status as of November 26, 2026** (available release in the `stable` channel published on 26.11.2026; size, SHA-256, and first-install manifest signature checked on 26.11.2026). Pre-release **`v0.21.1-alpha`** is published in Releases (`stable` channel, standalone **`FirstInstall`** installer package for Windows 10/11 x64). Building on the `0.13.0-alpha`–`0.16.0-alpha` capabilities (strategy catalog, unified Control Desk, extended market data, the Replay signal check — not a backtest, the About window, and the diagnostic report), the `0.17` releases add a choice of connected CLI, API, and local Ollama AI cores in chat with a split "Core / Model / Thinking" menu, decision-memory categories with a bot activity log, FTMO admission without a manual behavior review, an ordered Control Desk with on-demand MT5 connection and a separate emergency core stop, and background CLI calls without flashing windows. `v0.17.3` adds the balance and equity display for the connected account in the Control Desk, a "Create API key" button that opens the provider's official page, model list refresh for API providers and Ollama, and a Claude API fix in chat and the trading cycle. `v0.18` adds parallel trading cycles of several agents with their own account snapshots, shared risk control per account, separate background MT5 instances per account, and a pinned panel of running agents; portfolio and capital management remain planned. v0.18.1 fixes: paid FTMO evaluation stages are recognised correctly when the program reads the FTMO account area, and the sign-in window tells a provider error page apart from a network outage; an ordinary Stop requested while an agent is starting is no longer lost and completes only after the agent confirms a clean exit without open positions; provider settings and diagnostics stay available while open positions are being protected; strategy cards show the actual number of passed checks and the exact version name. `v0.19` adds a graphical Control Desk: a live candle chart from the MT5 terminal with the applied strategy's lines, marks for strategy signals, AI core decisions and broker-confirmed trades, open-position lines, a "Strategy → Core → Broker" decision breakdown, and "Live Quote", "Market & Session Context", and "Event Feed" cards; the chart reads the instruments visible in the terminal's Market Watch. `v0.19.1` fixes delivery to the broker of orders from account-bound agents and the account-mode check on an account connected through its own background process. `v0.19.2` is a corrective release with no new capabilities: it makes the account capability check read an account connected through its own background process, refreshes the account-type check and label after a reconnection, counts the commission reserve in the repeated risk check, shows the calculation of a user-written strategy in the live chart, and ties "Service Checks" and the permission to execute to the selected agent. `v0.20.0` is a release with no new capabilities for the user: it fixes the source card under a chat answer (it points at the part of a library document the agent actually read, search hits the agent did not open are listed separately, and answers saved earlier are shown as stored) and contains only the server part of a paper-trading simulator; the program has no paper-trading mode yet. `v0.21.1` is the first publication of the v0.21 content (the tagged v0.21.0-alpha was never published to clients because its build check failed); the existing "Breakout with multi-timeframe confirmation" strategy now runs on the broker's gold symbol (including broker-suffixed names such as XAUUSD.a or XAUUSDm; timeframe M5); built-in strategies are listed in Studio right after installation; the main agent in chat reads platform data (what it read is listed in a "Platform data" card under the answer) and never trades or selects, applies or launches a strategy or agent; the chat layout is simplified with a Stop button; a base strategy is preselected in a new agent draft; chat works with any connected core, with longer thinking-time limits and concrete error reasons. There was no separate `v0.19.0` release for clients: after `0.18.1`, the next client release is `0.19.1`. No `v0.21` live acceptance report is published on the showcase; the install, update, and `FTMO-Demo` demo-trade checks of 12.11.2026 belong to the previous `v0.14.0-alpha` installer.
 
+> Release **v0.22.0-alpha** is available for macOS (Apple Silicon and Intel): the installation steps are in the section “Installing on macOS” below. Version 0.22.0-alpha for Windows is not published; **v0.21.1-alpha** remains current for Windows.
+
 [Repository Home (EN)](../../README.md) · [Головна сторінка (UA)](../../README.uk.md) · [Главная страница (RU)](../../README.ru.md) · [Web Showcase (EN)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [Вебвітрина (UA)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [Веб-витрина (RU)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [Release v0.21.1-alpha Page](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.21.1-alpha) · [Capabilities & Roadmap](./roadmap.md) · [Showcase Maintenance Policy (RU)](../CONTENT-MAINTENANCE.md)
 
 ## 1. Downloading & Verifying the FirstInstall Installer
@@ -25,6 +27,41 @@ Reference `SHA-256` value for `v0.21.1-alpha`:
    - As a result, Windows SmartScreen may display an unknown publisher warning on first launch. Once you have confirmed the `SHA-256` checksum matches, confirm launch manually: **"More info" → "Run anyway"**.
    - On Windows 11 systems with *Smart App Control* enforced, Windows does not provide a manual override for unsigned binaries — any decision to disable that OS mode rests solely with the user.
 
+### Installing on macOS (v0.22.0-alpha)
+
+Release **[Golden Breeze v0.22.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.0-alpha)** is the first with macOS packages (`stable` channel, an `alpha` pre-release). It carries macOS packages only; version 0.22.0-alpha for Windows is not published, and v0.21.1-alpha remains the current Windows release (section above). macOS 14.0 or later is required; the application is `Golden Breeze.app`.
+
+**Which processor you have:** Apple menu → “About This Mac” — an Apple chip (M1 or later) means Apple Silicon, an Intel processor means Intel.
+
+- **Apple Silicon (`mac-arm64`):** [`GoldenBreeze-FirstInstall-0.22.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.0-alpha/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-arm64.dmg) (`614,197,096` bytes / `585.7 MiB`)
+- **SHA-256 (`mac-arm64`):** `5482f7aaa363dc0b7567c3875ea30a5e4e1e1dbeb6d43e9c9f8cabec0995c879`
+- **Checksum file:** [`GoldenBreeze-FirstInstall-0.22.0-alpha-mac-arm64.dmg.sha256`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.0-alpha/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-arm64.dmg.sha256)
+
+- **Intel (`mac-x64`):** [`GoldenBreeze-FirstInstall-0.22.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.0-alpha/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-x64.dmg) (`654,455,687` bytes / `624.1 MiB`)
+- **SHA-256 (`mac-x64`):** `daa7e34f3a2bd0ffd14965594ade3cded4b89d196e2879bdfee2c6220cbe5440`
+- **Checksum file:** [`GoldenBreeze-FirstInstall-0.22.0-alpha-mac-x64.dmg.sha256`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.0-alpha/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-x64.dmg.sha256)
+
+Check the `SHA-256` in macOS Terminal before opening the image (use the name of the file you downloaded; the value must match the one above):
+
+```bash
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-arm64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-x64.dmg
+```
+
+**Installing on macOS**
+
+1. Download the `.dmg` image for your platform and check its `SHA-256`. The image itself carries no code signature, so its authenticity is confirmed by the checksum alone.
+2. Open the image and copy `Golden Breeze.app` to the Applications folder.
+3. **First launch.** The application is signed with the project's own permanent certificate, without an Apple Developer ID and without Apple notarization, so macOS will not open it by itself. Follow the steps Apple describes for apps from an unidentified developer: try to open the app and dismiss the warning, then open System Settings → Privacy & Security, click “Open Anyway” next to the message about Golden Breeze in the security section and confirm. The exact wording of the windows depends on the macOS version.
+4. When you first connect an account, macOS may show a system access prompt — allow it.
+5. **For trading** you need MetaTrader 5 for macOS from MetaQuotes (from the MetaQuotes or your broker's website; the App Store version is the mobile one and does not fit): install it, start it once and sign in to your account — Golden Breeze then prepares its own terminal copies by itself. On an Apple Silicon Mac Rosetta is also required: `softwareupdate --install-rosetta`.
+
+**What is verified and what is not promised**
+
+- **Verified live** on one Mac (Apple Silicon, macOS 27): installation, connecting an FTMO demo account and one demo trade.
+- **Build server only:** the Intel package was built and accepted on the GitHub build server (install, launch, reinstall); it has not been verified live on a real Intel Mac.
+- **Automatic update on macOS is not promised.** The 0.22.0-alpha client asks the update server, but delivery of macOS packages to it is not enabled at the time of publication: download the next version from this page.
+
 ## 2. Preparing Your Workspace
 
 - **Bundled Runtime:** the `FirstInstall` package includes its own runtime environment and does not require a separate installation of Python, Node.js, or Git.
@@ -44,6 +81,7 @@ Reference `SHA-256` value for `v0.21.1-alpha`:
 3. A regular restart runs seamlessly, without intermediate service windows; a service window appears only for locked files, a long check, a rollback, or an error. If the agent core is active or an operation is in progress, the application waits for a safe completion point. If an external process is holding the application folder open, the update window displays the process name and resumes once the folder is released.
 4. User agent profiles, connected accounts, and visible chat history are preserved. If an update fails, the application rolls back to the previous version and generates a short anonymized technical report (free of user-identifying paths, account numbers, keys, or database contents). If the application fails at startup or during an update, the service window offers a one-button anonymized diagnostic report (it is also available later in the **"About"** window) and returns a `#GB-XXXXXX` reference code to quote in your report; if there is no connection, the report is saved to a file. Personal paths, user names, keys, passwords, and account numbers are hidden automatically.
 5. **Data compatibility since `v0.18.0-alpha`:** the update converts the application's local data to a new format. After it, versions `0.17.3-alpha` and earlier cannot open this data. To return to such a version, restore the backup made before the update via the recovery window; do not copy data between versions manually.
+- Automatic update on macOS is not promised: the 0.22.0-alpha client asks the update server, but delivery of macOS packages to it is not enabled at the time of publication — download the next version from the release page.
 
 ## 4. Feedback
 
