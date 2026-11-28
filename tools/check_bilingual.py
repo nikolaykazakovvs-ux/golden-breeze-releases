@@ -4,17 +4,24 @@ Extracts and compares actual release facts and link targets across trilingual
 docs sets (RU vs UK vs EN) and all active README language versions:
   - Six required README editions: EN, UK, RU, ES, PT-BR, ZH-CN
   - Three required docs locales: RU (docs/), UK (docs/uk/), EN (docs/en/)
-  - FirstInstall versions and download links
+  - FirstInstall versions and download links per platform (Windows .exe,
+    macOS .dmg for mac-arm64 / mac-x64); a release may carry any subset
   - Release tag URLs
-  - SHA-256 installer checksums (cross-locale parity & intra-file consistency)
+  - SHA-256 installer checksums (cross-locale parity; exactly one per
+    platform that has a download link in the same file, tied to the platform by
+    the nearest preceding installer name; a SHA-256 with no installer name
+    before it is an error)
   - Installer byte sizes (normalized digits, supporting local notations and '字节')
   - Language switcher mutual links and active language highlighting
   - HTML data-status counts, DOM IDs, lang / hreflang / canonical tags
-  - Compact release label dynamically matching the active release tag and alpha status
+  - Compact release label matching the version of the platform it refers to
+    (data-platform on the label anchor, else the platform of the first download
+    link; the version is that platform's first download link, the anchor tag must agree) and alpha status
   - Relative links and anchor validity
   - Prohibition of '/releases/latest' in link targets
 
 Usage: python tools/check_bilingual.py [repo_root]
+       python tools/check_bilingual.py --self-test   (rules checked on examples)
 Exit 0 = no errors. Prints ERROR/WARN lines and summary.
 """
 import re
@@ -23,7 +30,9 @@ import pathlib
 import unicodedata
 from urllib.parse import urlsplit, unquote
 
-ROOT = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
+SELF_TEST = "--self-test" in sys.argv[1:]
+_args = [a for a in sys.argv[1:] if a != "--self-test"]
+ROOT = pathlib.Path(_args[0] if _args else ".").resolve()
 
 README_LANGS = [
     ("README.md", "English"),
@@ -108,8 +117,136 @@ def extract_shas(t):
     return [h.lower() for h in re.findall(r"\b[a-fA-F0-9]{64}\b", t)]
 
 
+PLATFORM_ORDER = ("win-x64", "mac-arm64", "mac-x64")
+INSTALLER_RE = re.compile(
+    r"GoldenBreeze-FirstInstall-(?P<v>[0-9a-zA-Z.]+(?:-[0-9a-zA-Z.]+)*?)"
+    r"(?:-(?P<mac>mac-arm64|mac-x64)\.dmg|\.exe)"
+)
+DOWNLOAD_RE = re.compile(
+    r"releases/download/v?(?P<tag>[^/\s\"'<>)]+)/" + INSTALLER_RE.pattern
+)
+
+
 def extract_first_install_versions(t):
-    return re.findall(r"GoldenBreeze-FirstInstall-([0-9a-zA-Z.-]+)\.exe", t)
+    return [m.group("v") for m in INSTALLER_RE.finditer(t)]
+
+
+def platform_versions(t):
+    """platform -> set of versions named by installer file names (.exe / .dmg)."""
+    out = {}
+    for m in INSTALLER_RE.finditer(t):
+        out.setdefault(m.group("mac") or "win-x64", set()).add(m.group("v"))
+    return out
+
+
+DMG_TOKEN_RE = re.compile(r"GoldenBreeze-FirstInstall-[0-9A-Za-z._-]*\.dmg(?![0-9A-Za-z_-])")
+
+
+def download_platforms(t):
+    """Platforms that have at least one download link (releases/download/...)."""
+    return {m.group("mac") or "win-x64" for m in DOWNLOAD_RE.finditer(t)}
+
+
+def current_versions(t):
+    """platform -> version of the FIRST download link of that platform in document order."""
+    out = {}
+    for m in DOWNLOAD_RE.finditer(t):
+        out.setdefault(m.group("mac") or "win-x64", m.group("v"))
+    return out
+
+
+def sha_map(t):
+    """(platform -> set of SHA-256, set of SHA-256 not tied to any installer name).
+
+    A checksum belongs to the platform of the nearest installer file name
+    (.exe / .dmg, also inside a .sha256 link) that precedes it in the text.
+    """
+    marks = [(m.start(), m.group("mac") or "win-x64") for m in INSTALLER_RE.finditer(t)]
+    by, orphan = {}, set()
+    for m in re.finditer(r"\b[a-fA-F0-9]{64}\b", t):
+        prev = [pl for pos, pl in marks if pos < m.start()]
+        if prev:
+            by.setdefault(prev[-1], set()).add(m.group(0).lower())
+        else:
+            orphan.add(m.group(0).lower())
+    return by, orphan
+
+
+def facts_errors(name, t, html=False):
+    """Intra-file rules for installer facts. Returns a list of error strings."""
+    errs = []
+    pv = platform_versions(t)
+    dl = download_platforms(t)
+    by, orphan = sha_map(t)
+    for plat in sorted(dl):
+        n = len(by.get(plat, ()))
+        if n == 0:
+            errs.append(f"{name}: missing SHA-256 checksum for {plat} (it has a download link)")
+        elif n > 1:
+            errs.append(f"{name}: extra SHA-256 checksum: {n} distinct values for {plat}: {sorted(by[plat])}")
+    for plat in sorted(set(by) - dl):  # file names mentioned without a link: at most one SHA
+        if len(by[plat]) > 1:
+            errs.append(f"{name}: extra SHA-256 checksum: {len(by[plat])} distinct values for {plat}: {sorted(by[plat])}")
+    if orphan:
+        errs.append(f"{name}: SHA-256 checksum not tied to any installer name: {sorted(orphan)}")
+    owners = {}
+    for plat, vals in by.items():
+        for v in vals:
+            owners.setdefault(v, set()).add(plat)
+    for v, plats in sorted(owners.items()):
+        if len(plats) > 1:
+            errs.append(f"{name}: the same SHA-256 {v} is given for several platforms {sorted(plats)}")
+    for tok in DMG_TOKEN_RE.findall(t):
+        if not INSTALLER_RE.fullmatch(tok):
+            errs.append(f"{name}: unknown macOS platform in installer name {tok}")
+    if not html:
+        for plat, vers in pv.items():
+            if len(vers) > 1:
+                errs.append(f"{name}: multiple conflicting FirstInstall versions for {plat}: {vers}")
+    for m in DOWNLOAD_RE.finditer(t):
+        if m.group("tag") != m.group("v"):
+            errs.append(
+                f"{name}: download link tag v{m.group('tag')} does not match file version {m.group('v')}"
+            )
+    return errs
+
+
+def parity_errors(ref_name, ref_t, name, t, html_exempt=False):
+    """Cross-file parity of platforms, versions and checksums (platform -> SHA)."""
+    errs = []
+    a, b = platform_versions(ref_t), platform_versions(t)
+    if set(a) != set(b):
+        errs.append(f"Platform set mismatch between {ref_name} ({sorted(a)}) and {name} ({sorted(b)})")
+    for plat in sorted(set(a) & set(b)):
+        if a[plat] != b[plat]:
+            errs.append(
+                f"FirstInstall versions mismatch for {plat} between {ref_name} ({a[plat]}) and {name} ({b[plat]})"
+            )
+    sa, sb = sha_map(ref_t)[0], sha_map(t)[0]
+    if sa != sb:
+        errs.append(f"SHA-256 per platform mismatch between {ref_name} ({sa}) and {name} ({sb})")
+    return errs
+
+
+def readme_page_errors(r_name, r_t, p_name, p_t):
+    """README vs showcase page: same platforms, same current version and SHA per platform."""
+    errs = []
+    a, b = current_versions(r_t), current_versions(p_t)
+    if set(a) != set(b):
+        errs.append(f"Download platform set mismatch between {r_name} ({sorted(a)}) and {p_name} ({sorted(b)})")
+    for plat in sorted(set(a) & set(b)):
+        if a[plat] != b[plat]:
+            errs.append(f"Current {plat} version mismatch between {r_name} ({a[plat]}) and {p_name} ({b[plat]})")
+    sa, sb = sha_map(r_t)[0], sha_map(p_t)[0]
+    for plat in sorted(set(sa) - set(b)):
+        errs.append(f"{r_name} gives a SHA-256 for {plat}, which {p_name} does not offer for download")
+    for plat in sorted(set(a) & set(b)):
+        if sa.get(plat) != sb.get(plat):
+            errs.append(
+                f"SHA-256 mismatch for {plat} between {r_name} ({sorted(sa.get(plat, []))}) "
+                f"and {p_name} ({sorted(sb.get(plat, []))})"
+            )
+    return errs
 
 
 def extract_release_tags(t):
@@ -128,27 +265,151 @@ def extract_byte_sizes(t):
     return cleaned
 
 
+LABEL_ANCHOR_RE = re.compile(
+    r"<a\b(?P<attrs>[^>]*)>(?:(?!</a>).)*?"
+    r'<span class="header-release-btn__short"[^>]*>(?P<label>[^<]+)</span>',
+    re.DOTALL,
+)
+
+
 def extract_compact_label(t):
     m = re.search(r'<span class="header-release-btn__short"[^>]*>([^<]+)</span>', t)
     return m.group(1).strip() if m else None
 
 
-def extract_active_release(t, fi_versions, release_tags):
-    # Primary download link in hero / top CTA
-    m = re.search(
-        r'releases/download/v?([^/]+)/GoldenBreeze-FirstInstall-([0-9a-zA-Z.-]+)\.exe',
-        t,
-        re.IGNORECASE,
-    )
-    if m:
-        return m.group(1)
-    if fi_versions:
-        # In single-release docs or sorted versions
-        return fi_versions[0]
-    if release_tags:
-        return release_tags[0]
-    return None
+def label_data_platform(t):
+    m = LABEL_ANCHOR_RE.search(t)
+    dp = re.search(r'data-platform="([^"]+)"', m.group("attrs")) if m else None
+    return dp.group(1) if dp else None
 
+
+def label_reference(t):
+    """Version the compact label must match: (version, description) or (None, error).
+
+    Platform: data-platform on the label anchor, else the platform of the first
+    download link in the document. Version: that platform's first download link.
+    A release tag in the label anchor must agree with that version.
+    """
+    cur = current_versions(t)
+    m = LABEL_ANCHOR_RE.search(t)
+    attrs = m.group("attrs") if m else ""
+    dp = re.search(r'data-platform="([^"]+)"', attrs)
+    tag = re.search(r'releases/tag/v?([0-9a-zA-Z.-]+)', attrs)
+    if dp:
+        plat = dp.group(1)
+        if plat not in PLATFORM_ORDER:
+            return None, f"unknown data-platform {plat!r} on the release label"
+        if plat not in cur:
+            return None, f"release label is for {plat} but the page has no {plat} download link"
+    elif cur:
+        first = DOWNLOAD_RE.search(t)
+        plat = first.group("mac") or "win-x64"
+    else:
+        if tag:
+            return tag.group(1), "the label link tag"
+        fallback = extract_release_tags(t)
+        return (fallback[0], "first release tag") if fallback else (None, None)
+    ver = cur[plat]
+    if tag and tag.group(1) != ver:
+        return None, f"label link tag v{tag.group(1)} differs from the {plat} download version {ver}"
+    return ver, plat
+
+
+def label_errors(label, t):
+    errs = []
+    ver, why = label_reference(t)
+    if ver is None:
+        return [why] if why else errs
+    m_ver = re.match(r"^v?(\d+\.\d+)", ver)
+    if m_ver and not label.startswith(f"v{m_ver.group(1)}"):
+        errs.append(
+            f"Compact label '{label}' does not match release prefix 'v{m_ver.group(1)}' (version {ver}, from {why})"
+        )
+    if "alpha" in ver.lower() and "alpha" not in label.lower():
+        errs.append(f"Compact label '{label}' lost alpha designation for prerelease {ver} ({why})")
+    return errs
+
+
+def self_test():
+    sha = lambda c: " " + c * 64 + " "
+    def dl(tag, name):
+        return f'<a href="https://x/releases/download/v{tag}/{name}">d</a>'
+    win = lambda v: dl(v, f"GoldenBreeze-FirstInstall-{v}.exe")
+    arm = lambda v: dl(v, f"GoldenBreeze-FirstInstall-{v}-mac-arm64.dmg")
+    x64 = lambda v: dl(v, f"GoldenBreeze-FirstInstall-{v}-mac-x64.dmg")
+    lbl = lambda attrs, text: (
+        f'<a {attrs}><span class="header-release-btn__full">f</span>'
+        f'<span class="header-release-btn__short">{text}</span></a>'
+    )
+    fails = []
+    def expect(name, errs, want_errors):
+        if bool(errs) != want_errors:
+            fails.append(f"{name}: errors={errs}")
+    V, M = "0.21.1-alpha", "0.22.0-alpha"
+    A, B, C = "a", "b", "c"
+    W = lambda v, c: win(v) + sha(c)       # Windows download + its checksum
+    AR = lambda v, c: arm(v) + sha(c)
+    X6 = lambda v, c: x64(v) + sha(c)
+    OK, BAD = False, True
+    expect("windows-only", facts_errors("w", W(V, A)), OK)
+    expect("macos-only", facts_errors("m", AR(M, A) + X6(M, B)), OK)
+    expect("macos-arm64-only", facts_errors("m1", AR(M, A)), OK)
+    expect("three platforms", facts_errors("all", W(V, A) + AR(M, B) + X6(M, C)), OK)
+    expect("extra checksum", facts_errors("x", W(V, A) + sha(B)), BAD)
+    expect("extra checksum on mac-only", facts_errors("x2", AR(M, A) + sha(B)), BAD)
+    expect("N1 SHA before the first installer name plus the platform's SHA", facts_errors("n1", sha(B) + W(V, A)), BAD)
+    expect("N1b lone SHA with no installer name", facts_errors("n1b", sha(B)), BAD)
+    expect("N1c orphan next to a full macOS block", facts_errors("n1c", sha(C) + AR(M, A) + X6(M, B)), BAD)
+    expect("M2 x64 checksum missing", facts_errors("m2", AR(M, A) + x64(M)), BAD)
+    expect("M2c same checksum for two platforms", facts_errors("m2c", AR(M, A) + X6(M, A)), BAD)
+    expect("M2d macos without any checksum", facts_errors("m2d", arm(M) + x64(M)), BAD)
+    expect("M5 arm64 and x64 checksums swapped in parity",
+           parity_errors("a", AR(M, A) + X6(M, B), "b", AR(M, B) + X6(M, A)), BAD)
+    expect("W11 .dmg name in text does not lift the Windows limit",
+           facts_errors("w11", " GoldenBreeze-FirstInstall-0.22.0-alpha-mac-arm64.dmg " + W(V, A) + sha(B)), BAD)
+    expect("M10 unknown macOS platform", facts_errors("m10", AR(V, A) + " GoldenBreeze-FirstInstall-0.22.0-alpha-mac-universal.dmg"), BAD)
+    expect("M11 .dmg without platform", facts_errors("m11", W(V, A) + " GoldenBreeze-FirstInstall-0.22.0-alpha.dmg"), BAD)
+    expect("tag differs from file version", facts_errors("t", dl(M, f"GoldenBreeze-FirstInstall-{V}.exe") + sha(A)), BAD)
+    expect("two versions of one platform", facts_errors("v", W(V, A) + win("0.20.0-alpha")), BAD)
+    expect("different versions across platforms", facts_errors("d", W(V, A) + AR(M, B)), OK)
+    expect("parity ok", parity_errors("a", W(V, A), "b", W(V, A)), OK)
+    expect("parity version differs", parity_errors("a", W(V, A), "b", W("0.20.0-alpha", A)), BAD)
+    expect("parity platform missing", parity_errors("a", win(V) + arm(M), "b", win(V)), BAD)
+    expect("parity checksum differs", parity_errors("a", AR(M, A), "b", AR(M, B)), BAD)
+    # README vs page (M3, M3b)
+    expect("readme-page ok", readme_page_errors("r", W(V, A) + AR(M, B), "p", W(V, A) + AR(M, B)), OK)
+    expect("M3 readme-page version differs", readme_page_errors("r", W(V, A), "p", W(M, A)), BAD)
+    expect("M3b readme-page checksum differs", readme_page_errors("r", W(V, A), "p", W(V, B)), BAD)
+    expect("readme-page platform set differs", readme_page_errors("r", W(V, A) + AR(M, B), "p", W(V, A)), BAD)
+    expect("readme SHA for a platform without a download link on the page",
+           readme_page_errors("r", W(V, A) + " GoldenBreeze-FirstInstall-0.22.0-alpha-mac-arm64.dmg " + sha(B), "p", W(V, A)), BAD)
+    expect("page history does not hide the current version",
+           readme_page_errors("r", W(V, A), "p", W(V, A) + win("0.20.0-alpha")), OK)
+    tag = lambda v: f'class="header-release-btn" href="https://x/releases/tag/v{v}"'
+    expect("label windows", label_errors("v0.21-alpha", lbl(tag(V), "v0.21-alpha") + win(V)), OK)
+    expect("label macos-only", label_errors("v0.22-alpha", lbl(tag(M), "v0.22-alpha") + arm(M)), OK)
+    expect("label stale vs link tag", label_errors("v0.21-alpha", lbl(tag(M), "v0.21-alpha") + arm(M) + win(V)), BAD)
+    expect("W6 label and its tag stale, downloads newer",
+           label_errors("v0.21-alpha", lbl(tag(V), "v0.21-alpha") + win("0.22.0-alpha")), BAD)
+    expect("W6b label stale, no tag, downloads newer",
+           label_errors("v0.21-alpha", lbl("", "v0.21-alpha") + win("0.22.0-alpha")), BAD)
+    expect("W9 label to /releases uses first download, not the oldest in history",
+           label_errors("v0.21-alpha", lbl('href="https://x/releases"', "v0.21-alpha") + win(V) + win("0.11.0-alpha")), OK)
+    expect("label by data-platform", label_errors("v0.22-alpha", lbl('data-platform="mac-arm64"', "v0.22-alpha") + win(V) + arm(M)), OK)
+    expect("label wrong data-platform", label_errors("v0.22-alpha", lbl('data-platform="win-x64"', "v0.22-alpha") + win(V) + arm(M)), BAD)
+    expect("label data-platform absent download", label_errors("v0.22-alpha", lbl('data-platform="mac-x64"', "v0.22-alpha") + arm(M)), BAD)
+    expect("label data-platform tag disagrees with that platform",
+           label_errors("v0.22-alpha", lbl(f'data-platform="mac-arm64" href="https://x/releases/tag/v{V}"', "v0.22-alpha") + arm(M)), BAD)
+    expect("label without platform picks first download", label_errors("v0.21-alpha", lbl("", "v0.21-alpha") + win(V) + arm(M)), OK)
+    expect("label lost alpha", label_errors("v0.22", lbl(tag(M), "v0.22") + arm(M)), BAD)
+    for f in fails:
+        print("SELF-TEST FAIL", f)
+    print(f"self-test: failures={len(fails)}")
+    return 1 if fails else 0
+
+
+if SELF_TEST:
+    sys.exit(self_test())
 
 all_docs = sorted(
     set(existing_readmes)
@@ -207,24 +468,13 @@ for p, my_lang in README_LANGS:
 if existing_readmes:
     ref_r = "README.md" if "README.md" in existing_readmes else existing_readmes[0]
     ref_t = text(ref_r)
-    ref_shas = set(extract_shas(ref_t))
-    ref_fi = set(extract_first_install_versions(ref_t))
     ref_tags = set(extract_release_tags(ref_t))
     ref_bytes = extract_byte_sizes(ref_t)
 
     for r in existing_readmes:
         tr = text(r)
-        r_shas = set(extract_shas(tr))
-        if len(r_shas) > 1:
-            errors.append(f"{r}: multiple conflicting SHA-256 checksums within file: {r_shas}")
-        if r_shas != ref_shas:
-            errors.append(f"SHA-256 mismatch between {r} ({r_shas}) and {ref_r} ({ref_shas})")
-
-        r_fi = set(extract_first_install_versions(tr))
-        if len(r_fi) > 1:
-            errors.append(f"{r}: multiple conflicting FirstInstall versions: {r_fi}")
-        if r_fi != ref_fi:
-            errors.append(f"FirstInstall versions mismatch between {r} ({r_fi}) and {ref_r} ({ref_fi})")
+        errors.extend(facts_errors(r, tr))
+        errors.extend(parity_errors(ref_r, ref_t, r, tr))
 
         r_tags = set(extract_release_tags(tr))
         if r_tags != ref_tags:
@@ -234,6 +484,12 @@ if existing_readmes:
         if r_bytes != ref_bytes:
             errors.append(f"Installer byte size mismatch between {r} ({r_bytes}) and {ref_r} ({ref_bytes})")
 
+# 3b. README vs showcase pages: same platforms, current version and SHA per platform
+if "README.md" in existing_readmes:
+    for page in DOC_TRIPLETS[0]:
+        if (ROOT / page).exists():
+            errors.extend(readme_page_errors("README.md", text("README.md"), page, text(page)))
+
 # 4. Dynamic fact parity and consistency across documentation triplets (RU vs UK vs EN)
 for ru, uk, en in DOC_TRIPLETS:
     if not ((ROOT / ru).exists() and (ROOT / uk).exists() and (ROOT / en).exists()):
@@ -241,29 +497,18 @@ for ru, uk, en in DOC_TRIPLETS:
     tr, tu, te = text(ru), text(uk), text(en)
     locales = [(ru, tr, "ru"), (uk, tu, "uk"), (en, te, "en")]
 
-    # --- SHA-256 Checksums ---
-    shas_ru = extract_shas(tr)
-    set_shas_ru = set(shas_ru)
+    # --- Installer facts per platform (versions, SHA-256) ---
     for loc_path, loc_text, _ in locales:
-        set_shas = set(extract_shas(loc_text))
-        if len(set_shas) > 1:
-            errors.append(f"{loc_path}: multiple conflicting SHA-256 checksums within file: {set_shas}")
-        if set_shas != set_shas_ru:
-            errors.append(f"SHA-256 mismatch between {ru} ({set_shas_ru}) and {loc_path} ({set_shas})")
+        errors.extend(facts_errors(loc_path, loc_text, html=loc_path.endswith(".html")))
+        if loc_path != ru:
+            errors.extend(parity_errors(ru, tr, loc_path, loc_text))
 
-    # --- FirstInstall Versions & Tags ---
+    # --- Release tags & sizes ---
     fi_ru = extract_first_install_versions(tr)
-    set_fi_ru = set(fi_ru)
     tags_ru = set(extract_release_tags(tr))
     bytes_ru = extract_byte_sizes(tr)
 
     for loc_path, loc_text, _ in locales:
-        set_fi = set(extract_first_install_versions(loc_text))
-        if not loc_path.endswith(".html") and len(set_fi) > 1:
-            errors.append(f"{loc_path}: multiple conflicting FirstInstall versions: {set_fi}")
-        if set_fi != set_fi_ru:
-            errors.append(f"FirstInstall versions mismatch between {ru} ({set_fi_ru}) and {loc_path} ({set_fi})")
-
         tags_loc = set(extract_release_tags(loc_text))
         if tags_loc != tags_ru:
             errors.append(f"Release tags mismatch between {ru} ({tags_ru}) and {loc_path} ({tags_loc})")
@@ -330,19 +575,12 @@ for ru, uk, en in DOC_TRIPLETS:
             if not (label_ru == label_uk == label_en):
                 errors.append(f"Compact release label differs: RU='{label_ru}' UK='{label_uk}' EN='{label_en}'")
 
-            active_ver = extract_active_release(tr, fi_ru, tags_ru)
-            if active_ver:
-                m_ver = re.match(r"^v?(\d+\.\d+)", active_ver)
-                if m_ver:
-                    expected_prefix = f"v{m_ver.group(1)}"
-                    if not label_ru.startswith(expected_prefix):
-                        errors.append(
-                            f"Compact label '{label_ru}' does not match active release prefix '{expected_prefix}' (active: {active_ver})"
-                        )
-                if "alpha" in active_ver.lower() and "alpha" not in label_ru.lower():
-                    errors.append(
-                        f"Compact label '{label_ru}' lost alpha designation for active prerelease {active_ver}"
-                    )
+            for loc_path, loc_text, _ in locales:
+                for msg in label_errors(extract_compact_label(loc_text), loc_text):
+                    errors.append(f"{loc_path}: {msg}")
+            dps = {loc_path: label_data_platform(loc_text) for loc_path, loc_text, _ in locales}
+            if len(set(dps.values())) > 1:
+                errors.append(f"Release label data-platform differs between locales: {dps}")
 
     # --- Cyrillic detection in English counterparts ---
     for i, line in enumerate(te.splitlines(), 1):
