@@ -102,7 +102,7 @@ The strategy catalog, launch-readiness panel, and unified Control Desk, describe
 
 ---
 
-## Download & Get Started (Windows x64)
+## Download & Get Started (Windows x64 & macOS)
 
 Current pre-release: **[Golden Breeze v0.22.3-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.3-alpha)** (for `alpha` pre-releases, use the direct tag link or the [Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases) page, because GitHub's `/releases/latest` endpoint excludes pre-releases).
 
@@ -129,7 +129,7 @@ Get-FileHash .\GoldenBreeze-FirstInstall-0.22.3-alpha.exe -Algorithm SHA256
 
 ## Download for macOS (v0.22.4-alpha)
 
-Release **[Golden Breeze v0.22.4-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.4-alpha)** carries the macOS packages (`stable` channel, an `alpha` pre-release); it has no Windows installer yet: Windows stays on v0.22.3-alpha. macOS 14.0 or later is required; the application is `Golden Breeze.app`.
+Release **[Golden Breeze v0.22.4-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.4-alpha)** carries the macOS packages (`stable` channel, an `alpha` pre-release); it has no Windows installer yet: Windows stays on v0.22.3-alpha. macOS 14.0 (Sonoma) or later is required; the application is `Golden Breeze.app`.
 
 **Which processor you have:** Apple menu → “About This Mac” — an Apple chip (M1 or later) means Apple Silicon, an Intel processor means Intel. **Minimum macOS version:** macOS 14.0 (Sonoma) or later — check it before downloading the `.dmg`. The application will not run on older macOS versions.
 
@@ -161,9 +161,9 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.4-alpha-mac-x64.dmg
 - **Verified live (v0.22.0-alpha)** on one Mac (Apple Silicon, macOS 27): installation, connecting an FTMO demo account and one demo trade.
 - **Verified live (Control Desk chart, v0.22.2 acceptance; not on v0.22.3-alpha or v0.22.4-alpha)** on an Apple Silicon Mac on the installed acceptance build: Control Desk chart candles before the Control Desk is opened (about 2 s after the account connects), 0.2 s after opening it, and straight away on returning after two minutes with no gaps; loss and restoration of the connection. A minimized window on the Mac was not checked.
 - **Verified live (v0.22.4-alpha, December 1, 2026)** on an Apple Silicon Mac, on the acceptance build of the same revision, with a demo account: installation and version; the account card itself showed that the terminal had closed 2.3 s after the account session ended; connecting with the card's button; service events in the log.
-- **Not verified live on a Mac:** the texts shown while a program update waits for a safe stop. **Did not pass:** the program naming the reason for a refused MetaTrader login — a known limitation of v0.22.4-alpha (see “Changes in v0.22.4”).
+- **Not verified live on a Mac:** the texts shown while a program update waits for a safe stop. **Did not pass:** the program naming the reason for a refused MetaTrader login — a known limitation of v0.22.4-alpha (see “Changes in v0.22.4 (macOS)”).
 - **Build servers:** the packages of v0.22.4-alpha were accepted on GitHub build servers for both architectures (clean installation, update from v0.22.3-alpha, data preservation).
-- **Build server only:** the Intel package was built and accepted on the GitHub build server (install, launch, reinstall); it has not been verified live on a real Intel Mac.
+- **Build server only (v0.22.0-alpha):** the Intel package was built and accepted on the GitHub build server (install, launch, reinstall); it has not been verified live on a real Intel Mac.
 - **An installed program on macOS updates itself.** Checked on GitHub build servers for both architectures: the published 0.22.3-alpha updated itself to 0.22.4-alpha with data preserved (earlier the published 0.22.2-alpha did the same, to 0.22.3-alpha, and the published 0.22.0-alpha, to 0.22.2-alpha). An update through the program has not yet been observed live on a user's Mac; if the program does not offer the update, download the package from this page.
 
 [Detailed Installation & First Start Guide (`docs/en/first-start.md`) →](docs/en/first-start.md)
@@ -174,7 +174,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.4-alpha-mac-x64.dmg
 
 We collaborate around concrete deliverables of the multi-agent trading platform:
 - **Trading Integrations & Market Data:** connectors to trading platforms (including the planned TradeLocker integration), broker and prop-firm integrations, and market data feeds;
-- **Independent Acceptance & Pilot Testing:** verifying trading agent workflows on Windows x64 systems, validating prop-firm risk rules, and evaluating Control Desk usability;
+- **Independent Acceptance & Pilot Testing:** verifying trading agent workflows on Windows x64 and macOS (Apple Silicon and Intel) systems, validating prop-firm risk rules, and evaluating Control Desk usability;
 - **Targeted Sponsorship of Roadmap Modules:** accelerating multi-agent portfolio coordination and risk control, new trading adapters, the Knowledge Library with specialized subagents, and in-chat strategy engineering;
 - **Educational & Methodological Materials:** documentation on configuring trading agents, risk governance, and market regime analysis.
 

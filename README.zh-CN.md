@@ -102,7 +102,7 @@ Golden Breeze 专为交易领域中专业 AI 智能体的协同作业而打造�
 
 ---
 
-## 下载与快速入门（Windows x64）
+## 下载与快速入门（Windows x64 与 macOS）
 
 当前预发布版本：**[Golden Breeze v0.22.3-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.3-alpha)**（对于 `alpha` 预发布版本，请使用直接标签链接或访问 [Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases) 页面，因为 GitHub 的 `/releases/latest` 接口不包含预发布版本）。
 
@@ -129,7 +129,7 @@ Get-FileHash .\GoldenBreeze-FirstInstall-0.22.3-alpha.exe -Algorithm SHA256
 
 ## 下载 macOS 版（v0.22.4-alpha）
 
-发布版 **[Golden Breeze v0.22.4-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.4-alpha)** 包含 macOS 安装包（`stable` 通道，`alpha` 预发布）；其中暂无 Windows 安装包：Windows 仍为 v0.22.3-alpha。需要 macOS 14.0 或更高版本；应用名为 `Golden Breeze.app`。
+发布版 **[Golden Breeze v0.22.4-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.4-alpha)** 包含 macOS 安装包（`stable` 通道，`alpha` 预发布）；其中暂无 Windows 安装包：Windows 仍为 v0.22.3-alpha。需要 macOS 14.0（Sonoma）或更高版本；应用名为 `Golden Breeze.app`。
 
 **如何确认处理器类型：** 苹果菜单 → “关于本机”——显示 Apple 芯片（M1 及更新）即为 Apple Silicon，显示 Intel 处理器即为 Intel。 **macOS 最低版本：** macOS 14.0（Sonoma）或更高版本；请在下载 `.dmg` 之前确认。在更早版本的 macOS 上程序无法运行。
 
@@ -163,7 +163,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.4-alpha-mac-x64.dmg
 - **已实机验证（v0.22.4-alpha，2026 年 12 月 1 日）：** 在 Apple Silicon Mac 上，使用同一修订版的验收构建和演示账户：安装与版本；账户会话结束 2.3 秒后，账户卡片自行显示终端已关闭；通过卡片按钮连接；日志中的服务事件。
 - **未在 Mac 上实机验证：** 程序更新等待安全停止期间显示的提示文字。**未通过：** 程序说明 MetaTrader 登录被拒绝的原因——v0.22.4-alpha 的已知限制（见“v0.22.4（macOS）的变化”）。
 - **构建服务器：** v0.22.4-alpha 安装包已在 GitHub 构建服务器上针对两种架构通过验收（全新安装、从 v0.22.3-alpha 更新、数据保留）。
-- **仅在构建服务器上验证：** Intel 安装包已在 GitHub 构建服务器上构建并通过验收（安装、启动、重新安装）；尚未在真实的 Intel Mac 上实机验证。
+- **仅在构建服务器上验证（v0.22.0-alpha）：** Intel 安装包已在 GitHub 构建服务器上构建并通过验收（安装、启动、重新安装）；尚未在真实的 Intel Mac 上实机验证。
 - **macOS 上已安装的程序会自行更新。** 已在 GitHub 构建服务器上针对两种架构验证：已发布的 0.22.3-alpha 自行更新到 0.22.4-alpha，数据得以保留（此前已发布的 0.22.2-alpha 也同样更新到了 0.22.3-alpha，0.22.0-alpha 更新到了 0.22.2-alpha）。用户 Mac 上通过程序更新尚未实机观察到；如果程序没有提示更新，请从本页面下载安装包。
 
 [查看详细安装与首次启动指南（英文，`docs/en/first-start.md`） →](docs/en/first-start.md)
@@ -174,7 +174,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.4-alpha-mac-x64.dmg
 
 我们围绕多智能体交易平台的具体交付成果开展合作：
 - **交易接入与市场数据：** 交易平台连接器（包括已规划的 TradeLocker 接入）、经纪商与自营交易公司接入以及市场行情数据源；
-- **独立验收与试点测试：** 在 Windows x64 系统上验证交易智能体工作流、校验自营公司风险规则并评估控制台易用性；
+- **独立验收与试点测试：** 在 Windows x64 与 macOS（Apple Silicon 和 Intel）系统上验证交易智能体工作流、校验自营公司风险规则并评估控制台易用性；
 - **路线图模块定向赞助：** 加速多智能体投资组合协调与风险控制、新型交易适配器、带有专用子智能体的知识库以及对话内策略工程模块的开发；
 - **教育与方法论资料：** 交易智能体配置、风险治理与市场状态分析指南。
 
