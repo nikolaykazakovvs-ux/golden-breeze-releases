@@ -9,6 +9,7 @@
 **多智能体交易平台：在用户治理与监管下，专业 AI 智能体跨越完整交易工作流协同作业——从市场分析、交易决策到订单执行、持仓管理及风险控制。**
 
 Golden Breeze 专为交易领域中专业 AI 智能体的协同作业而打造。用户可通过统一的控制台（Control Desk）全面治理各个智能体、分配任务并管理已连接交易账户的访问权限：涵盖从市场分析、决策制定、持仓管理与风险控制，到深度研究、策略工程、隔离验证以及版本化策略目录的完整流程。
+<p>macOS 安装包（Apple Silicon 和 Intel）需要 <strong>macOS 14.0（Sonoma）或更高版本</strong>；在更早版本的 macOS 上程序无法运行。</p>
 
 [**下载 Windows x64 版 (v0.22.3-alpha)**](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.3-alpha/GoldenBreeze-FirstInstall-0.22.3-alpha.exe) · [**下载 macOS 版：Apple Silicon**](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.3-alpha/GoldenBreeze-FirstInstall-0.22.3-alpha-mac-arm64.dmg) · [**Intel**](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.3-alpha/GoldenBreeze-FirstInstall-0.22.3-alpha-mac-x64.dmg) · [**网页展台 (英文)**](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [网页展台 (乌克兰文)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [网页展台 (俄文)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [版本发布 v0.22.3-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.3-alpha) · [状态与路线图（英文）](docs/en/roadmap.md) · [快速上手指南（英文）](docs/en/first-start.md) · [合作伙伴与赞助商](#合作伙伴与赞助商)
 
@@ -129,7 +130,7 @@ Get-FileHash .\GoldenBreeze-FirstInstall-0.22.3-alpha.exe -Algorithm SHA256
 
 发布版 **[Golden Breeze v0.22.3-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.3-alpha)** 在 Windows x64 安装包之外还包含 macOS 安装包（`stable` 通道，`alpha` 预发布）；Windows 与 macOS 版本相同。需要 macOS 14.0 或更高版本；应用名为 `Golden Breeze.app`。
 
-**如何确认处理器类型：** 苹果菜单 → “关于本机”——显示 Apple 芯片（M1 及更新）即为 Apple Silicon，显示 Intel 处理器即为 Intel。
+**如何确认处理器类型：** 苹果菜单 → “关于本机”——显示 Apple 芯片（M1 及更新）即为 Apple Silicon，显示 Intel 处理器即为 Intel。 **macOS 最低版本：** macOS 14.0（Sonoma）或更高版本；请在下载 `.dmg` 之前确认。在更早版本的 macOS 上程序无法运行。
 
 - **Apple Silicon（`mac-arm64`）:** [`GoldenBreeze-FirstInstall-0.22.3-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.3-alpha/GoldenBreeze-FirstInstall-0.22.3-alpha-mac-arm64.dmg) (`614,391,150` 字节 / `585.9 MiB`)
 - **SHA-256 (`mac-arm64`):** `a98f387748146af820db8117d7caf03c39e235355060688d3fa8951e70493b51`
