@@ -18,6 +18,8 @@ docs sets (RU vs UK vs EN) and all active README language versions:
     (data-platform on the label anchor, else the platform of the first download
     link; the version is that platform's first download link, the anchor tag must agree) and alpha status
   - Relative links and anchor validity
+  - Minimum macOS version note ('macOS 14.0 (Sonoma)') nearby and before (or inside)
+    every macOS .dmg download link across showcase HTML pages, READMEs and docs
   - Prohibition of '/releases/latest' in link targets
 
 Usage: python tools/check_bilingual.py [repo_root]
@@ -140,6 +142,42 @@ def platform_versions(t):
 
 
 DMG_TOKEN_RE = re.compile(r"GoldenBreeze-FirstInstall-[0-9A-Za-z._-]*\.dmg(?![0-9A-Za-z_-])")
+MACOS_MIN_RE = re.compile(r"macOS\s+14\.0\s*[\(\uff08]Sonoma[\)\uff09]")
+HTML_DMG_LINK_RE = re.compile(
+    r'<a\b[^>]*\bhref="[^"]*releases/download/[^"]*'
+    r'GoldenBreeze-FirstInstall-[^"]*-mac-(?:arm64|x64)\.dmg"[^>]*>(?P<inner>.*?)</a>',
+    re.DOTALL,
+)
+MD_DMG_LINK_RE = re.compile(
+    r'\[(?P<inner>[^\]]*)\]\([^)\s]*releases/download/[^)\s]*'
+    r'GoldenBreeze-FirstInstall-[^)\s]*-mac-(?:arm64|x64)\.dmg\)'
+)
+
+
+def macos_min_version_errors(name, t, html=False):
+    """Every macOS .dmg download link must have 'macOS 14.0 (Sonoma)' nearby before it (or inside the link)."""
+    errs = []
+    link_re = HTML_DMG_LINK_RE if html else MD_DMG_LINK_RE
+    for m in link_re.finditer(t):
+        if MACOS_MIN_RE.search(m.group("inner")):
+            continue
+        before = t[max(0, m.start() - 1000) : m.start()]
+        if html:
+            before = re.split(
+                r"(?i)</section>|<h[2-4]\b|</tr>|</table>|<div\b[^>]*panel-card",
+                before,
+            )[-1]
+            before = re.sub(r"(?is)<a\b[^>]*>.*?</a>", " ", before)
+        else:
+            before = re.split(r"(?m)^(?:#{1,6}\s|---\s*$)", before)[-1]
+            before = re.sub(r"\[[^\]]*\]\([^)\s]+\)", " ", before)
+            before = re.sub(r"(?is)<a\b[^>]*>.*?</a>", " ", before)
+        if not MACOS_MIN_RE.search(before):
+            line_no = t.count("\n", 0, m.start()) + 1
+            errs.append(
+                f"{name}:{line_no}: macOS .dmg download link missing nearby preceding minimum version note 'macOS 14.0 (Sonoma)'"
+            )
+    return errs
 
 
 def download_platforms(t):
@@ -402,6 +440,30 @@ def self_test():
            label_errors("v0.22-alpha", lbl(f'data-platform="mac-arm64" href="https://x/releases/tag/v{V}"', "v0.22-alpha") + arm(M)), BAD)
     expect("label without platform picks first download", label_errors("v0.21-alpha", lbl("", "v0.21-alpha") + win(V) + arm(M)), OK)
     expect("label lost alpha", label_errors("v0.22", lbl(tag(M), "v0.22") + arm(M)), BAD)
+    # macOS minimum version note next to / before every .dmg download link
+    arm_url = f"https://x/releases/download/v{M}/GoldenBreeze-FirstInstall-{M}-mac-arm64.dmg"
+    x64_url = f"https://x/releases/download/v{M}/GoldenBreeze-FirstInstall-{M}-mac-x64.dmg"
+    expect("mac-min html missing note", macos_min_version_errors("h1", f'<a href="{arm_url}">Download .dmg</a>', html=True), BAD)
+    expect("mac-min html note inside link", macos_min_version_errors("h2", f'<a href="{arm_url}">Download .dmg · macOS 14.0 (Sonoma) or later</a>', html=True), OK)
+    expect("mac-min html note in preceding paragraph",
+           macos_min_version_errors("h3", f'<p>Requires macOS 14.0 (Sonoma) or later.</p><ul><li><a href="{arm_url}">arm64</a></li><li><a href="{x64_url}">x64</a></li></ul>', html=True), OK)
+    expect("mac-min html note only after link",
+           macos_min_version_errors("h4", f'<a href="{arm_url}">Download .dmg</a><p>macOS 14.0 (Sonoma) or later</p>', html=True), BAD)
+    expect("mac-min html note does not leak from previous link",
+           macos_min_version_errors("h5", f'<a href="{arm_url}">arm64 · macOS 14.0 (Sonoma) or later</a><a href="{x64_url}">x64</a>', html=True), BAD)
+    expect("mac-min html note does not cross table row",
+           macos_min_version_errors("h6", f'<tr><td>macOS 14.0 (Sonoma) or later</td></tr><tr><td><a href="{arm_url}">arm64</a></td></tr>', html=True), BAD)
+    expect("mac-min html bare 14.0 without Sonoma",
+           macos_min_version_errors("h7", f'<p>macOS 14.0 or later</p><a href="{arm_url}">arm64</a>', html=True), BAD)
+    expect("mac-min md missing note", macos_min_version_errors("m1", f"[Download]({arm_url})", html=False), BAD)
+    expect("mac-min md note before links",
+           macos_min_version_errors("m2", f"<p>Requires macOS 14.0 (Sonoma) or later.</p>\n[arm64]({arm_url}) · [x64]({x64_url})", html=False), OK)
+    expect("mac-min md zh fullwidth parens",
+           macos_min_version_errors("m3", f"需要 macOS 14.0（Sonoma）或更高版本。\n- [arm64]({arm_url})", html=False), OK)
+    expect("mac-min md note only after link",
+           macos_min_version_errors("m4", f"[arm64]({arm_url})\nRequires macOS 14.0 (Sonoma) or later.", html=False), BAD)
+    expect("mac-min md note separated by heading",
+           macos_min_version_errors("m5", f"Requires macOS 14.0 (Sonoma) or later.\n## Downloads\n[arm64]({arm_url})", html=False), BAD)
     for f in fails:
         print("SELF-TEST FAIL", f)
     print(f"self-test: failures={len(fails)}")
@@ -474,6 +536,7 @@ if existing_readmes:
     for r in existing_readmes:
         tr = text(r)
         errors.extend(facts_errors(r, tr))
+        errors.extend(macos_min_version_errors(r, tr, html=False))
         errors.extend(parity_errors(ref_r, ref_t, r, tr))
 
         r_tags = set(extract_release_tags(tr))
@@ -500,6 +563,7 @@ for ru, uk, en in DOC_TRIPLETS:
     # --- Installer facts per platform (versions, SHA-256) ---
     for loc_path, loc_text, _ in locales:
         errors.extend(facts_errors(loc_path, loc_text, html=loc_path.endswith(".html")))
+        errors.extend(macos_min_version_errors(loc_path, loc_text, html=loc_path.endswith(".html")))
         if loc_path != ru:
             errors.extend(parity_errors(ru, tr, loc_path, loc_text))
 

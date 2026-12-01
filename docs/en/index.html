@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Golden Breeze — Multi-Agent Trading Platform</title>
-  <meta name="description" content="Golden Breeze is a multi-agent trading platform for Windows x64: collaborative work of specialized AI agents from market analysis and trading decisions to execution, position management, and risk control under user governance.">
+  <meta name="description" content="Golden Breeze is a multi-agent trading platform for Windows x64 and macOS (Apple Silicon and Intel): collaborative work of specialized AI agents from market analysis and trading decisions to execution, position management, and risk control under user governance.">
   <meta name="theme-color" content="#FAF6EC">
   <link rel="canonical" href="https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/">
   <link rel="alternate" hreflang="ru" href="https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/">
@@ -25,7 +25,7 @@
         Multi-Agent Trading Platform · Windows x64 · macOS · Snapshot as of December 1, 2026
       </span>
       <span>
-        Current releases: macOS — <strong>v0.22.4-alpha</strong> (published 01.12.2026), Windows — <strong>v0.22.3-alpha</strong> (published 30.11.2026) (Pre-release, FirstInstall) · <a href="#download">Download &amp; verify SHA-256</a>
+        Current releases: macOS — <strong>v0.22.4-alpha</strong> (published 01.12.2026), Windows — <strong>v0.22.3-alpha</strong> (published 30.11.2026) · Pre-release, FirstInstall · <a href="#download">Download &amp; verify SHA-256</a>
       </span>
     </div>
   </div>
@@ -37,7 +37,7 @@
         <span class="brand-logo__mark" aria-hidden="true">GB</span>
         <span class="brand-logo__text">
           Golden Breeze
-          <span class="brand-logo__meta">Multi-Agent Trading · Windows x64</span>
+          <span class="brand-logo__meta">Multi-Agent Trading · Windows &amp; macOS</span>
         </span>
       </a>
 
@@ -111,7 +111,7 @@
     <section id="top" class="hero" aria-labelledby="hero-title">
       <div class="container hero__grid">
         <div>
-          <div class="hero__eyebrow">Multi-Agent Trading Platform · Windows x64</div>
+          <div class="hero__eyebrow">Multi-Agent Trading Platform · Windows x64 &amp; macOS</div>
           <h1 id="hero-title" class="hero__title">
             Multi-Agent Trading Platform
           </h1>
@@ -181,7 +181,7 @@
           <div class="release-card__specs">
             <div class="spec-box">
               <span class="spec-box__label">Installer Package</span>
-              <span class="spec-box__value">FirstInstall (Windows x64)</span>
+              <span class="spec-box__value">FirstInstall (Windows x64; macOS: Apple Silicon and Intel)</span>
             </div>
             <div class="spec-box">
               <span class="spec-box__label">File Size</span>
@@ -707,7 +707,7 @@
             Core Modules of the Golden Breeze Platform
           </h2>
           <p class="section__subtitle">
-            A single Windows application unifies trading agent governance, account and risk rule connections, market study, position management, and strategy engineering tools.
+            A single application for Windows x64 and macOS (Apple Silicon and Intel) unifies trading agent governance, account and risk rule connections, market study, position management, and strategy engineering tools.
           </p>
         </div>
 
@@ -1308,7 +1308,7 @@
             Download Golden Breeze &amp; Get Started
           </h2>
           <p class="section__subtitle">
-            Initial installation is performed using the standalone <strong>FirstInstall</strong> package for Windows 10/11 x64. GitHub's auto-generated <em>Source code (zip / tar.gz)</em> archives contain only the files of this web showcase and are not the application installer.
+            Initial installation is performed using the standalone <strong>FirstInstall</strong> package for Windows 10/11 x64 and macOS (Apple Silicon and Intel). GitHub's auto-generated <em>Source code (zip / tar.gz)</em> archives contain only the files of this web showcase and are not the application installer.
           </p>
         </div>
 
@@ -1381,7 +1381,7 @@
         <div class="two-col-grid" id="download-macos">
           <div class="panel-card panel-card--highlight">
             <h3 class="panel-card__title">3. Download for macOS and check the SHA-256</h3>
-            <p>Release <strong><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.4-alpha">Golden Breeze v0.22.4-alpha</a></strong> carries the macOS packages (<code>stable</code> channel, an <code>alpha</code> pre-release); it has no Windows installer yet: Windows stays on v0.22.3-alpha. macOS 14.0 or later is required; the application is <code>Golden Breeze.app</code>.</p>
+            <p>Release <strong><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.4-alpha">Golden Breeze v0.22.4-alpha</a></strong> carries the macOS packages (<code>stable</code> channel, an <code>alpha</code> pre-release); it has no Windows installer yet: Windows stays on v0.22.3-alpha. macOS 14.0 (Sonoma) or later is required; the application is <code>Golden Breeze.app</code>.</p>
             <p><strong>Which processor you have:</strong> Apple menu → “About This Mac” — an Apple chip (M1 or later) means Apple Silicon, an Intel processor means Intel.</p>
             <p><strong>Minimum macOS version:</strong> macOS 14.0 (Sonoma) or later — check it before downloading <code>.dmg</code>. The application will not run on older macOS versions.</p>
             <ul class="checklist">
@@ -1423,9 +1423,9 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.4-alpha-mac-x64.dmg</pr
               <li><strong>Verified live (v0.22.0-alpha)</strong> on one Mac (Apple Silicon, macOS 27): installation, connecting an FTMO demo account and one demo trade.</li>
               <li><strong>Verified live (Control Desk chart, v0.22.2 acceptance; not on v0.22.3-alpha or v0.22.4-alpha)</strong> on an Apple Silicon Mac on the installed acceptance build: Control Desk chart candles before the Control Desk is opened (about 2 s after the account connects), 0.2 s after opening it, and straight away on returning after two minutes with no gaps; loss and restoration of the connection. A minimized window on the Mac was not checked.</li>
               <li><strong>Verified live (v0.22.4-alpha, December 1, 2026)</strong> on an Apple Silicon Mac, on the acceptance build of the same revision, with a demo account: installation and version; the account card itself showed that the terminal had closed 2.3 s after the account session ended; connecting with the card's button; service events in the log.</li>
-              <li><strong>Not verified live on a Mac:</strong> the texts shown while a program update waits for a safe stop. <strong>Did not pass:</strong> the program naming the reason for a refused MetaTrader login — a known limitation of v0.22.4-alpha (see “Changes in v0.22.4”).</li>
+              <li><strong>Not verified live on a Mac:</strong> the texts shown while a program update waits for a safe stop. <strong>Did not pass:</strong> the program naming the reason for a refused MetaTrader login — a known limitation of v0.22.4-alpha (see “What Changed in v0.22.4-alpha”).</li>
               <li><strong>Build servers:</strong> the packages of v0.22.4-alpha were accepted on GitHub build servers for both architectures (clean installation, update from v0.22.3-alpha, data preservation).</li>
-              <li><strong>Build server only:</strong> the Intel package was built and accepted on the GitHub build server (install, launch, reinstall); it has not been verified live on a real Intel Mac.</li>
+              <li><strong>Build server only (v0.22.0-alpha):</strong> the Intel package was built and accepted on the GitHub build server (install, launch, reinstall); it has not been verified live on a real Intel Mac.</li>
               <li><strong>An installed program on macOS updates itself.</strong> Checked on GitHub build servers for both architectures: the published 0.22.3-alpha updated itself to 0.22.4-alpha with data preserved (earlier the published 0.22.2-alpha did the same, to 0.22.3-alpha, and the published 0.22.0-alpha, to 0.22.2-alpha). An update through the program has not yet been observed live on a user's Mac; if the program does not offer the update, download the package from this page.</li>
             </ul>
           </div>
@@ -1481,8 +1481,8 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.4-alpha-mac-x64.dmg</pr
                 <td>
                   <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.3-alpha">Release page</a><br>
                   <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.3-alpha/GoldenBreeze-FirstInstall-0.22.3-alpha.exe">Download .exe</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.3-alpha/GoldenBreeze-FirstInstall-0.22.3-alpha-mac-arm64.dmg">Download .dmg (Apple Silicon) · macOS 14.0 (Sonoma) or later</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.3-alpha/GoldenBreeze-FirstInstall-0.22.3-alpha-mac-x64.dmg">Download .dmg (Intel) · macOS 14.0 (Sonoma) or later</a>
+                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.3-alpha/GoldenBreeze-FirstInstall-0.22.3-alpha-mac-arm64.dmg">Previous macOS 0.22.3 package: download .dmg (Apple Silicon) · macOS 14.0 (Sonoma) or later</a><br>
+                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.3-alpha/GoldenBreeze-FirstInstall-0.22.3-alpha-mac-x64.dmg">Previous macOS 0.22.3 package: download .dmg (Intel) · macOS 14.0 (Sonoma) or later</a>
                 </td>
               </tr>
               <tr>
@@ -1537,7 +1537,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.4-alpha-mac-x64.dmg</pr
                   Channel: <code>stable</code>
                 </td>
                 <td>
-                  First release with macOS packages: Apple Silicon (<code>mac-arm64</code>) and Intel (<code>mac-x64</code>); minimum macOS version is 14.0. There are no Windows files in this release; the current release for Windows is <code>v0.22.3-alpha</code>, for macOS — <code>v0.22.4-alpha</code>. Installation, an FTMO demo account connection and one demo trade were verified live on one Apple Silicon Mac; the Intel package was accepted on the GitHub build server only and has not been verified live on a real Intel Mac. Automatic update on macOS was not promised in this release. SHA-256 checksums are in the macOS download block above.
+                  First release with macOS packages: Apple Silicon (<code>mac-arm64</code>) and Intel (<code>mac-x64</code>); macOS 14.0 (Sonoma) or later is required. There are no Windows files in this release; the current release for Windows is <code>v0.22.3-alpha</code>, for macOS — <code>v0.22.4-alpha</code>. Installation, an FTMO demo account connection and one demo trade were verified live on one Apple Silicon Mac; the Intel package was accepted on the GitHub build server only and has not been verified live on a real Intel Mac. Automatic update on macOS was not promised in this release. SHA-256 checksums are in the macOS download block above.
                 </td>
                 <td>
                   <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.0-alpha">Release page</a><br>
@@ -1858,7 +1858,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.4-alpha-mac-x64.dmg</pr
           <article class="partner-card">
             <h3 class="partner-card__title">Independent Acceptance &amp; Pilot Scenarios</h3>
             <p class="partner-card__text">
-              Participating in pilot verification of trading agents on Windows x64 systems, validating prop-firm risk rules on demo accounts, and evaluating the usability of the Control Desk, Agent Studio, and multilingual UI.
+              Participating in pilot verification of trading agents on Windows x64 and macOS (Apple Silicon and Intel) systems, validating prop-firm risk rules on demo accounts, and evaluating the usability of the Control Desk, Agent Studio, and multilingual UI.
             </p>
           </article>
 
@@ -1959,7 +1959,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.4-alpha-mac-x64.dmg</pr
         <div>
           <div class="site-footer__title">Golden Breeze · Multi-Agent Trading Platform</div>
           <p style="margin-bottom: 12px;">
-            Standalone Windows x64 application: collaborative work of specialized AI agents across the trading workflow, market analysis, execution and position management, account governance and risk control, plus strategy research and versioning.
+            Standalone application for Windows x64 and macOS (Apple Silicon and Intel): collaborative work of specialized AI agents across the trading workflow, market analysis, execution and position management, account governance and risk control, plus strategy research and versioning.
           </p>
           <p style="margin: 0; font-size: 0.82rem; color: var(--text-muted);">
             Published releases: <code>v0.22.4-alpha</code> (macOS, 01.12.2026) and <code>v0.22.3-alpha</code> (Windows, 30.11.2026); size and SHA-256 checked 01.12.2026 · Showcase snapshot: 01.12.2026</p>

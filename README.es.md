@@ -102,7 +102,7 @@ El catálogo de estrategias, el panel de preparación de inicio y el Panel de Co
 
 ---
 
-## Descarga y primeros pasos (Windows x64)
+## Descarga y primeros pasos (Windows x64 y macOS)
 
 Versión preliminar actual: **[Golden Breeze v0.22.3-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.3-alpha)** (para versiones preliminares `alpha`, utilice el enlace directo a la etiqueta o la página de [Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases), ya que el endpoint `/releases/latest` de GitHub excluye las versiones preliminares).
 
@@ -129,7 +129,7 @@ Get-FileHash .\GoldenBreeze-FirstInstall-0.22.3-alpha.exe -Algorithm SHA256
 
 ## Descarga para macOS (v0.22.4-alpha)
 
-La versión **[Golden Breeze v0.22.4-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.4-alpha)** incluye los paquetes de macOS (canal `stable`, versión preliminar `alpha`); todavía no incluye instalador de Windows: Windows sigue en la v0.22.3-alpha. Se requiere macOS 14.0 o posterior; la aplicación es `Golden Breeze.app`.
+La versión **[Golden Breeze v0.22.4-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.4-alpha)** incluye los paquetes de macOS (canal `stable`, versión preliminar `alpha`); todavía no incluye instalador de Windows: Windows sigue en la v0.22.3-alpha. Se requiere macOS 14.0 (Sonoma) o posterior; la aplicación es `Golden Breeze.app`.
 
 **Qué procesador tiene:** menú Apple → «Acerca de este Mac» — si aparece un chip de Apple (M1 o posterior), es Apple Silicon; si aparece un procesador Intel, es Intel. **Versión mínima de macOS:** macOS 14.0 (Sonoma) o posterior; compruébelo antes de descargar el `.dmg`. La aplicación no se ejecutará en versiones anteriores de macOS.
 
@@ -161,9 +161,9 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.4-alpha-mac-x64.dmg
 - **Verificado en vivo (v0.22.0-alpha)** en un Mac (Apple Silicon, macOS 27): instalación, conexión de una cuenta demo de FTMO y una operación demo.
 - **Verificado en vivo (gráfico del Panel, aceptación de la v0.22.2; no en la v0.22.3-alpha ni en la v0.22.4-alpha)** en un Mac con Apple Silicon con la compilación de aceptación instalada: velas del gráfico del Panel antes de abrir el Panel (unos 2 s después de conectar la cuenta), 0,2 s después de abrirlo, y al instante al volver tras dos minutos, sin huecos; pérdida y restablecimiento de la conexión. La ventana minimizada en el Mac no se comprobó.
 - **Verificado en vivo (v0.22.4-alpha, 1 de diciembre de 2026)** en un Mac con Apple Silicon, con la compilación de aceptación de la misma revisión y una cuenta demo: instalación y versión; la tarjeta de la cuenta mostró por sí sola el cierre del terminal 2,3 s después de terminar la sesión de la cuenta; conexión con el botón de la tarjeta; eventos de servicio en el registro.
-- **No verificado en vivo en un Mac:** los textos mientras la actualización del programa espera una parada segura. **No pasó:** que el programa nombre el motivo de un inicio de sesión rechazado en MetaTrader: limitación conocida de la v0.22.4-alpha (véase «Cambios en v0.22.4»).
+- **No verificado en vivo en un Mac:** los textos mientras la actualización del programa espera una parada segura. **No pasó:** que el programa nombre el motivo de un inicio de sesión rechazado en MetaTrader: limitación conocida de la v0.22.4-alpha (véase «Cambios en v0.22.4 (macOS)»).
 - **Servidores de compilación:** los paquetes de la v0.22.4-alpha se aceptaron en los servidores de compilación de GitHub para ambas arquitecturas (instalación limpia, actualización desde la v0.22.3-alpha, conservación de los datos).
-- **Solo en el servidor de compilación:** el paquete Intel se compiló y se aceptó en el servidor de compilación de GitHub (instalación, inicio, reinstalación); no se ha verificado en vivo en un Mac Intel real.
+- **Solo en el servidor de compilación (v0.22.0-alpha):** el paquete Intel se compiló y se aceptó en el servidor de compilación de GitHub (instalación, inicio, reinstalación); no se ha verificado en vivo en un Mac Intel real.
 - **El programa instalado en macOS se actualiza solo.** Comprobado en los servidores de compilación de GitHub para ambas arquitecturas: la 0.22.3-alpha publicada se actualizó sola a 0.22.4-alpha conservando los datos (antes, de igual modo, la 0.22.2-alpha publicada se actualizó a 0.22.3-alpha y la 0.22.0-alpha publicada, a 0.22.2-alpha). En el Mac de un usuario la actualización mediante el programa aún no se ha observado en vivo; si el programa no ofrece la actualización, descargue el paquete desde esta página.
 
 [Guía detallada de instalación y primer inicio (`docs/en/first-start.md`, en inglés) →](docs/en/first-start.md)
@@ -174,7 +174,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.4-alpha-mac-x64.dmg
 
 Colaboramos en torno a entregas concretas de la plataforma de trading multiagente:
 - **Integraciones operativas y datos de mercado:** conectores para plataformas de trading (incluida la integración planificada de TradeLocker), integraciones con brókeres y empresas de fondeo, y fuentes de cotizaciones de mercado;
-- **Aceptación independiente y pruebas piloto:** verificación del funcionamiento de los agentes de trading en sistemas Windows x64, validación de las reglas de riesgo de empresas de fondeo y evaluación de la usabilidad del Panel de Control;
+- **Aceptación independiente y pruebas piloto:** verificación del funcionamiento de los agentes de trading en sistemas Windows x64 y macOS (Apple Silicon e Intel), validación de las reglas de riesgo de empresas de fondeo y evaluación de la usabilidad del Panel de Control;
 - **Patrocinio específico de módulos de la hoja de ruta:** acelerar la coordinación de múltiples agentes en carteras y el control de riesgo, nuevos adaptadores de trading, la Biblioteca de conocimientos con subagentes especializados y el entorno de diseño de estrategias desde el chat;
 - **Materiales educativos y metodológicos:** documentación sobre configuración de agentes de trading, gestión de riesgos y análisis de regímenes de mercado.
 

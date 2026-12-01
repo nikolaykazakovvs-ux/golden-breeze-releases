@@ -102,7 +102,7 @@ O catálogo de estratégias, o painel de prontidão de início e o Painel de Con
 
 ---
 
-## Baixar e começar a usar (Windows x64)
+## Baixar e começar a usar (Windows x64 e macOS)
 
 Pré-lançamento atual: **[Golden Breeze v0.22.3-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.3-alpha)** (para pré-lançamentos `alpha`, use o link direto da tag ou a página de [Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases), pois o endpoint `/releases/latest` do GitHub desconsidera pré-lançamentos).
 
@@ -129,7 +129,7 @@ Get-FileHash .\GoldenBreeze-FirstInstall-0.22.3-alpha.exe -Algorithm SHA256
 
 ## Baixar para macOS (v0.22.4-alpha)
 
-A versão **[Golden Breeze v0.22.4-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.4-alpha)** traz os pacotes de macOS (canal `stable`, pré-lançamento `alpha`); ela ainda não inclui instalador do Windows: o Windows continua na v0.22.3-alpha. É necessário macOS 14.0 ou posterior; o aplicativo é `Golden Breeze.app`.
+A versão **[Golden Breeze v0.22.4-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.4-alpha)** traz os pacotes de macOS (canal `stable`, pré-lançamento `alpha`); ela ainda não inclui instalador do Windows: o Windows continua na v0.22.3-alpha. É necessário macOS 14.0 (Sonoma) ou posterior; o aplicativo é `Golden Breeze.app`.
 
 **Qual é o seu processador:** menu Apple → “Sobre Este Mac” — se aparecer um chip da Apple (M1 ou posterior), é Apple Silicon; se aparecer um processador Intel, é Intel. **Versão mínima do macOS:** macOS 14.0 (Sonoma) ou posterior; confira antes de baixar o `.dmg`. O aplicativo não será executado em versões anteriores do macOS.
 
@@ -161,9 +161,9 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.4-alpha-mac-x64.dmg
 - **Verificado ao vivo (v0.22.0-alpha)** em um Mac (Apple Silicon, macOS 27): instalação, conexão de uma conta demo da FTMO e uma operação demo.
 - **Verificado ao vivo (gráfico do Painel, aceitação da v0.22.2; não na v0.22.3-alpha nem na v0.22.4-alpha)** em um Mac com Apple Silicon na build de aceitação instalada: velas do gráfico do Painel antes de abrir o Painel (cerca de 2 s depois de conectar a conta), 0,2 s depois de abri-lo e imediatamente ao voltar após dois minutos, sem lacunas; perda e restabelecimento da conexão. A janela minimizada no Mac não foi verificada.
 - **Verificado ao vivo (v0.22.4-alpha, 1 de dezembro de 2026)** em um Mac com Apple Silicon, na build de aceitação da mesma revisão, com uma conta demo: instalação e versão; o cartão da conta mostrou sozinho o fechamento do terminal 2,3 s após o fim da sessão da conta; conexão pelo botão do cartão; eventos de serviço no registro.
-- **Não verificado ao vivo em um Mac:** os textos exibidos enquanto a atualização do programa aguarda uma parada segura. **Não passou:** o programa informar o motivo de um login recusado no MetaTrader — limitação conhecida da v0.22.4-alpha (veja «Mudanças na v0.22.4»).
+- **Não verificado ao vivo em um Mac:** os textos exibidos enquanto a atualização do programa aguarda uma parada segura. **Não passou:** o programa informar o motivo de um login recusado no MetaTrader — limitação conhecida da v0.22.4-alpha (veja «Mudanças na v0.22.4 (macOS)»).
 - **Servidores de build:** os pacotes da v0.22.4-alpha foram aceitos nos servidores de build do GitHub para as duas arquiteturas (instalação limpa, atualização a partir da v0.22.3-alpha, preservação dos dados).
-- **Apenas no servidor de build:** o pacote Intel foi compilado e aceito no servidor de build do GitHub (instalação, abertura, reinstalação); não foi verificado ao vivo em um Mac Intel real.
+- **Apenas no servidor de build (v0.22.0-alpha):** o pacote Intel foi compilado e aceito no servidor de build do GitHub (instalação, abertura, reinstalação); não foi verificado ao vivo em um Mac Intel real.
 - **O programa instalado no macOS se atualiza sozinho.** Verificado nos servidores de build do GitHub para as duas arquiteturas: a 0.22.3-alpha publicada se atualizou sozinha para a 0.22.4-alpha com os dados preservados (antes, do mesmo modo, a 0.22.2-alpha publicada se atualizou para a 0.22.3-alpha e a 0.22.0-alpha publicada, para a 0.22.2-alpha). No Mac de um usuário a atualização pelo programa ainda não foi observada ao vivo; se o programa não oferecer a atualização, baixe o pacote nesta página.
 
 [Guia detalhado de instalação e primeiro início (`docs/en/first-start.md`, em inglês) →](docs/en/first-start.md)
@@ -174,7 +174,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.4-alpha-mac-x64.dmg
 
 Colaboramos em torno de entregas concretas da plataforma de trading multiagente:
 - **Integrações de negociação e dados de mercado:** conectores para plataformas de trading (incluindo a integração planejada do TradeLocker), integrações com corretoras e prop firms, e feeds de cotações de mercado;
-- **Homologação independente e testes-piloto:** verificação do funcionamento dos agentes de trading em sistemas Windows x64, validação das regras de risco de prop firms e avaliação da usabilidade do Painel de Controle;
+- **Homologação independente e testes-piloto:** verificação do funcionamento dos agentes de trading em sistemas Windows x64 e macOS (Apple Silicon e Intel), validação das regras de risco de prop firms e avaliação da usabilidade do Painel de Controle;
 - **Patrocínio direcionado de módulos do roadmap:** aceleração da coordenação de múltiplos agentes em portfólios e controle de risco, novos adaptadores de negociação, Biblioteca de Conhecimento com subagentes especializados e engenharia de estratégias no chat;
 - **Materiais educativos e metodológicos:** documentação sobre configuração de agentes de trading, governança de risco e análise de regimes de mercado.
 
