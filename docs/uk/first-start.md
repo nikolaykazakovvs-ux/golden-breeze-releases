@@ -31,7 +31,7 @@ Get-FileHash .\GoldenBreeze-FirstInstall-0.22.3-alpha.exe -Algorithm SHA256
 
 Випуск **[Golden Breeze v0.22.3-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.3-alpha)** — разом з інсталятором Windows x64 містить пакети macOS (канал `stable`, попередній `alpha`-випуск); версія в Windows і macOS одна. Потрібна macOS 14.0 або новіша; застосунок називається `Golden Breeze.app`.
 
-**Який у вас процесор:** меню Apple → «Про цей Mac» — якщо вказано чип Apple (M1 і новіші), вам потрібен Apple Silicon, якщо вказано процесор Intel — Intel.
+**Який у вас процесор:** меню Apple → «Про цей Mac» — якщо вказано чип Apple (M1 і новіші), вам потрібен Apple Silicon, якщо вказано процесор Intel — Intel. **Мінімальна версія macOS:** macOS 14.0 (Sonoma) або новіша — перевірте її до завантаження `.dmg`. На старіших версіях macOS програма не запуститься.
 
 - **Apple Silicon (`mac-arm64`):** [`GoldenBreeze-FirstInstall-0.22.3-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.3-alpha/GoldenBreeze-FirstInstall-0.22.3-alpha-mac-arm64.dmg) (`614 391 150` байт / `585,9 МіБ`)
 - **SHA-256 (`mac-arm64`):** `a98f387748146af820db8117d7caf03c39e235355060688d3fa8951e70493b51`

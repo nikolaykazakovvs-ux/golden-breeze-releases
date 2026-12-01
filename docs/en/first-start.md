@@ -31,7 +31,7 @@ Reference `SHA-256` value for `v0.22.3-alpha`:
 
 Release **[Golden Breeze v0.22.3-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.3-alpha)** carries the macOS packages together with the Windows x64 installer (`stable` channel, an `alpha` pre-release); Windows and macOS share one version. macOS 14.0 or later is required; the application is `Golden Breeze.app`.
 
-**Which processor you have:** Apple menu → “About This Mac” — an Apple chip (M1 or later) means Apple Silicon, an Intel processor means Intel.
+**Which processor you have:** Apple menu → “About This Mac” — an Apple chip (M1 or later) means Apple Silicon, an Intel processor means Intel. **Minimum macOS version:** macOS 14.0 (Sonoma) or later — check it before downloading the `.dmg`. The application will not run on older macOS versions.
 
 - **Apple Silicon (`mac-arm64`):** [`GoldenBreeze-FirstInstall-0.22.3-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.3-alpha/GoldenBreeze-FirstInstall-0.22.3-alpha-mac-arm64.dmg) (`614,391,150` bytes / `585.9 MiB`)
 - **SHA-256 (`mac-arm64`):** `a98f387748146af820db8117d7caf03c39e235355060688d3fa8951e70493b51`

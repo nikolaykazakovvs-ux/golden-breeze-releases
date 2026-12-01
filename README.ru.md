@@ -9,6 +9,7 @@
 **Мультиагентная платформа для трейдинга: совместная работа специализированных ИИ-агентов в торговом процессе — от анализа рынка и торговых решений до исполнения, сопровождения позиций и контроля риска под управлением пользователя.**
 
 Golden Breeze создаётся для совместной работы специализированных ИИ-агентов в трейдинге. Пользователь управляет агентами, их задачами и доступом к подключённым торговым счетам из единого Пульта: от анализа рынка, выработки решений, сопровождения позиций и контроля риска — к исследованию, разработке, изолированным проверкам и каталогу версий стратегий.
+<p>Пакеты macOS (Apple Silicon и Intel) требуют <strong>macOS 14.0 (Sonoma) или новее</strong>; на более старых версиях macOS программа не запустится.</p>
 
 [**Скачать для Windows x64 (v0.22.3-alpha)**](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.3-alpha/GoldenBreeze-FirstInstall-0.22.3-alpha.exe) · [**Скачать для macOS: Apple Silicon**](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.3-alpha/GoldenBreeze-FirstInstall-0.22.3-alpha-mac-arm64.dmg) · [**Intel**](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.3-alpha/GoldenBreeze-FirstInstall-0.22.3-alpha-mac-x64.dmg) · [**Веб-витрина (RU)**](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [Вебвітрина (UA)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [Web Showcase (EN)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [Выпуск v0.22.3-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.3-alpha) · [Состояние и развитие](docs/roadmap.md) · [Первый запуск](docs/first-start.md) · [Партнёрам и спонсорам](#партнёрам-и-спонсорам)
 
@@ -130,7 +131,7 @@ Get-FileHash .\GoldenBreeze-FirstInstall-0.22.3-alpha.exe -Algorithm SHA256
 
 Выпуск **[Golden Breeze v0.22.3-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.3-alpha)** — вместе с установщиком Windows x64 несёт пакеты macOS (канал `stable`, предварительный `alpha`-выпуск); версия у Windows и macOS одна. Требуется macOS 14.0 или новее; приложение называется `Golden Breeze.app`.
 
-**Какой у вас процессор:** меню Apple → «Об этом Mac» — если указан чип Apple (M1 и новее), вам нужен Apple Silicon, если указан процессор Intel — Intel.
+**Какой у вас процессор:** меню Apple → «Об этом Mac» — если указан чип Apple (M1 и новее), вам нужен Apple Silicon, если указан процессор Intel — Intel. **Минимальная версия macOS:** macOS 14.0 (Sonoma) или новее — проверьте её до загрузки `.dmg`. На более старых версиях macOS программа не запустится.
 
 - **Apple Silicon (`mac-arm64`):** [`GoldenBreeze-FirstInstall-0.22.3-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.3-alpha/GoldenBreeze-FirstInstall-0.22.3-alpha-mac-arm64.dmg) (`614 391 150` байт / `585,9 МиБ`)
 - **SHA-256 (`mac-arm64`):** `a98f387748146af820db8117d7caf03c39e235355060688d3fa8951e70493b51`
