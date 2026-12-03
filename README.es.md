@@ -10,17 +10,17 @@
 
 Configure agentes y estrategias para cuentas de MetaTrader 5. En el Panel de control puede iniciar y detener sesiones de trading y consultar las decisiones, las posiciones y el estado de la cuenta.
 
-[Escaparate web (EN)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [Escaparate web (UA)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [Escaparate web (RU)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [Lanzamiento v0.22.6-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha) · [Historial de cambios (EN)](CHANGELOG.md) · [Primer inicio (en inglés)](docs/en/first-start.md) · [Estado y hoja de ruta (en inglés)](docs/en/roadmap.md) · [Contacto y colaboración](#contacto-y-colaboración)
+[Escaparate web (EN)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [Escaparate web (UA)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [Escaparate web (RU)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [Lanzamiento v0.22.6-alpha (Windows)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha) · [Lanzamiento v0.22.8-alpha (macOS)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.8-alpha) · [Historial de cambios (EN)](CHANGELOG.md) · [Primer inicio (en inglés)](docs/en/first-start.md) · [Estado y hoja de ruta (en inglés)](docs/en/roadmap.md) · [Contacto y colaboración](#contacto-y-colaboración)
 
 ## Descargar
 
-Versión preliminar actual: **[v0.22.6-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha)**, publicada el 2 de diciembre de 2026 (canal `stable`). Ambos paquetes de macOS requieren **macOS 14.0 (Sonoma) o posterior**.
+Versiones preliminares actuales (canal `stable`): **[v0.22.8-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.8-alpha)** para macOS, publicada el 3 de diciembre de 2026, y **[v0.22.6-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha)** para Windows x64, publicada el 2 de diciembre de 2026. Windows x64 sigue por ahora en v0.22.6-alpha. Ambos paquetes de macOS requieren **macOS 14.0 (Sonoma) o posterior**.
 
 | Plataforma | Instalador | Tamaño | SHA-256 |
 |---|---|---|---|
 | Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.22.6-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha.exe) | 389,7 MiB (408 608 136 bytes) | `09fea71eab709ccc2e84228764084d190037135d2707dc46d1d630d1a905d29f` |
-| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) o posterior | [`GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg) | 586,2 MiB (614 645 053 bytes) | `dff83870a6e736cb4f5aa34c4e5c4ee8e692ddc2982ba72e97f525b422f9b307` |
-| macOS — Intel, macOS 14.0 (Sonoma) o posterior | [`GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg) | 624,5 MiB (654 809 234 bytes) | `d5eb121b10b5691ba121cb01af281838b86ca0b6608afa01a11f2cc2a1921184` |
+| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) o posterior | [`GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.8-alpha/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg) | 586,1 MiB (614 609 355 bytes) | `92816e9c70c9c7cecbd13e82dfd94eb066c6ab74c66ff456e8d59c115f33ed9c` |
+| macOS — Intel, macOS 14.0 (Sonoma) o posterior | [`GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.8-alpha/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg) | 624,3 MiB (654 662 756 bytes) | `ffe7e4aafeeb76d3d9c40f3fbb9ce94932aea5db1f96c9c03e3ca80d67857c85` |
 
 ¿No sabe qué Mac tiene? Abra el menú Apple → «Acerca de este Mac»: un chip Apple (M1 o superior) usa Apple Silicon; un procesador Intel usa Intel. Los archivos **Source code** que crea GitHub automáticamente no son instaladores de la aplicación.
 
@@ -39,8 +39,8 @@ Get-FileHash .\GoldenBreeze-FirstInstall-0.22.6-alpha.exe -Algorithm SHA256
 macOS (Terminal):
 
 ```bash
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg
 ```
 
 **Windows:** el instalador `.exe` no tiene certificado comercial Authenticode, por lo que Windows SmartScreen puede mostrar un aviso. Si el `SHA-256` coincide, pulse *«Más información» → «Ejecutar de todas formas»*. En Windows 11 con *Smart App Control* activo, el sistema bloquea archivos sin firmar.
@@ -75,7 +75,13 @@ El Panel de Control separa la parada normal, la gestión de posiciones y el apag
 
 ## Novedades de esta versión
 
-**v0.22.6-alpha (2 de diciembre de 2026, Windows x64 y macOS):**
+**v0.22.8-alpha (3 de diciembre de 2026, macOS):**
+
+- **La página de reversión se ve:** la página «Volvemos a la versión anterior» ahora permanece en pantalla al menos un segundo y medio. En una reversión rápida la app podía cerrarse a las pocas decenas de milisegundos de cargar la página, antes de que diera tiempo a verla.
+- **Texto exacto en la ventana de recuperación:** tras una actualización, la ventana ya no dice «Tres inicios seguidos fallaron» cuando solo falló un intento; esa línea se conserva para tres inicios fallidos seguidos. Cuando el inicio se detiene antes del servidor, la ventana recomienda volver a la versión anterior; si la reversión no se completó, dice «Repita la reversión»; si no hay versión anterior en el equipo, lo indica y no sugiere revertir.
+- **Los cambios de v0.22.7-alpha llegan con esta versión:** v0.22.7-alpha no se publicó, por lo que quienes actualizan en macOS desde v0.22.6-alpha reciben también sus cambios: la reversión se ejecuta en la propia ventana «Volvemos a la versión anterior» y la versión anterior se abre sola, en lugar de que la app desaparezca; el comentario de la orden ya no menciona el tipo de cuenta. Limitación conocida: si el ayudante falla después de cerrarse la app, esta no se reabre sola; al abrir Golden Breeze aparece la ventana de recuperación, que ofrece repetir la reversión.
+
+**v0.22.6-alpha (2 de diciembre de 2026, Windows x64 y macOS; Windows x64 sigue en esta versión):**
 
 - **Ejecución mediante MT5:** pulse **«Iniciar»** para iniciar la sesión del agente. Cuando la estrategia genera una orden, se envía a la cuenta Demo o Real vinculada. El tipo de cuenta aparece junto al agente. Los agentes guardados en modo «MT5 Demo» siguen funcionando.
 - **Rechazos claros del bróker:** si el bróker rechaza una orden, el registro del Panel muestra el motivo y el código de rechazo.
@@ -108,7 +114,7 @@ El historial completo desde `v0.16.0-alpha` está en [CHANGELOG.md (EN)](CHANGEL
 
 ## Contacto y colaboración
 
-¿Encontró un error, tiene una pregunta o una sugerencia? Abra un ticket en [GitHub Issues](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues). Indique la versión exacta (`0.22.6-alpha`), plataforma, comportamiento esperado y real; no incluya contraseñas, claves API ni números de cuenta en las capturas.
+¿Encontró un error, tiene una pregunta o una sugerencia? Abra un ticket en [GitHub Issues](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues). Indique la versión exacta (`0.22.8-alpha` en macOS, `0.22.6-alpha` en Windows), plataforma, comportamiento esperado y real; no incluya contraseñas, claves API ni números de cuenta en las capturas.
 
 Estamos abiertos a colaborar en hitos concretos de la plataforma:
 - **Integraciones y datos:** conectores para plataformas de trading, brókeres, empresas de fondeo y fuentes de cotizaciones.

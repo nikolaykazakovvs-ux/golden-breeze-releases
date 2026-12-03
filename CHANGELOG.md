@@ -1,8 +1,17 @@
 # Changelog
 
-User-facing release history for published Golden Breeze releases from `v0.16.0-alpha` through `v0.22.6-alpha` (`stable` channel). Dates reflect public GitHub Releases publication dates.
+User-facing release history for published Golden Breeze releases from `v0.16.0-alpha` through `v0.22.8-alpha` (`stable` channel). Dates reflect public GitHub Releases publication dates.
 
 Full release packages and checksums are available on [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).
+
+## [v0.22.8-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.8-alpha) — 2026-12-03
+
+*Platforms: macOS (Apple Silicon, Intel).*
+
+### Fixed
+- The “Restoring the previous version” page now stays on screen for at least 1.5 seconds; on a fast rollback the app could previously close within a few dozen milliseconds of the page loading, before it could be seen.
+- After an update, the recovery window no longer says “Three launches in a row failed” when only one attempt failed. When the launch stops before the server, the window recommends restoring the previous version; when the rollback did not complete, it says “Repeat the rollback”; if there is no previous version on the computer, it says so and does not suggest a rollback.
+- *Note:* `v0.22.7-alpha` was not published, so its macOS user-facing changes arrive with this release: the rollback runs in the program's own “Restoring the previous version” window and the previous version reopens by itself, instead of the app disappearing; the order comment no longer names the account type. Known limitation: if the helper fails after the app has closed, the app does not reopen by itself; opening Golden Breeze then shows the recovery window, which offers to repeat the rollback.
 
 ## [v0.22.6-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha) — 2026-12-02
 
