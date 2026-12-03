@@ -10,17 +10,17 @@
 
 Настраивайте агентов и стратегии для счетов MetaTrader 5. В Пульте можно запускать и останавливать торговые сессии, видеть решения агентов, позиции и состояние счёта.
 
-[Веб-витрина (RU)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [Вебвітрина (UA)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [Web Showcase (EN)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [Выпуск v0.22.6-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha) · [История изменений (EN)](CHANGELOG.md) · [Первый запуск](docs/first-start.md) · [Состояние и развитие](docs/roadmap.md) · [Обратная связь и партнёрство](#обратная-связь-и-партнёрство)
+[Веб-витрина (RU)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [Вебвітрина (UA)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [Web Showcase (EN)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [Выпуск v0.22.6-alpha (Windows)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha) · [Выпуск v0.22.8-alpha (macOS)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.8-alpha) · [История изменений (EN)](CHANGELOG.md) · [Первый запуск](docs/first-start.md) · [Состояние и развитие](docs/roadmap.md) · [Обратная связь и партнёрство](#обратная-связь-и-партнёрство)
 
 ## Скачать
 
-Актуальный предварительный выпуск: **[v0.22.6-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha)** от 02.12.2026 (канал `stable`). Для обеих сборок macOS требуется **macOS 14.0 (Sonoma) или новее**.
+Актуальные предварительные выпуски (канал `stable`): **[v0.22.8-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.8-alpha)** для macOS от 03.12.2026 и **[v0.22.6-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha)** для Windows x64 от 02.12.2026. Windows x64 пока остаётся на v0.22.6-alpha. Для обеих сборок macOS требуется **macOS 14.0 (Sonoma) или новее**.
 
 | Платформа | Установщик | Размер | SHA-256 |
 |---|---|---|---|
 | Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.22.6-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha.exe) | 389,7 МиБ (408 608 136 байт) | `09fea71eab709ccc2e84228764084d190037135d2707dc46d1d630d1a905d29f` |
-| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) или новее | [`GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg) | 586,2 МиБ (614 645 053 байт) | `dff83870a6e736cb4f5aa34c4e5c4ee8e692ddc2982ba72e97f525b422f9b307` |
-| macOS — Intel, macOS 14.0 (Sonoma) или новее | [`GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg) | 624,5 МиБ (654 809 234 байт) | `d5eb121b10b5691ba121cb01af281838b86ca0b6608afa01a11f2cc2a1921184` |
+| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) или новее | [`GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.8-alpha/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg) | 586,1 МиБ (614 609 355 байт) | `92816e9c70c9c7cecbd13e82dfd94eb066c6ab74c66ff456e8d59c115f33ed9c` |
+| macOS — Intel, macOS 14.0 (Sonoma) или новее | [`GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.8-alpha/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg) | 624,3 МиБ (654 662 756 байт) | `ffe7e4aafeeb76d3d9c40f3fbb9ce94932aea5db1f96c9c03e3ca80d67857c85` |
 
 Не знаете, какой у вас Mac? Откройте меню Apple → «Об этом Mac»: чип Apple (M1 и новее) — это Apple Silicon, процессор Intel — Intel. Архивы **Source code**, которые автоматически создаёт GitHub, не являются установщиком программы.
 
@@ -39,8 +39,8 @@ Get-FileHash .\GoldenBreeze-FirstInstall-0.22.6-alpha.exe -Algorithm SHA256
 macOS (Терминал):
 
 ```bash
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg
 ```
 
 **Windows:** установщик `.exe` не подписан платным сертификатом Authenticode, поэтому Windows SmartScreen может показать предупреждение. Если `SHA-256` совпал, нажмите *«Подробнее» → «Выполнить в любом случае»*. В Windows 11 с активным *Smart App Control* неподписанные файлы блокируются системой.
@@ -75,7 +75,13 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg
 
 ## Что нового в текущем выпуске
 
-**v0.22.6-alpha (02.12.2026, Windows x64 и macOS):**
+**v0.22.8-alpha (03.12.2026, macOS):**
+
+- **Страница возврата видна:** страница «Возвращаем прежнюю версию» теперь остаётся на экране не меньше полутора секунд. При быстром возврате программа могла закрыться через несколько десятков миллисекунд после загрузки страницы, не дав её увидеть.
+- **Точный текст окна восстановления:** после обновления окно больше не пишет «Три запуска подряд не удались», когда неудачная попытка была одна; эта строка осталась для трёх неудачных запусков подряд. Когда запуск остановлен до сервера, окно рекомендует вернуть предыдущую версию; когда возврат не выполнен — пишет «Повторите откат»; если прежней версии на компьютере нет, окно говорит об этом и возврат не советует.
+- **Изменения v0.22.7-alpha приходят с этим выпуском:** v0.22.7-alpha не публиковался, поэтому пользователи macOS, обновляющиеся с v0.22.6-alpha, получают и его изменения: возврат выполняется в собственном окне программы «Возвращаем прежнюю версию», и прежняя версия открывается сама, а не программа просто исчезает; комментарий к ордеру больше не называет тип счёта. Известное ограничение: если помощник завершился ошибкой после закрытия программы, она сама не откроется; при запуске Golden Breeze появится окно восстановления с предложением повторить откат.
+
+**v0.22.6-alpha (02.12.2026, Windows x64 и macOS; Windows x64 пока на этом выпуске):**
 
 - **Исполнение через MT5:** кнопка **«Запустить»** запускает сессию агента. Когда стратегия формирует ордер, он направляется на привязанный счёт Demo или Real. Тип счёта отображается рядом с агентом. Ранее сохранённые агенты с режимом «MT5 Demo» продолжают работать.
 - **Прозрачные ответы брокера:** если брокер отклонил ордер, журнал Пульта показывает причину и код отказа.
@@ -108,7 +114,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg
 
 ## Обратная связь и партнёрство
 
-Нашли ошибку, есть вопрос или предложение? Напишите в [GitHub Issues](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues). Укажите точную версию (`0.22.6-alpha`), платформу, ожидаемое и фактическое поведение; не прикладывайте к снимкам экрана пароли, API-ключи и номера счетов.
+Нашли ошибку, есть вопрос или предложение? Напишите в [GitHub Issues](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues). Укажите точную версию (`0.22.8-alpha` для macOS, `0.22.6-alpha` для Windows), платформу, ожидаемое и фактическое поведение; не прикладывайте к снимкам экрана пароли, API-ключи и номера счетов.
 
 Мы открыты к сотрудничеству вокруг конкретных этапов развития платформы:
 - **Интеграции и данные:** коннекторы к торговым платформам, брокерам, проп-компаниям и источникам котировок.

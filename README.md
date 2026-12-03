@@ -10,17 +10,17 @@
 
 Set up agents and strategies for MetaTrader 5 accounts. In the Control Desk, you can start and stop trading sessions and see agent decisions, positions, and account status.
 
-[Web Showcase (EN)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [Вебвітрина (UA)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [Веб-витрина (RU)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [Release v0.22.6-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha) · [Changelog (EN)](CHANGELOG.md) · [First Start Guide](docs/en/first-start.md) · [Status & Roadmap](docs/en/roadmap.md) · [Feedback & Partnership](#feedback-and-partnership)
+[Web Showcase (EN)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [Вебвітрина (UA)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [Веб-витрина (RU)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [Release v0.22.6-alpha (Windows)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha) · [Release v0.22.8-alpha (macOS)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.8-alpha) · [Changelog (EN)](CHANGELOG.md) · [First Start Guide](docs/en/first-start.md) · [Status & Roadmap](docs/en/roadmap.md) · [Feedback & Partnership](#feedback-and-partnership)
 
 ## Download
 
-Current pre-release: **[v0.22.6-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha)**, published December 2, 2026 (`stable` channel). Both macOS packages require **macOS 14.0 (Sonoma) or later**.
+Current pre-releases (`stable` channel): **[v0.22.8-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.8-alpha)** for macOS, published December 3, 2026, and **[v0.22.6-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha)** for Windows x64, published December 2, 2026. Windows x64 stays on v0.22.6-alpha for now. Both macOS packages require **macOS 14.0 (Sonoma) or later**.
 
 | Platform | Installer | Size | SHA-256 |
 |---|---|---|---|
 | Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.22.6-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha.exe) | 389.7 MiB (408,608,136 bytes) | `09fea71eab709ccc2e84228764084d190037135d2707dc46d1d630d1a905d29f` |
-| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) or later | [`GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg) | 586.2 MiB (614,645,053 bytes) | `dff83870a6e736cb4f5aa34c4e5c4ee8e692ddc2982ba72e97f525b422f9b307` |
-| macOS — Intel, macOS 14.0 (Sonoma) or later | [`GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg) | 624.5 MiB (654,809,234 bytes) | `d5eb121b10b5691ba121cb01af281838b86ca0b6608afa01a11f2cc2a1921184` |
+| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) or later | [`GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.8-alpha/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg) | 586.1 MiB (614,609,355 bytes) | `92816e9c70c9c7cecbd13e82dfd94eb066c6ab74c66ff456e8d59c115f33ed9c` |
+| macOS — Intel, macOS 14.0 (Sonoma) or later | [`GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.8-alpha/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg) | 624.3 MiB (654,662,756 bytes) | `ffe7e4aafeeb76d3d9c40f3fbb9ce94932aea5db1f96c9c03e3ca80d67857c85` |
 
 Not sure which Mac you have? Open Apple menu → About This Mac: an Apple chip (M1 or newer) needs Apple Silicon; an Intel processor needs Intel. The **Source code** archives generated automatically by GitHub are not application installers.
 
@@ -39,8 +39,8 @@ Get-FileHash .\GoldenBreeze-FirstInstall-0.22.6-alpha.exe -Algorithm SHA256
 macOS (Terminal):
 
 ```bash
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg
 ```
 
 **Windows:** the `.exe` installer is not signed with a paid Authenticode certificate, so Windows SmartScreen may show a warning. Once `SHA-256` matches, choose *“More info” → “Run anyway”*. On Windows 11 with *Smart App Control* enabled, unsigned executables are blocked by the OS.
@@ -75,7 +75,13 @@ The Control Desk separates normal stopping, position management, and emergency s
 
 ## What's New in This Release
 
-**v0.22.6-alpha (December 2, 2026, Windows x64 and macOS):**
+**v0.22.8-alpha (December 3, 2026, macOS):**
+
+- **Return page stays visible:** the “Restoring the previous version” page now stays on screen for at least 1.5 seconds. On a fast rollback the app could close within a few dozen milliseconds of the page loading, before it could be seen.
+- **Accurate recovery window:** after an update, the recovery window no longer says “Three launches in a row failed” when only one attempt failed; that line is kept for three failed launches in a row. When the launch stops before the server, the window recommends restoring the previous version; when the rollback did not complete, it says “Repeat the rollback”; if there is no previous version on the computer, it says so and does not suggest a rollback.
+- **Changes from v0.22.7-alpha arrive here:** v0.22.7-alpha was not published, so macOS users updating from v0.22.6-alpha also get its changes: the rollback runs in the program's own “Restoring the previous version” window and the previous version reopens by itself, instead of the app disappearing; the order comment no longer names the account type. Known limitation: if the helper fails after the app has closed, the app does not reopen by itself; opening Golden Breeze then shows the recovery window, which offers to repeat the rollback.
+
+**v0.22.6-alpha (December 2, 2026, Windows x64 and macOS; Windows x64 is still on this release):**
 
 - **MT5 execution:** use **“Start”** to run the agent. When the strategy generates an order, the agent uses the bound Demo or Real account, whose type is shown next to the agent. Agents saved in “MT5 Demo” mode continue to work.
 - **Clear broker rejections:** when the broker rejects an order, the Control Desk log shows the rejection reason and code.
@@ -108,7 +114,7 @@ Full release history since `v0.16.0-alpha` is available in [CHANGELOG.md (EN)](C
 
 ## Feedback and Partnership
 
-Found a bug, have a question, or want to suggest an improvement? Open an issue on [GitHub Issues](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues). Include the exact version (`0.22.6-alpha`), platform, expected behavior, and actual behavior; keep passwords, API keys, and account numbers out of screenshots.
+Found a bug, have a question, or want to suggest an improvement? Open an issue on [GitHub Issues](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues). Include the exact version (`0.22.8-alpha` for macOS, `0.22.6-alpha` for Windows), platform, expected behavior, and actual behavior; keep passwords, API keys, and account numbers out of screenshots.
 
 We welcome collaboration around concrete product milestones:
 - **Integrations & data:** connectors to trading platforms, brokers, prop firms, and market data feeds.
