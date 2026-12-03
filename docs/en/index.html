@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Golden Breeze — Multi-Agent Trading Platform</title>
-  <meta name="description" content="Golden Breeze is a multi-agent trading platform for Windows x64 and macOS (Apple Silicon and Intel): collaborative work of specialized AI agents from market analysis and trading decisions to execution, position management, and risk control under user governance.">
+  <title>Golden Breeze — a multi-agent trading platform</title>
+  <meta name="description" content="AI agents analyse markets, execute trades through MetaTrader 5, and manage positions. Trading strategies and risk controls in one Control Panel.">
   <meta name="theme-color" content="#FAF6EC">
   <link rel="canonical" href="https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/">
   <link rel="alternate" hreflang="ru" href="https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/">
@@ -46,7 +46,7 @@
         <ul class="site-nav__list">
           <li><a class="site-nav__link" href="#capabilities">Capabilities</a></li>
           <li><a class="site-nav__link" href="#user-journey">User Journey</a></li>
-          <li><a class="site-nav__link" href="#roadmap">Status &amp; Roadmap</a></li>
+          <li><a class="site-nav__link" href="#roadmap">Features and plans</a></li>
           <li><a class="site-nav__link" href="#download">Download &amp; Start</a></li>
           <li><a class="site-nav__link" href="#partners">Partners</a></li>
         </ul>
@@ -109,23 +109,14 @@
   <main id="main-content">
     <!-- HERO -->
     <section id="top" class="hero" aria-labelledby="hero-title">
-      <div class="container hero__grid">
+      <div class="container">
         <div>
-          <div class="hero__eyebrow">Multi-Agent Trading Platform · Windows x64 &amp; macOS</div>
           <h1 id="hero-title" class="hero__title">
-            Multi-Agent Trading Platform
+            Golden Breeze — a multi-agent trading platform
           </h1>
           <p class="hero__lead">
-            Golden Breeze is built for collaborative work of specialized AI agents in trading — from market analysis and trading decisions to execution, position management, and risk control. From a single Control Desk, the user governs agents, their tasks, and access to connected trading accounts.
+            AI agents analyse markets, place trades through MetaTrader 5 (MT5), and manage positions. Select a strategy, account, and risk limits in Agent Studio. Use the Control Desk to manage trading sessions and see what each agent decides.
           </p>
-
-          <div class="hero__Chips" aria-label="Key platform characteristics">
-            <span class="chip">Specialized trading agents</span>
-            <span class="chip">Market analysis &amp; trading decisions</span>
-            <span class="chip">Execution, position management &amp; risk</span>
-            <span class="chip">Research &amp; strategy versions</span>
-            <span class="chip">Control Desk &amp; MT5</span>
-          </div>
 
           <div class="hero__actions">
             <a
@@ -146,104 +137,98 @@
             >
               <span>Download for macOS (Intel)<small class="btn__note">macOS 14.0 (Sonoma) or later</small></span>
             </a>
-            <a
-              class="btn btn--secondary"
-              href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha"
-            >
-              Release v0.22.6-alpha (Windows)
-            </a>
-            <a
-              class="btn btn--secondary"
-              href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha"
-            >
-              Release v0.22.6-alpha (macOS)
-            </a>
-            <a class="btn btn--ghost" href="#roadmap">
-              Capability Status
-            </a>
           </div>
-
-          <p class="hero__note">
-            Pre-release (<code>stable</code> channel): <strong>v0.22.6-alpha</strong> for Windows x64 and macOS. The installer bundles its own runtime environment and never starts trading automatically. Windows x64 and macOS (Apple Silicon and Intel): <strong>v0.22.6-alpha</strong>.
-          </p>
         </div>
 
         <!-- Published release card -->
-        <aside class="release-card" aria-labelledby="release-card-heading">
-          <div class="release-card__header">
-            <div>
-              <p class="release-card__meta">Published Release · Channel stable</p>
-              <h2 id="release-card-heading" class="release-card__title">Golden Breeze v0.22.6-alpha (Windows)</h2>
-            </div>
-            <span class="badge badge--released">Alpha · 02.12.2026</span>
-          </div>
+      </div>
+    </section>
 
-          <div class="release-card__specs">
-            <div class="spec-box">
-              <span class="spec-box__label">Installer Package</span>
-              <span class="spec-box__value">FirstInstall (Windows x64; macOS: Apple Silicon and Intel)</span>
-            </div>
-            <div class="spec-box">
-              <span class="spec-box__label">File Size</span>
-              <span class="spec-box__value">389.7 MiB (408,608,136 B)</span>
-            </div>
-            <div class="spec-box">
-              <span class="spec-box__label">Trading Connection</span>
-              <span class="spec-box__value">MT5 (TradeLocker — planned)</span>
-            </div>
-            <div class="spec-box">
-              <span class="spec-box__label">Acceptance Status</span>
-              <span class="spec-box__value">No live acceptance report of v0.22.3, v0.22.4, v0.22.5 or v0.22.6 is published on the showcase; the checks of v0.22.6-alpha (GitHub build servers, the Windows x64 acceptance rig, an Apple Silicon Mac) are in the “What Changed in v0.22.6-alpha” section; Real not claimed</span>
-            </div>
-          </div>
-
-          <div class="hash-box">
-            <div class="hash-box__header">
-              <span class="hash-box__label">SHA-256 for GoldenBreeze-FirstInstall-0.22.6-alpha.exe</span>
-              <button class="copy-btn" type="button" data-copy-target="hero-sha256">
-                Copy SHA-256
-              </button>
-            </div>
-            <code id="hero-sha256" class="hash-box__code">09fea71eab709ccc2e84228764084d190037135d2707dc46d1d630d1a905d29f</code>
-          </div>
-
-          <p class="release-card__meta">
-            Verifying SHA-256 confirms an exact byte-for-byte match between the downloaded file and the published release artifact.
+    <section id="capabilities" class="section section--alt" aria-labelledby="capabilities-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 id="capabilities-title" class="section__title">
+            Golden Breeze features
+          </h2>
+          <p class="section__subtitle">
+            Connect an MT5 account, configure your agents, and manage them from one Control Panel.
           </p>
+        </div>
 
-          <p class="release-card__meta">Windows x64 and macOS · release v0.22.6-alpha (Alpha · 02.12.2026). An installed v0.22.3-alpha on Windows finds and downloads v0.22.6-alpha by itself and installs it with the “Update” button.</p>
-
-          <div class="hash-box">
-            <div class="hash-box__header">
-              <span class="hash-box__label">SHA-256 of file GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg (586.2 MiB (614,645,053 B))</span>
-              <button class="copy-btn" type="button" data-copy-target="hero-sha256-mac-arm64">
-                Copy SHA-256
-              </button>
+        <div class="cards-grid">
+          <!-- Card 1 -->
+          <article class="feature-card">
+            <div class="feature-card__top">
+              <div class="feature-card__header">
+                <h3 class="feature-card__title">Control Panel</h3>
+              </div>
+              <p class="feature-card__desc">
+                Follow the MT5 chart, positions, and each agent’s decisions. Manage trading sessions from one screen.
+              </p>
             </div>
-            <code id="hero-sha256-mac-arm64" class="hash-box__code">dff83870a6e736cb4f5aa34c4e5c4ee8e692ddc2982ba72e97f525b422f9b307</code>
-          </div>
+          </article>
 
-          <div class="hash-box">
-            <div class="hash-box__header">
-              <span class="hash-box__label">SHA-256 of file GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg (624.5 MiB (654,809,234 B))</span>
-              <button class="copy-btn" type="button" data-copy-target="hero-sha256-mac-x64">
-                Copy SHA-256
-              </button>
+          <!-- Card 2 -->
+          <article class="feature-card">
+            <div class="feature-card__top">
+              <div class="feature-card__header">
+                <h3 class="feature-card__title">Chat and Knowledge Library</h3>
+              </div>
+              <p class="feature-card__desc">
+                Discuss ideas with your chosen AI model. Add resources to the library and delegate research to a specialist agent.
+              </p>
             </div>
-            <code id="hero-sha256-mac-x64" class="hash-box__code">d5eb121b10b5691ba121cb01af281838b86ca0b6608afa01a11f2cc2a1921184</code>
-          </div>
+          </article>
 
+          <!-- Card 3 -->
+          <article class="feature-card">
+            <div class="feature-card__top">
+              <div class="feature-card__header">
+                <h3 class="feature-card__title">MT5 accounts and risk</h3>
+              </div>
+              <p class="feature-card__desc">
+                Connect Demo and Real accounts. Agents on the same account share risk limits.
+              </p>
+            </div>
+          </article>
 
-          <div class="release-card__links">
-            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha.exe.sha256">.sha256 file</a>
-            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/build-manifest.json">build-manifest.json</a>
-            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/first-install.json">first-install.json</a>
-            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/first-install.json.sig">Manifest signature .sig</a>
-            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg.sha256">.sha256 · mac-arm64</a>
-            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg.sha256">.sha256 · mac-x64</a>
-            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases">All Releases</a>
-          </div>
-        </aside>
+          <!-- Card 4 -->
+          <article class="feature-card">
+            <div class="feature-card__top">
+              <div class="feature-card__header">
+                <h3 class="feature-card__title">Agent Studio and strategies</h3>
+              </div>
+              <p class="feature-card__desc">
+                Choose a built-in strategy or create your own in Chat. Replay lets you review signals on saved market history.
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="feature-card">
+            <div class="feature-card__top">
+              <div class="feature-card__header">
+                <h3 class="feature-card__title">Installation and updates</h3>
+              </div>
+              <p class="feature-card__desc">
+                FirstInstall includes the environment the app needs. The app downloads subsequent updates.
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="feature-card">
+            <div class="feature-card__top">
+              <div class="feature-card__header">
+                <h3 class="feature-card__title">Portfolio</h3>
+                <span class="badge badge--planned">Planned</span>
+              </div>
+              <p class="feature-card__desc">
+                Capital allocation and portfolio-wide risk controls are planned.
+              </p>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -253,9 +238,7 @@
         <div class="showcase__frame">
           <div class="showcase__topbar">
             <div class="showcase__title-group">
-              <div id="showcase-heading" class="showcase__title">
-                <span>Workspace: Golden Breeze Trading Agent Control Desk</span>
-              </div>
+              <h2 id="showcase-heading" class="showcase__title">Control Panel</h2>
               <span class="showcase__caption-tag">
                 Interactive preview · demonstration data
               </span>
@@ -314,7 +297,7 @@
               <!-- Active strategy notice bar -->
               <div class="pult-demo__notice-bar">
                 <span id="pult-studio-banner">
-                  Active strategy version <strong>Momentum-Session v2.4.0 (+sourcefree)</strong> applied in Studio. All demo environment readiness checks passed.
+                  Active strategy version <strong>Momentum-Session v2.4.0</strong> applied in Studio. The MT5 terminal is connected.
                 </span>
                 <span class="pult-demo__notice-meta">Simulated demo environment</span>
               </div>
@@ -432,7 +415,7 @@
                   </div>
                   <div class="pult-spec-cell">
                     <span class="pult-spec-cell__label">STRATEGY</span>
-                    <strong id="pult-spec-strategy" class="pult-spec-cell__val">Momentum v2.4.0 (+sourcefree)</strong>
+                    <strong id="pult-spec-strategy" class="pult-spec-cell__val">Momentum v2.4.0</strong>
                   </div>
                   <div class="pult-spec-cell">
                     <span class="pult-spec-cell__label">RISK PROFILE</span>
@@ -585,7 +568,7 @@
               <div class="pult-demo__section-box pult-demo__actions-box">
                 <div class="pult-demo__actions-head">
                   <span id="pult-actions-title" class="pult-demo__section-label">ACTIONS · XAU · MOMENTUM H1</span>
-                  <span class="pult-demo__actions-hint">Explicit separation of market study, readiness check, and session start</span>
+                  <span class="pult-demo__actions-hint">Market analysis, preparation, and start</span>
                 </div>
 
                 <div class="pult-demo__actions-bar">
@@ -604,7 +587,7 @@
                   <div id="pult-run-state-pill" class="pult-run-pill pult-run-pill--running">
                     <span>● Trading session active (Demo)</span>
                   </div>
-                  <span class="pult-server-ok">Server response OK · checks 6/6</span>
+                  <span class="pult-server-ok">MT5 terminal connected</span>
                 </div>
 
                 <div class="pult-demo__ops-summary" id="pult-ops-summary">
@@ -650,7 +633,7 @@
                     <li class="pult-log-item">
                       <span class="pult-log-item__time">13:58:40</span>
                       <span class="pult-log-item__badge pult-log-item__badge--ok">READY</span>
-                      <span class="pult-log-item__msg">Readiness check passed (6/6): account MT5 Demo · DEMO-01, risk limit 0.5%.</span>
+                      <span class="pult-log-item__msg">MT5 connected · Demo account DEMO-01, risk limit 0.5%.</span>
                     </li>
                   </ul>
                 </div>
@@ -699,174 +682,59 @@
     </section>
 
     <!-- PLATFORM CAPABILITIES & ARCHITECTURE -->
-    <section id="capabilities" class="section section--alt" aria-labelledby="capabilities-title">
-      <div class="container">
-        <div class="section__header">
-          <span class="section__eyebrow">Trading Platform Architecture</span>
-          <h2 id="capabilities-title" class="section__title">
-            Core Modules of the Golden Breeze Platform
-          </h2>
-          <p class="section__subtitle">
-            A single application for Windows x64 and macOS (Apple Silicon and Intel) unifies trading agent governance, account and risk rule connections, market study, position management, and strategy engineering tools.
-          </p>
-        </div>
 
-        <div class="cards-grid">
-          <!-- Card 1 -->
-          <article class="feature-card">
-            <div class="feature-card__top">
-              <div class="feature-card__header">
-                <h3 class="feature-card__title">Control Desk &amp; Agent Studio</h3>
-                <span class="badge badge--released">In Release v0.22</span>
-              </div>
-              <p class="feature-card__desc">
-                Command center for trading agents: assigning instruments, accounts, and risk boundaries in Studio, a unified Control Desk that connects and checks the MT5 account before an agent is activated, a launch-readiness panel (an unknown state is never shown as ready), separate actions for Stop (protection of open positions continues), revoking order permission, closing positions, and a permanent emergency core stop, a Service Checks section, and a decision log. Since v0.16, the Control Desk has an About window with a build passport and update controls, and a one-button anonymized diagnostic report. Since v0.17, messages stay inside the action panel, the readiness checklist folds under "Details (N/N)", the MT5 account from Settings is connected on demand when you prepare a launch, and the emergency core stop is a separate block with two-step confirmation; decision memory has four categories and a bot activity log. Since v0.19, the Control Desk is graphical: a live MT5 chart with strategy layers, marks for signals, decisions, and trades, a "Strategy → Core → Broker" decision breakdown, and "Live Quote", "Market &amp; Session Context", and "Event Feed" cards.
-              </p>
-            </div>
-            <p class="feature-card__boundary">
-              <strong>Status &amp; Acceptance:</strong> the unified Control Desk and launch-readiness panel are included in the published v0.22.6-alpha release (stable); no live acceptance report of v0.22.3, v0.22.4, v0.22.5 or v0.22.6 is published on the showcase. Historically, during v0.14.0-alpha acceptance (November 12, 2026), publication and activation of Studio configurations, the risk barrier, and calculation/dry-run strategy evaluation with order pre-check were verified on the Windows x64 rig.
-            </p>
-          </article>
-
-          <!-- Card 2 -->
-          <article class="feature-card">
-            <div class="feature-card__top">
-              <div class="feature-card__header">
-                <h3 class="feature-card__title">Chat, Knowledge Library &amp; Researcher</h3>
-                <span class="badge badge--released">In Release v0.22</span>
-              </div>
-              <p class="feature-card__desc">
-                Tasking environment for the main agent on any connected core (since v0.17): Claude CLI, Codex CLI (ChatGPT sign-in without an API key), Antigravity CLI, Kimi CLI, OpenAI, Claude, Gemini, and OpenRouter APIs, or local Ollama; multi-chat management, reasoning levels, multimodal attachments (images, PDF/DOCX, video frames), Knowledge Library with page citations, web search, and a child researcher subagent.
-              </p>
-            </div>
-            <p class="feature-card__boundary">
-              <strong>Status &amp; Acceptance:</strong> included in release v0.22.6-alpha; historically, during v0.14.0-alpha acceptance, live main chat interaction in the desktop UI via Claude CLI was verified on the Windows x64 rig (a separate live rig check of delegating tasks to the child researcher subagent is scheduled as a distinct follow-up step).
-            </p>
-          </article>
-
-          <!-- Card 3 -->
-          <article class="feature-card">
-            <div class="feature-card__top">
-              <div class="feature-card__header">
-                <h3 class="feature-card__title">Accounts, Risk Control &amp; Execution (MT5)</h3>
-                <span class="badge badge--released">In Release v0.22</span>
-              </div>
-              <p class="feature-card__desc">
-                Core trading integration of the platform: connecting Demo and Real accounts via MetaTrader 5, auto-provisioning and exit termination of the dedicated MT5 terminal, a confirmed binding of the exact broker symbol to the account with its specification re-checked before execution, prop-firm and account cards, reconciling FTMO portal objectives with the terminal, diagnostic demo route, and protective stop management. Since v0.16, the FTMO sign-in window is compact, and the "Reading the cabinet…" status no longer hangs. Since v0.17, strategies on FTMO accounts no longer need a manual "Behavior Review" in the program (the program's own admission rule, not an approval by FTMO), and unlinked historical accounts are hidden from prop-firm cards.
-              </p>
-            </div>
-            <p class="feature-card__boundary">
-              <strong>Status &amp; Acceptance:</strong> included in release v0.22.6-alpha; historically, during v0.14.0-alpha acceptance on the acceptance build with an FTMO-Demo account, MT5 connection, FTMO program rule verification, ordinary strategy calculation/dry-run pass without order submission, and live XAUUSD demo trades with server-side trailing-stop via acceptance and diagnostic scenarios are verified. The platform supports connecting both Demo and Real accounts (the "demo-only" guard applies exclusively to the diagnostic test route); completed live trading acceptance on a Real account is not claimed.
-            </p>
-          </article>
-
-          <!-- Card 4 -->
-          <article class="feature-card">
-            <div class="feature-card__top">
-              <div class="feature-card__header">
-                <h3 class="feature-card__title">Executable Logic &amp; In-Chat Strategy Release</h3>
-                <span class="badge badge--released">In Release v0.22</span>
-              </div>
-              <p class="feature-card__desc">
-                Built-in workflow for trading logic: a Studio strategy catalog with a recommended version, archiving and restoring authored versions, writing Python strategy code directly in chat, isolated verification on synthetic bars, and a signal check on recorded market history (Replay) before an authored strategy can be selected.
-              </p>
-            </div>
-            <p class="feature-card__boundary">
-              <strong>Status &amp; Acceptance:</strong> included in release v0.22.6-alpha. Replay only counts strategy signals on history and is not a backtest: it has no trade execution, profit, equity, or returns, and no backtest is offered in this delivery. Historically, during v0.14.0-alpha acceptance, signal calculation of the standard strategy with order pre-check in calculation/dry-run mode was verified.
-            </p>
-          </article>
-
-          <!-- Card 5 -->
-          <article class="feature-card">
-            <div class="feature-card__top">
-              <div class="feature-card__header">
-                <h3 class="feature-card__title">FirstInstall Package &amp; Auto-Update</h3>
-                <span class="badge badge--released">In Release v0.22</span>
-              </div>
-              <p class="feature-card__desc">
-                Standalone Windows x64 distribution and direct one-click HTTPS updates with Ed25519 manifest signature verification, safe child process termination, embedded build revision stamp verification, recovery to the working version upon update failure (automatic if the new build fails to launch, or via the recovery window button), and preservation of agent profiles, accounts, and history — and, since v0.15, of authored strategies and Replay history snapshots. Since v0.16, the download runs in the background with progress in the left menu instead of a white overlay, and the regular restart runs seamlessly.
-              </p>
-            </div>
-            <p class="feature-card__boundary">
-              <strong>Status &amp; Acceptance:</strong> v0.22.6-alpha is published; its size and SHA-256 were checked against the release metadata. Historically, for the published v0.14.0-alpha (stable) installer, clean installation, uninstallation, and 0.13 → 0.14 update preserving user data are verified in the cloud Windows environment; on the local Windows x64 rig using the acceptance build, update preserving the FTMO session and recovery to the working 0.14 build via the recovery window button upon a faulty test package are verified (rolling back the published stable build 0.14 → 0.13 was not separately tested). The macOS packages (Apple Silicon and Intel) are in release v0.22.6-alpha (published 02.12.2026).
-            </p>
-          </article>
-
-          <!-- Card 6 -->
-          <article class="feature-card">
-            <div class="feature-card__top">
-              <div class="feature-card__header">
-                <h3 class="feature-card__title">Multiple Trading Executors &amp; Portfolio</h3>
-                <span class="badge badge--planned">Planned</span>
-              </div>
-              <p class="feature-card__desc">
-                Scaling multi-agent trading: portfolio coordination of trading agents across instruments and sessions, capital allocation, end-to-end portfolio drawdown control, TradeLocker connector, and licensing architecture.
-              </p>
-            </div>
-            <p class="feature-card__boundary">
-              <strong>Status:</strong> since v0.18, parallel cycles of several trading agents with their own account snapshots, shared risk control per account, background MT5 instances per account, and a pinned panel of running agents are included in the release; portfolio and capital management, TradeLocker, and access tiers remain planned milestones.
-            </p>
-          </article>
-        </div>
-
-        <p class="section__subtitle" style="margin-top: 28px; margin-bottom: 0;">
-          Here is how these modules work together during a real trading workflow:
-        </p>
-      </div>
-    </section>
 
     <!-- USER JOURNEY -->
     <section id="user-journey" class="section" aria-labelledby="journey-title">
       <div class="container">
         <div class="section__header">
-          <span class="section__eyebrow">Trading Workflow Logic</span>
           <h2 id="journey-title" class="section__title">
-            From Account Setup &amp; Agent Tasks to Execution &amp; Risk Governance
+            Start a trading session
           </h2>
           <p class="section__subtitle">
-            The user defines accounts, risk boundaries, and tasks from the Control Desk, while agents analyze the market, formulate decisions, and manage positions within granted permissions. In release v0.22, management operates across agent profiles with MT5 from a unified Control Desk, with the Knowledge Library, child researcher, strategy catalog, and in-chat strategy code release, while multi-executor portfolio coordination advances in subsequent stages.
+            Configure your agent and start it from the Control Panel.
           </p>
         </div>
 
         <div class="journey-steps" role="list">
           <div class="step-card" role="listitem">
             <span class="step-card__num">1</span>
-            <h3 class="step-card__title">Trading Connection, Account &amp; Risk</h3>
+            <h3 class="step-card__title">Connect an account</h3>
             <p class="step-card__text">
-              Connect a MetaTrader 5 terminal and account (Demo or Real) and optionally a prop-firm profile (FTMO) reconciling portal objectives with the terminal. Set maximum drawdown, risk per trade, and position limits that the agent is never allowed to exceed.
-            </p>
+                Add a MetaTrader 5 account and set risk limits.
+              </p>
           </div>
 
           <div class="step-card" role="listitem">
             <span class="step-card__num">2</span>
-            <h3 class="step-card__title">Agent Profile, Knowledge &amp; Strategy</h3>
+            <h3 class="step-card__title">Configure the agent</h3>
             <p class="step-card__text">
-              In Agent Studio and chat, configure the trading instrument (e.g., XAUUSD), timeframes, language core (Claude CLI or Codex CLI / ChatGPT), and strategy version from the catalog. In chat, you can study Knowledge Library materials, generate and verify strategy code in isolation, check its signals on recorded history (Replay), and register it into the Studio catalog.
-            </p>
+                Choose the AI model, strategy, and agent profile in Studio.
+              </p>
           </div>
 
           <div class="step-card" role="listitem">
             <span class="step-card__num">3</span>
-            <h3 class="step-card__title">Market Study &amp; Readiness Check</h3>
+            <h3 class="step-card__title">Review the market</h3>
             <p class="step-card__text">
-              Via <strong>"One-shot market check (no trades)"</strong> and <strong>"Prepare launch"</strong>, the agent evaluates closed bars (including closed-market analysis on the FTMO schedule and verified server timezone), while the Control Desk verifies MT5 terminal connectivity, symbol synchronization, and Algo Trading permission.
-            </p>
+                Run “One-shot market check (no trades)”, then select “Prepare launch”.
+              </p>
           </div>
 
           <div class="step-card" role="listitem">
             <span class="step-card__num">4</span>
-            <h3 class="step-card__title">Trading Session &amp; Execution</h3>
+            <h3 class="step-card__title">Start trading</h3>
             <p class="step-card__text">
-              Once the user clicks <strong>"Start Trading"</strong>, the agent acts within its assigned strategy and risk profile: formulating decisions, submitting orders, and enforcing mandatory protective stops via MT5.
-            </p>
+                Once the connection is ready, select “Run”. The Control Panel shows signals, agent decisions, and broker execution.
+              </p>
           </div>
 
           <div class="step-card" role="listitem">
             <span class="step-card__num">5</span>
-            <h3 class="step-card__title">Position Management &amp; Control</h3>
+            <h3 class="step-card__title">Manage positions</h3>
             <p class="step-card__text">
-              Throughout the session, the agent manages open positions (including moving stops to breakeven and trailing-stop) and logs every decision in the Control Desk journal. The user monitors account state and can stop trading at any moment.
-            </p>
+                “Stop” ends new entries. Existing positions remain subject to protective rules. You can revoke order permission and close positions separately.
+              </p>
           </div>
         </div>
       </div>
@@ -876,44 +744,19 @@
     <section id="roadmap" class="section section--alt" aria-labelledby="roadmap-title">
       <div class="container">
         <div class="section__header">
-          <span class="section__eyebrow">Track Statuses · Snapshot December 2, 2026 (v0.22.6 for Windows x64 and macOS released December 2, 2026; historical v0.14 acceptance snapshot — November 12, 2026)</span>
           <h2 id="roadmap-title" class="section__title">
-            Available in Release v0.22, Acceptance Boundaries &amp; Planned Next
+            Features and plans
           </h2>
           <p class="section__subtitle">
-            Multi-agent trading platform roadmap matrix: the <code>v0.22.6-alpha</code> installer for Windows x64 and the packages for macOS are published (<code>stable</code> channel, published December 2, 2026). <code>v0.15</code> added a strategy catalog, a unified Control Desk, extended market data, and a signal check of strategies on history to the capabilities of the <code>0.13–0.14-alpha</code> cycle, <code>v0.16</code> added an About window with a diagnostic report and updated update, startup, and FTMO sign-in flows, <code>v0.17</code> added a choice of connected AI cores in chat, decision-memory categories with a bot activity log, an ordered Control Desk, and FTMO admission without a manual behavior review, <code>v0.18</code> added parallel cycles of several trading agents with shared account risk control, and <code>v0.19</code> adds a graphical Control Desk with a live MT5 chart, strategy layers, and decision breakdown. For each track, we separate delivery in the build from verified scenarios. No live acceptance report of <code>v0.22.3</code>, <code>v0.22.5</code> or <code>v0.22.6</code> is published on the showcase yet: the checks in the cloud Windows environment and on the <code>FTMO-Demo</code> account mentioned on the cards belong to the previous <code>v0.14.0-alpha</code> installer (November 12, 2026 snapshot) and are not carried over to the new installer. Completed live trading acceptance on a connected <code>Real</code> account is not claimed.
+            As of December 2, 2026 · v0.22.6-alpha for Windows x64 and macOS
           </p>
-        </div>
-
-        <!-- Status legend -->
-        <div class="status-legend" aria-label="Readiness status legend">
-          <div class="legend-item">
-            <span class="badge badge--released">In Release v0.22</span>
-            <strong>Delivered in Build v0.22.6-alpha (stable) — 13 Tracks</strong>
-            Included in the published FirstInstall package. The status reflects feature delivery in the current release and is always read alongside the explicit acceptance scope badge on each card.
-          </div>
-          <div class="legend-item">
-            <span class="badge badge--inprogress">Acceptance Scope &amp; Boundaries</span>
-            <strong>Verified Route &amp; Follow-Ups (Second Badge on Release Cards)</strong>
-            Indicates on every release card which environment verified the scenario (cloud Windows CI, acceptance build on <code>FTMO-Demo</code>, calculation/dry-run mode, or diagnostic trades — historically for <code>v0.14</code>) and what is scheduled as a separate follow-up check.
-          </div>
-          <div class="legend-item">
-            <span class="badge badge--planned">Planned</span>
-            <strong>Next Milestones &amp; Design Stage (2 Tracks)</strong>
-            Platform development tracks and architectural modules in the design stage scheduled for upcoming milestones.
-          </div>
-          <div class="legend-item">
-            <span class="badge badge--deferred">Deferred</span>
-            <strong>Separate Future Decisions (1 Track)</strong>
-            Standalone modules and options intentionally set outside the scope of near-term releases.
-          </div>
         </div>
 
         <!-- Filter buttons -->
         <div class="filter-bar">
           <div class="filter-buttons" role="group" aria-label="Filter tracks by readiness status">
             <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All tracks (16)</button>
-            <button class="filter-btn" type="button" data-filter="released" aria-pressed="false">In Release v0.22 (13)</button>
+            <button class="filter-btn" type="button" data-filter="released" aria-pressed="false">Available (13)</button>
             <button class="filter-btn" type="button" data-filter="planned" aria-pressed="false">Planned (2)</button>
             <button class="filter-btn" type="button" data-filter="deferred" aria-pressed="false">Deferred (1)</button>
           </div>
@@ -925,388 +768,149 @@
           <!-- 1 -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">In Release v0.22</span>
-              <span class="badge badge--inprogress">Scope: CI &amp; Rig</span>
-              <h3 class="matrix-item__title">FirstInstall Installer &amp; Swap Auto-Update</h3>
+              <span class="badge badge--released">Available</span>
+              <h3 class="matrix-item__title">Installation and updates</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Available in Release v0.22</span>
-              <p class="matrix-item__text">
-                Primary installer package <code>GoldenBreeze-FirstInstall-0.22.6-alpha.exe</code> (<code>stable</code> channel). Subsequent updates are delivered directly from the HTTPS server with Ed25519 manifest signature verification, child process tree termination via Job Object, embedded build revision stamp verification, recovery to the working version upon update failure (automatic if the new build fails to launch, or via the recovery window button), and short anonymized failure reports. Since <code>v0.15</code>, the pre-update backup also keeps authored strategies and Replay history snapshots. Since <code>v0.16</code>, the update downloads in the background with progress shown in the lower block of the left menu instead of a white overlay, a compact "Update / Later" reminder appears once per session, and the regular restart on update runs seamlessly without intermediate service windows; startup and recovery screens follow the light and dark theme.
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Readiness &amp; Acceptance Boundary</span>
-              <p class="matrix-item__text">
-                For the <code>v0.22.6-alpha</code> installer, the published size and SHA-256 were checked; a clean installation of the published installer, an update of an installed v0.22.3-alpha to v0.22.6-alpha, data preservation and a backup copy were checked on GitHub build servers (Windows, macOS Apple Silicon, macOS Intel; section “What Changed in v0.22.6-alpha”); on the Windows x64 acceptance rig (the acceptance build of the same revision, December 2, 2026) installation over the previous build with data preserved, a demo account connection, an ordinary “Start”, recovery after the terminal restarted by itself and a rollback from a deliberately faulty build were verified live, while an agent’s order and a <code>Real</code> account were not verified live on Windows; the live checks of earlier releases (v0.22.2 acceptance builds: a Windows PC and an Apple Silicon Mac) belong to those releases; no live acceptance report is published on the showcase. Historically, for the published <code>v0.14.0-alpha</code> installer (<code>stable</code> channel), clean installation, full NSIS uninstallation, and live one-click update <code>0.13.0-alpha → 0.14.0-alpha</code> preserving the database, strategies, and settings are verified in the cloud Windows environment. On the local Windows x64 rig using the dedicated acceptance build of the same source revision, cold start, clean exit without leftover processes, <code>0.13 → 0.14</code> update preserving the FTMO session, and recovery to the working <code>0.14</code> build via the recovery window button upon a faulty test update package are verified (rolling back the published product build <code>0.14.0-alpha → 0.13.0-alpha</code> was not separately tested).
-               The macOS packages (Apple Silicon and Intel) are in release v0.22.6-alpha (published 02.12.2026).</p>
-            </div>
+            <p class="matrix-item__text">FirstInstall includes the app environment. Updates download in the background and use an Ed25519-signed manifest. The app keeps a backup and can restore a working version if an update fails.</p>
           </article>
 
           <!-- 2 -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">In Release v0.22</span>
-              <span class="badge badge--inprogress">Scope: Main Chat</span>
-              <h3 class="matrix-item__title">Multi-Conversation Core Chat &amp; Model Selection</h3>
+              <span class="badge badge--released">Available</span>
+              <h3 class="matrix-item__title">Chats and model selection</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Available in Release v0.22</span>
-              <p class="matrix-item__text">
-                Workspace for tasking the main agent via <strong>Claude CLI</strong> and <strong>Codex CLI (ChatGPT sign-in without an API key)</strong>: creating, renaming, archiving, and restoring conversations, grouping, draft isolation, selecting model and reasoning level (thinking effort), displaying requested vs. actual model, and Markdown response formatting. Since <code>v0.17</code>, the main chat runs on any connected and enabled core (see the <code>v0.17</code> card below).
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Readiness &amp; Acceptance Boundary</span>
-              <p class="matrix-item__text">
-                Included in the published <code>v0.22.6-alpha</code> release. Live main chat interaction via the connected <strong>Claude CLI</strong> provider was historically verified in the desktop UI during <code>v0.14.0-alpha</code> acceptance on the Windows x64 rig; manual visual comparison of remaining screen states against Figma baselines continues separately.
-              </p>
-            </div>
+            <p class="matrix-item__text">Keep several chats, switch your connected AI model, and revisit past conversations.</p>
           </article>
 
           <!-- 3 -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">In Release v0.22</span>
-              <span class="badge badge--inprogress">Scope: Tests + UI Review</span>
-              <h3 class="matrix-item__title">Trilingual Interface (RU · UA · EN)</h3>
+              <span class="badge badge--released">Available</span>
+              <h3 class="matrix-item__title">Interface languages</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Available in Release v0.22</span>
-              <p class="matrix-item__text">
-                Switching between Russian, Ukrainian, and English across the Control Desk, Agent Studio, agent chat, memory, prop-firm cards, and update notifications, persisting language and theme selection across restarts.
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Readiness &amp; Acceptance Boundary</span>
-              <p class="matrix-item__text">
-                In <code>v0.15.0-alpha</code>, strategy checks, symbol binding, the launch-readiness panel, and Control Desk states are also translated into all three languages; earlier, <code>v0.14.0-alpha</code> delivered full localization of the "FTMO Conditions" card, "Terminal Reconciliation" block, and account registration messages (<code>RU</code>/<code>UA</code>/<code>EN</code>), replacing internal codes in the Control Desk with human-readable statuses; visual comparison of individual screens against Figma baselines is scheduled as an additional follow-up check.
-              </p>
-            </div>
+            <p class="matrix-item__text">The interface is available in English, Ukrainian, and Russian.</p>
           </article>
 
           <!-- 4 -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">In Release v0.22</span>
-              <span class="badge badge--inprogress">Scope: FTMO-Demo + UI</span>
-              <h3 class="matrix-item__title">Closed-History Analysis, Server Timezones &amp; Control Desk Readiness</h3>
+              <span class="badge badge--released">Available</span>
+              <h3 class="matrix-item__title">Trade history and server time</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Available in Release v0.22</span>
-              <p class="matrix-item__text">
-                Immediate analysis of closed bar history when the market is closed without waiting for a live tick, history persistence across session breaks, "Market State" block following the official FTMO schedule, weekly bar dating by server timezone (including DST transitions), auto-synchronization of symbols in MT5 "Market Watch", background verification of broker server time, window zoom (25%–500%), and narrow responsive layout (≤ 700px).
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Readiness &amp; Acceptance Boundary</span>
-              <p class="matrix-item__text">
-                Included in the published <code>v0.22.6-alpha</code> installer (bars without verified UTC are never passed into the trading pipeline). Creation, validation, publication, and activation of Studio configurations, readiness checks, and calculation/dry-run strategy evaluation in the Control Desk were historically verified on the Windows x64 acceptance rig during <code>v0.14.0-alpha</code> acceptance; manual visual comparison of remaining screens against Figma baselines continues separately.
-              </p>
-            </div>
+            <p class="matrix-item__text">Review closed trades. The Control Panel accounts for the trading server’s time and shows the current connection state.</p>
           </article>
 
           <!-- 5 -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">In Release v0.22</span>
-              <span class="badge badge--inprogress">Scope: FTMO-Demo</span>
-              <h3 class="matrix-item__title">MT5 Trading Pipeline, Diagnostic Demo Route &amp; FTMO Rules</h3>
+              <span class="badge badge--released">Available</span>
+              <h3 class="matrix-item__title">Trading through MetaTrader 5</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Available in Release v0.22</span>
-              <p class="matrix-item__text">
-                In <code>v0.22.6-alpha</code>, the platform includes connecting Demo and Real accounts via MetaTrader 5, a "Connect now" toggle and automatic adapter selection by platform family, auto-provisioning of the dedicated MT5 terminal (Algo Trading and default profile enabled) with non-activating window placement and auto-termination on exit, a GoatFunded card with "Support in development" status, FTMO objective reconciliation with the terminal, and acceptance and diagnostic execution verification routes for demo accounts.
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Readiness &amp; Acceptance Boundary</span>
-              <p class="matrix-item__text">
-                Historical <code>v0.14.0-alpha</code> acceptance snapshot (November 12, 2026): on the acceptance build with an <code>FTMO-Demo</code> account (<code>XAUUSD</code>, <code>M5</code>), live acceptance verified MT5 connection, FTMO program rule checks, and automatic rejection of configuration publication when risk limits are weaker than program rules. The ordinary Studio strategy was verified in calculation/dry-run mode up to a successful order pre-check without submitting a live trade order; opening and closing a live <code>0.01 XAUUSD</code> demo position with prop-risk and exit-cost reserve checks, server-side <code>SL</code>/<code>TP</code>, and all <code>5/5</code> diagnostic scenarios passed (two of which verified live server-side <code>trailing-stop</code> modification) with flat book reconciliation (<code>0/0</code>) via the acceptance and diagnostic routes. The platform supports working with both <code>Demo</code> and <code>Real</code> accounts: the "demo-only" restriction applies exclusively to the diagnostic test route, while completed live trading acceptance on a <code>Real</code> account is not claimed.
-              </p>
-            </div>
+            <p class="matrix-item__text">Connect Demo and Real accounts, set risk rules, and manage trading from the Control Panel. The app supports FTMO rules. A one-off market analysis sends no orders.</p>
           </article>
 
           <!-- 6 -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">In Release v0.22</span>
-              <span class="badge badge--inprogress">Scope: Dry-Run Pass</span>
-              <h3 class="matrix-item__title">From Chat Idea to Strategy Code &amp; Studio Catalog</h3>
+              <span class="badge badge--released">Available</span>
+              <h3 class="matrix-item__title">Custom strategies</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Available in Release v0.22</span>
-              <p class="matrix-item__text">
-                The main agent writes and refines Python strategy code directly in chat: the application validates the code against a construct whitelist, runs it in an isolated memory-limited process on synthetic bars, and renders a strategy card with code preview and an <strong>"Add to catalog"</strong> button for immediate selection in Agent Studio.
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Readiness &amp; Acceptance Boundary</span>
-              <p class="matrix-item__text">
-                Included in the published <code>v0.22.6-alpha</code> installer. The in-chat run checks executability and invariants on synthetic bars, while historically, during <code>v0.14.0-alpha</code> acceptance on the Windows x64 rig, the standard strategy was verified through signal calculation on closed bars, AI review, volume sizing, and order pre-check in calculation/dry-run mode without submitting a live trade; a standalone code editor in Studio and a deep historical dataset backtester are deferred.
-              </p>
-            </div>
+            <p class="matrix-item__text">Discuss an idea in Chat, generate code, and save a strategy version in the Agent Studio catalogue. New-format custom strategies become selectable after passing Replay.</p>
           </article>
 
           <!-- 7 -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">In Release v0.22</span>
-              <span class="badge badge--inprogress">Scope: Subagent Follow-Up</span>
-              <h3 class="matrix-item__title">Knowledge Library, Multimodal Attachments &amp; Researcher Agent</h3>
+              <span class="badge badge--released">Available</span>
+              <h3 class="matrix-item__title">Knowledge Library and research agent</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Available in Release v0.22</span>
-              <p class="matrix-item__text">
-                Chat supports multimodal attachments (screenshots, tables, text, <code>PDF</code>, <code>DOCX</code>, frame extraction from videos up to 10 MB / 10 min), a built-in <strong>Knowledge Library</strong> (saving materials, searching, and reading with source and page citations), live <strong>web search</strong>, and delegation of research questions to a <strong>child researcher subagent</strong>.
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Readiness &amp; Acceptance Boundary</span>
-              <p class="matrix-item__text">
-                Included in the published <code>v0.22.6-alpha</code> installer (the child researcher has access only to the Knowledge Library and web search without trading account access; a separate live acceptance check of delegation to the child researcher on the rig is scheduled as a standalone follow-up check). Coordinating multiple <em>trading</em> executor subagents belongs to the planned portfolio milestone.
-              </p>
-            </div>
+            <p class="matrix-item__text">Attach documents and images to chats, add resources to the library, and delegate source research to a research agent.</p>
           </article>
 
           <!-- 7a -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">In Release v0.22</span>
-              <span class="badge badge--inprogress">Delivered since v0.15; live acceptance not claimed on the showcase</span>
-              <h3 class="matrix-item__title">Strategy Catalog &amp; Unified Control Desk</h3>
+              <span class="badge badge--released">Available</span>
+              <h3 class="matrix-item__title">Strategy catalogue and Control Panel</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Available in Release v0.22</span>
-              <p class="matrix-item__text">
-                Strategy catalog in Agent Studio: implemented trading strategies and registered authored strategies with one recommended version per family, saved configurations kept without silently swapping the version, archiving and restoring authored versions, deleting an unregistered draft from its chat card, and a shortcut from Studio to create a strategy in Chat. Unified Control Desk: connecting and checking the MT5 account before an agent is activated (balance, equity, broker-confirmed account type, and data freshness) without starting trading, a launch-readiness panel, separate actions for Stop (no new entries; protection and <code>trailing-stop</code> of open positions continue until the broker confirms zero open positions), revoking order permission, closing positions, and a permanent emergency core stop that distinguishes a confirmed stop from an unconfirmed one, a Service Checks section, risk settings in the Studio "Risk" tab, and prop-firm rules in the "Prop Firms" section.
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Readiness &amp; Acceptance Boundary</span>
-              <p class="matrix-item__text">
-                Included in the published <code>v0.22.6-alpha</code> installer (release notes and the release source revision). No live acceptance report for these scenarios is published on the showcase, so they are not marked as accepted.
-              </p>
-            </div>
+            <p class="matrix-item__text">Choose built-in and custom strategy versions. In the Control Panel, you can connect an account, prepare to run, stop new entries, revoke order permission, or close positions.</p>
           </article>
 
           <!-- 7b -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">In Release v0.22</span>
-              <span class="badge badge--inprogress">Delivered since v0.15; live acceptance not claimed on the showcase</span>
-              <h3 class="matrix-item__title">Market Data, History &amp; Signal Check on History (Replay)</h3>
+              <span class="badge badge--released">Available</span>
+              <h3 class="matrix-item__title">Market history and Replay</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Available in Release v0.22</span>
-              <p class="matrix-item__text">
-                A strategy can request up to 500 closed candles of its timeframe and up to three higher timeframes; at decision time it sees only bars that have already closed, and the completeness, freshness, and between-session gaps of the history are checked and recorded. The exact broker symbol is bound to the account with its full specification and re-checked before execution. Checking a written strategy is split into levels: draft saved, code checked on synthetic bars, and Replay — running the same logic window by window on a saved snapshot of real history. An authored strategy in the new format becomes selectable only after a passed Replay; "One-shot market check (no trades)" is kept separate from Replay and from trading admission.
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Readiness &amp; Acceptance Boundary</span>
-              <p class="matrix-item__text">
-                Replay only counts strategy signals and <strong>is not a backtest</strong>: its report has no trade execution, profit, equity, or returns; a cancelled or interrupted run never counts as passed. No backtest is offered in this delivery. Included in the published <code>v0.22.6-alpha</code> installer; no live acceptance report is published on the showcase.
-              </p>
-            </div>
+            <p class="matrix-item__text">Run strategy logic on saved market history. Replay shows signals. Replay excludes trade execution, profit, and returns.</p>
           </article>
 
           <!-- 7c -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">In Release v0.22</span>
-              <span class="badge badge--inprogress">Delivered in v0.16; live acceptance not claimed on the showcase</span>
-              <h3 class="matrix-item__title">About Window, Diagnostic Report, Update &amp; Sign-In Experience</h3>
+              <span class="badge badge--released">Available</span>
+              <h3 class="matrix-item__title">About and support reports</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Available in Release v0.22</span>
-              <p class="matrix-item__text">
-                About window in the Control Desk: build passport (version, short revision with a copy button, channel, build date), application update controls, "What's new" from the bundled changelog for the current version and a downloaded update, and a connectivity check of the server and the memory database. A one-button anonymized diagnostic report with a <code>#GB-XXXXXX</code> reference code from the About window and from the startup- and update-failure service windows, even when the local server could not start (the code is copied to the clipboard; the report is saved to a file if there is no connection); personal paths, user names, keys, passwords, and account numbers are hidden automatically. A single compact frameless startup splash screen and a full service window on a startup failure. The FTMO sign-in window is a compact single-column 468 px window with a header in the Control Desk palette and a "Back" button; the stuck "Reading the cabinet…" status is fixed by a two-phase session check that separates an authorization refusal from temporary network failures. Keyboard focus contrast on prop-firm cards and the About button is increased.
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Readiness &amp; Acceptance Boundary</span>
-              <p class="matrix-item__text">
-                Included in the published <code>v0.22.6-alpha</code> installer (release notes and the release source revision). No live acceptance report for these scenarios is published on the showcase, so they are not marked as accepted.
-              </p>
-            </div>
+            <p class="matrix-item__text">The About window shows the version, changelog, and available updates. Save an anonymised report and attach it to a support request.</p>
           </article>
 
           <!-- 7d -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">In Release v0.22</span>
-              <span class="badge badge--inprogress">Delivered in v0.17; live acceptance not claimed on the showcase</span>
-              <h3 class="matrix-item__title">AI Core Choice in Chat, Decision Memory &amp; Ordered Control Desk</h3>
+              <span class="badge badge--released">Available</span>
+              <h3 class="matrix-item__title">AI providers and decision history</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Available in Release v0.22</span>
-              <p class="matrix-item__text">
-                The main chat runs on any core connected and enabled in Settings: <strong>Claude CLI</strong>, <strong>Codex CLI</strong>, <strong>Antigravity CLI</strong>, <strong>Kimi CLI</strong>, the <strong>OpenAI</strong>, <strong>Claude</strong>, <strong>Gemini</strong>, and <strong>OpenRouter</strong> APIs, or a local <strong>Ollama</strong>. The menu is split into "Core / Model / Thinking": unavailable cores are folded away with a clear reason, and the model list shows current chat models, with the full list one click away. CLI cores run isolated from the user's own developer instructions, hooks, MCP servers, and tools while keeping the user's sign-in; API keys are taken from the system credential store at call time. Decision memory is split into four categories — accepted trades, waiting (HOLD), rejected by risk, and core errors — with a bot activity log in Memory and recent events in the Control Desk (AI call duration, failure reason, whether the core initiated or filtered a decision, <code>trailing-stop</code> events); a regular HOLD is shown as a neutral status. Strategies on FTMO accounts no longer need a manual "Behavior Review": catalog strategies carry the release's built-in attestation, and other strategies are admitted by default unless a blocking conflict is recorded for the exact version. The Control Desk keeps messages inside the action panel, folds a passed readiness checklist under "Details (N/N)", connects the MT5 account from Settings on demand when you prepare a launch or run a one-off market review (MT5 is not started at program launch), ties readiness marks to the current session, and moves the emergency core stop into a separate block with two-step confirmation. Since <code>v0.17.2</code>, background CLI calls on Windows run without flashing terminal windows. Since <code>v0.17.3</code>, the Control Desk shows the connected account's balance and equity; the "Create API key" button on API provider cards only opens the provider's official key page in the browser (the key is not created or stored automatically); "Refresh models" loads the current model list for API providers and Ollama; and the Claude API works correctly in chat and in the trading cycle.
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Readiness &amp; Acceptance Boundary</span>
-              <p class="matrix-item__text">
-                Included in the published <code>v0.22.6-alpha</code> installer (release notes and the release source revision). No live acceptance report for these scenarios is published on the showcase, so they are not marked as accepted. The FTMO admission rule is the program's own setting and does not mean an approval by FTMO.
-              </p>
-            </div>
+            <p class="matrix-item__text">Choose a connected model, including local Ollama. The Control Panel logs agent decisions, waiting states, risk blocks, and errors.</p>
           </article>
 
           <!-- 7e -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">In Release v0.22</span>
-              <span class="badge badge--inprogress">Delivered in v0.18; live acceptance not claimed on the showcase</span>
-              <h3 class="matrix-item__title">Parallel Trading Agents, Shared Account Risk &amp; Background MT5</h3>
+              <span class="badge badge--released">Available</span>
+              <h3 class="matrix-item__title">Multiple agents and shared risk</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Available in Release v0.22</span>
-              <p class="matrix-item__text">
-                Several trading agents run their own trading cycles in parallel, each with its own account snapshot. Agents on the same account share one risk control, and a trade with an unknown outcome keeps its risk reserved until the broker history confirms it. Each account gets its own background MT5 instance that does not interfere with the user's own MT5 terminal; applying one agent's configuration keeps the other applied agents; protective stops cover all Golden Breeze positions on the agent's symbol; the Control Desk has a pinned panel of running agents.
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Readiness &amp; Acceptance Boundary</span>
-              <p class="matrix-item__text">
-                Included in the published <code>v0.22.6-alpha</code> installer (release notes and the release source revision). No live acceptance report for these scenarios is published on the showcase, so they are not marked as accepted. Portfolio and capital management remain planned. After updating to <code>v0.18.0-alpha</code>, versions <code>0.17.3-alpha</code> and earlier cannot open the updated data; returning requires restoring the backup made before the update.
-              </p>
-            </div>
+            <p class="matrix-item__text">Agents can trade in parallel. Agents on the same account share its risk limit. Golden Breeze runs a separate background MT5 terminal for each account.</p>
           </article>
 
           <!-- 7f -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">In Release v0.22</span>
-              <span class="badge badge--inprogress">Delivered in v0.19; live acceptance not claimed on the showcase</span>
-              <h3 class="matrix-item__title">Graphical Control Desk: Live MT5 Chart, Strategy Layers &amp; Decision Breakdown</h3>
+              <span class="badge badge--released">Available</span>
+              <h3 class="matrix-item__title">MT5 chart and decision details</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Available in Release v0.22</span>
-              <p class="matrix-item__text">
-                A live candle chart from the MT5 terminal: the last candle moves with the price, zooming and history scrolling are available, and when several agents are running, the chart, cards, and breakdown of the selected agent come from the terminal of its account. Lines of the applied strategy over the visible history (for the breakout strategy: the price channel boundaries, the breakout threshold, and the calculation window; the strategy itself computes the values), marks for strategy signals, AI core decisions, and broker-confirmed trades, and entry, stop, and target lines of an open position with the trailing-stop steps. A breakdown of the selected decision along "Strategy → Core → Broker"; a trial decision is labelled "Dry-run entry" without any message that an order was sent. "Live Quote", "Market &amp; Session Context" (refreshes on its own; the "One-shot market check (no trades)" remains a separate action), and "Event Feed" cards. A Control Desk layout built around a working session: before launch, preparation and control; while running, the chart takes priority with the selected agent's breakdown, risk, and controls; a targeted stop shows the agent name and a masked account number. The chart reads the instruments visible in the terminal's Market Watch and reports when a symbol is hidden.
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Readiness &amp; Acceptance Boundary</span>
-              <p class="matrix-item__text">
-                Included in the published <code>v0.22.6-alpha</code> installer (release notes and the release source revision); there was no separate <code>v0.19.0</code> release for clients. No live acceptance report for these scenarios is published on the showcase, so they are not marked as accepted; acceptance of trading on a <code>Real</code> account is not claimed.
-              </p>
-            </div>
+            <p class="matrix-item__text">The chart shows strategy levels, signals, agent decisions, broker executions, and open position details. Symbols come from the terminal’s Market Watch.</p>
           </article>
 
           <!-- 8 -->
           <article class="matrix-item" data-status="planned">
             <div class="matrix-item__head">
               <span class="badge badge--planned">Planned</span>
-              <h3 class="matrix-item__title">Dedicated TradeLocker Integration, Platform Catalog &amp; Access Design</h3>
+              <h3 class="matrix-item__title">TradeLocker and platform access</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Target Track</span>
-              <p class="matrix-item__text">
-                Developing the TradeLocker trading connector, onboarding additional prop firms via a unified extensible adapter registry, and designing the access key and closed beta tier architecture (<code>Free</code> / <code>Pro</code> / <code>Tester</code>).
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Readiness &amp; Acceptance Boundary</span>
-              <p class="matrix-item__text">
-                In the current release, MetaTrader 5 (MT5) is the active trading connector and FTMO is the supported prop-firm integration. TradeLocker integration is a planned stage, and licensing &amp; access tiers are in the design stage (plans, pricing, and sales terms are not yet approved).
-              </p>
-            </div>
+            <p class="matrix-item__text">TradeLocker, new integrations for prop firms, and additional access options are planned. Pricing and tiers are pending.</p>
           </article>
 
           <!-- 9 -->
           <article class="matrix-item" data-status="planned">
             <div class="matrix-item__head">
               <span class="badge badge--planned">Planned</span>
-              <h3 class="matrix-item__title">Portfolio Management, Saved Workflows &amp; Capital Allocation</h3>
+              <h3 class="matrix-item__title">Portfolio and workflows</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Target Track</span>
-              <p class="matrix-item__text">
-                Scaling multi-agent trading: portfolio coordination of specialized trading agents across instruments and sessions, saved multi-step workflows, capital allocation, end-to-end portfolio risk governance, and market regime analytics.
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Readiness &amp; Acceptance Boundary</span>
-              <p class="matrix-item__text">
-                Parallel trading cycles of several agents, shared account risk control, and background MT5 instances per account are included in <code>v0.18.0-alpha</code> (see the card above). Still planned: a dedicated capital allocation model, portfolio drawdown limits, and independent acceptance.
-              </p>
-            </div>
+            <p class="matrix-item__text">Portfolio-level agent coordination, capital allocation, drawdown limits, and saved workflows are planned.</p>
           </article>
 
           <!-- 10 -->
           <article class="matrix-item" data-status="deferred">
             <div class="matrix-item__head">
               <span class="badge badge--deferred">Deferred</span>
-              <h3 class="matrix-item__title">Expanded Studio with Code Editor, Authenticode &amp; Custom Domain</h3>
+              <h3 class="matrix-item__title">Editor, backtesting, certificate, and domain</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">What Is Deferred</span>
-              <p class="matrix-item__text">
-                A standalone built-in code editor for manual programming in Studio and a custom deep historical backtesting engine with dataset management (baseline in-chat code generation and synthetic-bar verification were implemented in the 0.13–0.14-alpha cycle, and the signal check on history (Replay) in v0.15; Replay does not replace a backtest), as well as purchasing a paid Authenticode certificate and a custom domain.
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Current Policy</span>
-              <p class="matrix-item__text">
-                A paid Windows Authenticode certificate and custom domain are deferred until the product reaches profitability. Meanwhile, HTTPS update delivery and cryptographic manifest signature verification (Ed25519) operate as standard.
-              </p>
-            </div>
+            <p class="matrix-item__text">An integrated strategy editor, a historical backtesting engine, a Windows Authenticode certificate, and a dedicated domain are deferred.</p>
           </article>
         </div>
-
-        <div class="panel-card" style="margin-top: 20px;">
-          <h3 class="panel-card__title">What Changed in v0.22.6-alpha (Windows x64 and macOS, December 2, 2026)</h3>
-          <p style="margin-top: 0; margin-bottom: 0; font-size: 0.92rem; color: var(--text-secondary);">
-            New in the Windows x64 and macOS packages: one way to execute orders through MetaTrader 5 — you bind an account to an agent and press “Start”; the agent passes the order to the session of the bound account and receives the broker’s answer. The account type the broker reports (Demo or Real) is shown as a badge and does not affect the start; in earlier packages the account process executed an agent’s orders only on a demo account. Agents saved earlier with the “MT5 Demo” mode work on the bound account without being recreated; the button that starts trading in the Control Desk is called “Start”. If the broker rejects an order, the Control Desk log shows the reason and the rejection code. If the program cannot read the state of an account terminal, it does not show “Connected” for more than a few seconds: it names the loss of the session, stops trading on the account and restores the session by itself; “Connect” on such an account rebuilds the session, and “Disconnect” no longer ends with an error — the known limitation of v0.22.5-alpha is removed. After the terminal window of an idle account is closed, the Control Desk immediately says “Terminal closed”. The update and rollback tool on macOS recognises a running program even when its path goes through a symbolic link; a rollback with data restoration can be repeated with the same command. On Windows x64, v0.22.6-alpha is the first package after v0.22.3-alpha: v0.22.4-alpha and v0.22.5-alpha were not published for Windows separately, so their changes (below) reach Windows with this release; an installed v0.22.3-alpha finds and downloads v0.22.6-alpha by itself and installs it with the “Update” button (<code>stable</code> channel). macOS: the installed program updates itself — checked on GitHub build servers for both architectures: the published 0.22.5-alpha updated itself to 0.22.6-alpha with data preserved; an update through the program has not yet been observed live on a user's Mac, and if the program does not offer the update, download the package from this page. Checks of this very release: automated tests on Ubuntu and Windows; on GitHub build servers — a clean installation, an update from the previous client and data preservation: on macOS Apple Silicon and macOS Intel from 0.22.5-alpha (the program updated itself), on Windows from 0.22.3-alpha (an installed v0.22.3-alpha was updated to v0.22.6-alpha, data and a backup copy were preserved). Verified live on an Apple Silicon Mac on the acceptance build of the same order-execution revision (December 2, 2026, FTMO demo account): an ordinary “Start” for two agents, including one saved by an earlier build with the “MT5 Demo” mode; an agent sent an order on its own decision, the broker executed it, the stop and the take-profit were confirmed; the account terminal restarted while two agents were running — the loss was noticed in under a second, the session was restored in 12 s and trading did not resume by itself. The rollback on macOS was verified live on an isolated copy: 0.22.6 → 0.22.5, the program and the data in place. Verified live on a Windows x64 PC (a dedicated acceptance rig, the acceptance build of the same revision, December 2, 2026, FTMO demo account): installation over the previous build with data preserved; connecting a demo account; an ordinary “Start” of an agent; the account terminal restarted by itself while an agent was running — the loss was noticed in 2.3 s, the session was restored in 5.8 s and trading did not resume by itself; “Disconnect” and “Connect”; the reason for a refused login was named (4 of 4); Codex CLI from the Microsoft Store. The rollback on Windows was verified live on the rig: an update to a deliberately faulty build returned the previous version in 15 s, the data matched. These are checks of the acceptance build on the acceptance rig, not of the published installer. Not verified live on Windows: an agent’s order (the strategy gave no entry during the check) and a <code>Real</code> account. Not verified live on a Mac with an Intel processor and not on a <code>Real</code> account: execution on an account labelled Real is confirmed by automated tests only. The “verified live” lists of earlier releases stay with their versions and are not carried over to v0.22.6-alpha.
-          </p>
-        </div>
-        <div class="panel-card" style="margin-top: 20px;">
-          <h3 class="panel-card__title">What Changed in v0.22.5-alpha (macOS, December 2, 2026)</h3>
-          <p style="margin-top: 0; margin-bottom: 0; font-size: 0.92rem; color: var(--text-secondary);">
-            New in the macOS packages: if the MetaTrader terminal of an account restarts by itself, the program notices it within a second, disarms trading, restores the connection and immediately checks the open positions on the new session; trading does not resume by itself. While the account session is lost or being restored, the account card, the Control Desk and the safe-stop check say so plainly and offer “Reconnect” and “Disconnect”, which also work during the recovery. If MetaTrader refuses a login (for example, because of a wrong account number), the program names the reason — the known limitation of v0.22.4-alpha is removed. The Control Desk and the safe-stop check no longer freeze while the account terminal is connecting, and the Control Desk chart is not restarted on a closed or restarted terminal. The program’s logs no longer contain the full account number or the balance. For Windows (in force since v0.22.6-alpha, the first Windows package after v0.22.3-alpha): the first MT5 connection on a new PC, Codex CLI from the Microsoft Store and the “Risk” tab in Studio. Known limitation of v0.22.5-alpha: occasionally, after the account terminal restarts by itself, the program does not notice the loss of the session and keeps showing “Connected” (seen with very frequent safe-stop check requests); what to do: press “Disconnect” (it may answer with an error, but the account will be disconnected), then “Connect”; the fix came out in v0.22.6-alpha. v0.22.5-alpha was not published for Windows: Windows went on from v0.22.3-alpha to v0.22.6-alpha, and these changes reach Windows with v0.22.6-alpha. macOS: the installed program updates itself — checked on GitHub build servers for both architectures: the published 0.22.4-alpha updated itself to 0.22.5-alpha with data preserved; an update through the program has not yet been observed live on a user's Mac, and if the program does not offer the update, download the package from this page. Checks of this very release: automated tests on Ubuntu and Windows; on GitHub build servers — a clean installation, an update from the previous client and data preservation: on macOS Apple Silicon and macOS Intel from 0.22.4-alpha (the program updated itself), on Windows from 0.22.3-alpha (this package was not published for Windows). Verified live on an Apple Silicon Mac on the acceptance build of the same revision (December 2, 2026, demo account): the account terminal restarted by itself while an agent was running — the loss was noticed in 0.9 s, the connection was restored in 12 s and trading did not resume by itself; “Disconnect” and “Reconnect” during the recovery; the reason for a refused login was named. The rollback on macOS was verified live on an isolated copy: 0.22.5 → 0.22.4, the program and the data in place. Not verified live on a Mac with an Intel processor. The “verified live” lists of earlier releases stay with their versions and are not carried over to v0.22.5-alpha.
-          </p>
-        </div>
-        <div class="panel-card" style="margin-top: 20px;">
-          <h3 class="panel-card__title">What Changed in v0.22.4-alpha (macOS, December 1, 2026)</h3>
-          <p style="margin-top: 0; margin-bottom: 0; font-size: 0.92rem; color: var(--text-secondary);">
-            New in the macOS packages: the account card in “Settings” itself shows that the account session has ended (for example, after the MT5 terminal window is closed): before, “Connected” and the old balance stayed until you left the section and came back; while a program update is waiting for a safe stop, the Control Desk says that the program is updating and that starting an agent is unavailable until the update finishes; right after “Update” is pressed, the update window shows that the update is being prepared; the installed program’s log is fuller (service events) — this helps with analysing support requests. Known limitation of v0.22.4-alpha: if MetaTrader refuses a login (for example, “Invalid account”), the program may still show “reason not established”; the fix came out in v0.22.5-alpha. v0.22.4-alpha was not published for Windows: Windows went on from v0.22.3-alpha to v0.22.6-alpha, and these changes reach Windows with v0.22.6-alpha. macOS: the installed program updates itself — checked on GitHub build servers for both architectures: the published 0.22.3-alpha updated itself to 0.22.4-alpha with data preserved; an update through the program has not yet been observed live on a user's Mac, and if the program does not offer the update, download the package from this page. Checks of this very release: automated tests on Ubuntu and Windows; on GitHub build servers — a clean installation, an update from 0.22.3-alpha and data preservation on macOS Apple Silicon and macOS Intel (and, for the candidate, on Windows; this package was not published for Windows). Verified live on an Apple Silicon Mac on the acceptance build of the same revision (December 1, 2026, demo account): installation and version; the account card itself showed that the terminal had closed 2.3 s after the account session ended; connecting with the card's button; service events in the log. Not verified live on a Mac: the texts shown while an update is waiting. Did not pass: the program naming the reason for a refused login (see the known limitation). Not verified live on a Mac with an Intel processor. The “verified live” lists of earlier releases stay with their versions and are not carried over to v0.22.4-alpha.
-          </p>
-        </div>
-
-        <div class="panel-card" style="margin-top: 20px;">
-          <h3 class="panel-card__title">What Changed in v0.22.3-alpha (Windows and macOS, November 30, 2026)</h3>
-          <p style="margin-top: 0; margin-bottom: 0; font-size: 0.92rem; color: var(--text-secondary);">
-            New for Windows x64 and macOS: in “Settings → Cores”, for Claude SDK, Gemini SDK, OpenAI API (Codex) and OpenRouter you can see which API key is connected (a mask: the beginning and the end of the key, not the whole key), where it is stored and whether the provider has accepted it — “accepted by the provider”, “saved, not verified” or “rejected by the provider (HTTP 401)”; before, a key the provider had stopped accepting was still shown as connected with a green dot; “Refresh models” and “Save and verify” name the real reason for a refusal with the HTTP code (key rejected, key denied access, the provider did not respond — try again), and a key that fails verification is not saved; Studio shows the same key state, and a core with a rejected key is not offered as connected. Windows: the installed program finds the new version on its own; installation starts with the “Update” button. macOS: the installed program also updates itself — checked on GitHub build servers for both architectures: the published 0.22.2-alpha updated itself to 0.22.3-alpha with data preserved (earlier the published 0.22.0-alpha did the same, to 0.22.2-alpha); an update through the program has not yet been observed live on a user's Mac, and if the program does not offer the update, download the package from this page. Checks of this very release: automated tests on Ubuntu and Windows; on GitHub build servers — a clean installation, an update from the previous release and data preservation on Windows, macOS Apple Silicon and macOS Intel. v0.22.3-alpha was not verified live on a user's machine: the release does not change account connection, stopping the program, orders or risk. The “verified live” lists of earlier releases stay with their versions and are not carried over to v0.22.3-alpha (including the Control Desk chart checks on the v0.22.2 acceptance builds: a Windows PC, eight steps, and an Apple Silicon Mac). The packages of this release for Windows x64 and macOS are superseded by v0.22.6-alpha.
-          </p>
-        </div>
-
-        <div class="panel-card" style="margin-top: 20px;">
-          <h3 class="panel-card__title">What Changed in v0.22.2-alpha (Windows and macOS, November 29, 2026)</h3>
-          <p style="margin-top: 0; margin-bottom: 0; font-size: 0.92rem; color: var(--text-secondary);">
-            New for Windows x64 and macOS: the Control Desk chart is ready before the Control Desk is opened — the program reads the market in the background from the moment the account is connected and the agent configuration is applied, so the candles are visible as soon as the Control Desk opens; switching to another section or minimizing the window does not stop the observation — on return the candles, the zoom and the selected range are where they were, anything missed is filled in without an empty screen, and starting or stopping trading does not reset the chart; on macOS the chart no longer stays empty with the message “Starting market reading…” when a disk image (for example, an installer) was open at the moment the account terminal started — before, this silently blocked market reading; the chart tells “history is not ready yet” from “no fresh quotes” and names the reason for the wait, and “Ticks stopped” is shown only when the market is open, the terminal responds and there has been no tick for more than a minute. Windows: the installed program finds the new version on its own; installation starts with the “Update” button. macOS: the installed program also updates itself — checked on GitHub build servers for both architectures: the published 0.22.0-alpha updated itself to 0.22.2-alpha with data preserved; an update through the program has not yet been observed live on a user's Mac, and if the program does not offer the update, download the package from this page. Verified live on a Windows PC on the acceptance build of the same revision (8 steps): candles received before the Control Desk was opened (the first candle 1.4 s after the account connected), opening the Control Desk — candles in 0.66 s, returning to the Control Desk after 130 s in another section and after 130 s with the window minimized — candles at once, the same zoom and range, no gaps; disconnecting and reconnecting the account; starting and stopping trading on a demo account without resetting the chart; a program update with the account connected; closing the terminal window. Verified live on an Apple Silicon Mac on the installed acceptance build: candles before the Control Desk was opened (about 2 s after the account connected), opening the Control Desk — candles in 0.2 s, returning after two minutes — at once, no gaps; loss and restoration of the connection; a minimized window on the Mac was not checked, and it has not been verified live on a real Intel Mac (the package was accepted on the build server). Windows and macOS are again in one release with one version.
-          </p>
-        </div>
-
-        <div class="panel-card" style="margin-top: 20px;">
-          <h3 class="panel-card__title">What Changed in v0.22.1-alpha (Windows, November 29, 2026)</h3>
-          <p style="margin-top: 0; margin-bottom: 0; font-size: 0.92rem; color: var(--text-secondary);">
-            New for Windows x64: the program notices on its own that the MetaTrader 5 window of a trading account has been closed and shows it on the account card (after about 10 seconds) instead of continuing to show “connected”; when a MetaTrader 5 login is refused, the program no longer guesses about an expired demo account and asks you to check the account number, password and server; a program update installs with one click even if the program’s server is busy with a request at that moment, and the banner says what it is waiting for; algorithmic trading in the MetaTrader 5 copy the program prepares is no longer switched off after an account reconnects, and “Prepare for launch” switches it back on by itself; the Control Desk marks the result of a preparation made before an account reconnected as a past one and offers “Check again”. The installed program finds the new version on its own; installation starts with the “Update” button (checked on 29.11.2026: an installed 0.21.1-alpha found and downloaded 0.22.1-alpha 10 minutes after publication). Verified live on a Windows PC on the acceptance build from the same revision: closing the terminal, a refused login, the one-click update, algorithmic trading, the Control Desk; not verified live: an update while an agent’s trading cycle is running. This release has no macOS packages (macOS packages are in v0.22.0-alpha, v0.22.2-alpha, v0.22.3-alpha, v0.22.4-alpha, v0.22.5-alpha and v0.22.6-alpha).
-          </p>
-        </div>
-
-        <div class="panel-card" style="margin-top: 20px;">
-          <h3 class="panel-card__title">What Changed Since the Previous Release (v0.20.0-alpha, November 26, 2026)</h3>
-          <p style="margin-top: 0; margin-bottom: 0; font-size: 0.92rem; color: var(--text-secondary);">
-            Compared with release <code>v0.20.0-alpha</code> (published November 26, 2026), release <code>v0.21.1-alpha</code> adds the following for the user. New: the strategy "Breakout with multi-timeframe confirmation" now works on the gold symbol of your broker, including names with a broker suffix (for example XAUUSD.a or XAUUSDm), not only on XAUUSD (the timeframe is still M5; earlier versions of the strategy are unchanged); in Studio the list of built-in strategies is visible right after installation, before an account is connected and an instrument is chosen, with the note "Becomes available once an account is connected and an instrument is chosen"; the main agent in chat can read the platform data it needs to write and debug strategies: the strategy catalog (built-in and its own) with limits and check status, the parameters and code of the strategies it wrote, trading agents with their settings and cycle state, agent decisions with errors, and closed trades with results. The agent only reads this data: it does not trade and does not select, apply or launch a strategy or an agent — you still do that in Studio and the Control Desk; what was read is shown under the answer in a "Platform data" card, and the agent shows strategy code only when you ask. Changed: the chat is simplified (the "From Studio" badge, the launch-state icon, the bottom subtask strip, the "Clarify" button with a second field, the "Read-only" label and service progress lines are removed); while the agent answers, an ordinary typing indicator is shown and the send button becomes a "Stop" button in the same place (Enter does not send a new question meanwhile); a request from Studio goes into the input field even when the chat is already open and does not erase what you are typing; the conversation list can be collapsed and expanded at any window width and the choice is remembered; the input field grows with the text; the program name next to the menu collapse button no longer touches it. Fixed: a new agent shows the base strategy right away (it is selected in the draft from creation; nothing is started or enabled); the chat works on any connected core and no longer shows the false "Claude CLI not found" warning when Claude is not installed but another core (for example Antigravity or Codex) is connected and ready, and if no core is connected the chat says so and points to Settings → "Cores"; long thinking modes are no longer cut off at the second minute (the wait for the model answer depends on the thinking level, from two minutes for low to ten for maximum); when an answer fails, the chat shows the concrete reason and, on a timeout, suggests a lower thinking level or a retry. Hosted acceptance of the candidate (clean install and update from v0.20.0-alpha with data preserved) passed; this is a delivery check, not live trading acceptance. The release <code>v0.21.0-alpha</code> was not published to clients: its build check failed, so its content arrives for the first time in <code>v0.21.1-alpha</code>. The capabilities of <code>v0.20</code> and earlier releases remain in the release. A published release does not mean completed live acceptance: no <code>v0.21</code> acceptance report is published on the showcase.
-          </p>
-        </div>
-
-        <p style="margin-top: 20px; margin-bottom: 0; font-size: 0.9rem; color: var(--text-secondary);">
-          Detailed repository documents:
-          <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/en/roadmap.md">Capabilities &amp; Roadmap (docs/en/roadmap.md)</a> ·
-          <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/en/first-start.md">Installation &amp; First Start (docs/en/first-start.md)</a>
+        <p class="section__subtitle" style="margin-top: 24px;">
+          <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/en/roadmap.md">Feature roadmap</a>
         </p>
       </div>
     </section>
@@ -1320,9 +924,74 @@
             Download Golden Breeze &amp; Get Started
           </h2>
           <p class="section__subtitle">
-            Initial installation is performed using the standalone <strong>FirstInstall</strong> package for Windows 10/11 x64 and macOS (Apple Silicon and Intel). GitHub's auto-generated <em>Source code (zip / tar.gz)</em> archives contain only the files of this web showcase and are not the application installer.
+            Download the FirstInstall package for Windows 10/11 x64 or macOS (Apple Silicon or Intel).
           </p>
         </div>
+
+        <aside class="release-card" aria-labelledby="release-card-heading">
+          <div class="release-card__header">
+            <div>
+              <p class="release-card__meta">Published Release · Channel stable</p>
+              <h2 id="release-card-heading" class="release-card__title">Golden Breeze v0.22.6-alpha</h2>
+            </div>
+            <span class="badge badge--released">Alpha · 02.12.2026</span>
+          </div>
+
+          <div class="release-card__specs">
+            <div class="spec-box">
+              <span class="spec-box__label">Installer Package</span>
+              <span class="spec-box__value">FirstInstall (Windows x64; macOS: Apple Silicon and Intel)</span>
+            </div>
+            <div class="spec-box">
+              <span class="spec-box__label">File Size</span>
+              <span class="spec-box__value">389.7 MiB (408,608,136 B)</span>
+            </div>
+          </div>
+
+          <div class="hash-box">
+            <div class="hash-box__header">
+              <span class="hash-box__label">SHA-256 for GoldenBreeze-FirstInstall-0.22.6-alpha.exe</span>
+              <button class="copy-btn" type="button" data-copy-target="hero-sha256">
+                Copy SHA-256
+              </button>
+            </div>
+            <code id="hero-sha256" class="hash-box__code">09fea71eab709ccc2e84228764084d190037135d2707dc46d1d630d1a905d29f</code>
+          </div>
+
+          <p class="release-card__meta">
+            Verifying SHA-256 confirms an exact byte-for-byte match between the downloaded file and the published release artifact.
+          </p>
+
+          <div class="hash-box">
+            <div class="hash-box__header">
+              <span class="hash-box__label">SHA-256 of file GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg (586.2 MiB (614,645,053 B))</span>
+              <button class="copy-btn" type="button" data-copy-target="hero-sha256-mac-arm64">
+                Copy SHA-256
+              </button>
+            </div>
+            <code id="hero-sha256-mac-arm64" class="hash-box__code">dff83870a6e736cb4f5aa34c4e5c4ee8e692ddc2982ba72e97f525b422f9b307</code>
+          </div>
+
+          <div class="hash-box">
+            <div class="hash-box__header">
+              <span class="hash-box__label">SHA-256 of file GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg (624.5 MiB (654,809,234 B))</span>
+              <button class="copy-btn" type="button" data-copy-target="hero-sha256-mac-x64">
+                Copy SHA-256
+              </button>
+            </div>
+            <code id="hero-sha256-mac-x64" class="hash-box__code">d5eb121b10b5691ba121cb01af281838b86ca0b6608afa01a11f2cc2a1921184</code>
+          </div>
+
+          <div class="release-card__links">
+            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha.exe.sha256">.sha256 file</a>
+            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/build-manifest.json">build-manifest.json</a>
+            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/first-install.json">first-install.json</a>
+            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/first-install.json.sig">Manifest signature .sig</a>
+            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg.sha256">.sha256 · mac-arm64</a>
+            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg.sha256">.sha256 · mac-x64</a>
+            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases">All Releases</a>
+          </div>
+        </aside>
 
         <div class="two-col-grid">
           <!-- Left column: Download & verification -->
@@ -1354,7 +1023,7 @@
             </div>
 
             <ul class="checklist" style="margin-bottom: 0;">
-              <li>Windows x64 is at v0.22.6-alpha (the link, file name and <code>SHA-256</code> above); macOS is at v0.22.6-alpha (section “Download for macOS” below). An installed v0.22.3-alpha on Windows finds and downloads v0.22.6-alpha by itself and installs it with the “Update” button; v0.22.4-alpha and v0.22.5-alpha were not published for Windows separately.</li>
+              <li>On Windows, v0.22.3-alpha downloads v0.22.6-alpha. Select “Update” to install it.</li>
               <li>
                 Reference SHA-256 for <code>v0.22.6-alpha</code>:<br>
                 <code>09fea71eab709ccc2e84228764084d190037135d2707dc46d1d630d1a905d29f</code>
@@ -1377,7 +1046,7 @@
               </li>
               <li>
                 <strong>Trading Workflow in the Control Desk:</strong><br>
-                select agent profile and account → <code>One-shot market check (no trades)</code> → <code>Prepare launch</code> → <code>Start Trading</code> → position management within risk limits → <code>Stop</code>.
+                select agent profile and account → <code>One-shot market check (no trades)</code> → <code>Prepare launch</code> → <code>Start</code> → position management within risk limits → <code>Stop</code>.
               </li>
               <li>
                 <strong>One-Click Auto-Update (stable channel):</strong> after initial installation, updates are delivered directly from Golden Breeze's HTTPS update server (without GitHub). The application verifies the <strong>Ed25519</strong> cryptographic manifest signature and notifies you: <em>"A new version has been downloaded"</em>.
@@ -1399,12 +1068,12 @@
             <ul class="checklist">
               <li>
                 <strong>Apple Silicon (<code>mac-arm64</code>):</strong><br>
-                <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg">GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg</a> (<code>614,645,053</code> bytes / <code>586.2 MiB</code>) · <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg.sha256">.sha256</a><br>
+                <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg">GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg · macOS 14.0 (Sonoma) or later</a> (<code>614,645,053</code> bytes / <code>586.2 MiB</code>) · <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg.sha256">.sha256</a><br>
                 SHA-256: <code>dff83870a6e736cb4f5aa34c4e5c4ee8e692ddc2982ba72e97f525b422f9b307</code>
               </li>
               <li>
                 <strong>Intel (<code>mac-x64</code>):</strong><br>
-                <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg">GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg</a> (<code>654,809,234</code> bytes / <code>624.5 MiB</code>) · <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg.sha256">.sha256</a><br>
+                <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg">GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg · macOS 14.0 (Sonoma) or later</a> (<code>654,809,234</code> bytes / <code>624.5 MiB</code>) · <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg.sha256">.sha256</a><br>
                 SHA-256: <code>d5eb121b10b5691ba121cb01af281838b86ca0b6608afa01a11f2cc2a1921184</code>
               </li>
             </ul>
@@ -1422,7 +1091,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg</pr
           </div>
 
           <div class="panel-card">
-            <h3 class="panel-card__title">4. First launch on macOS and what is verified</h3>
+            <h3 class="panel-card__title">First launch on macOS</h3>
             <ul class="checklist">
               <li>Download the <code>.dmg</code> image for your platform and check its <code>SHA-256</code>. The image itself carries no code signature, so its authenticity is confirmed by the checksum alone.</li>
               <li>Open the image and copy <code>Golden Breeze.app</code> to the Applications folder.</li>
@@ -1430,461 +1099,13 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg</pr
               <li>When you first connect an account, macOS may show a system access prompt — allow it.</li>
               <li><strong>For trading</strong> you need MetaTrader 5 for macOS from MetaQuotes (from the MetaQuotes or your broker's website; the App Store version is the mobile one and does not fit): install it, start it once and sign in to your account — Golden Breeze then prepares its own terminal copies by itself. On an Apple Silicon Mac Rosetta is also required: <code>softwareupdate --install-rosetta</code>.</li>
             </ul>
-            <p><strong>What is verified and what is not promised</strong></p>
-            <ul class="checklist" style="margin-bottom: 0;">
-              <li><strong>Verified live (v0.22.0-alpha)</strong> on one Mac (Apple Silicon, macOS 27): installation, connecting an FTMO demo account and one demo trade.</li>
-              <li><strong>Verified live (Control Desk chart, v0.22.2 acceptance; not on v0.22.3-alpha, v0.22.4-alpha, v0.22.5-alpha or v0.22.6-alpha)</strong> on an Apple Silicon Mac on the installed acceptance build: Control Desk chart candles before the Control Desk is opened (about 2 s after the account connects), 0.2 s after opening it, and straight away on returning after two minutes with no gaps; loss and restoration of the connection. A minimized window on the Mac was not checked.</li>
-              <li><strong>Verified live (v0.22.6-alpha, December 2, 2026)</strong> on an Apple Silicon Mac, on the acceptance build of the same order-execution revision, with an FTMO demo account: an ordinary “Start” for two agents, including one saved by an earlier build with the “MT5 Demo” mode; an agent sent an order on its own decision, the broker executed it, the stop and the take-profit were confirmed; the account terminal restarted while two agents were running — the loss was noticed in under a second, the session was restored in 12 s and trading did not resume by itself. The rollback on macOS was verified live on an isolated copy: 0.22.6 → 0.22.5, the program and the data in place.</li>
-              <li><strong>Not verified live on a Mac with an Intel processor.</strong> <strong>Not verified live on a <code>Real</code> account:</strong> execution on an account labelled Real is confirmed by automated tests only; completed live trading acceptance on a <code>Real</code> account is not claimed. <strong>Known limitations of v0.22.6-alpha:</strong> no new ones; the limitation of v0.22.5-alpha (the program occasionally kept showing “Connected” after the account terminal restarted by itself) is fixed.</li>
-              <li><strong>Build servers:</strong> the packages of v0.22.6-alpha were accepted on GitHub build servers: macOS Apple Silicon and Intel — clean installation, update from v0.22.5-alpha (the program updated itself) and data preservation; Windows — clean installation of the published installer, update of an installed v0.22.3-alpha, data preservation and a backup copy.</li>
-              <li><strong>Build server only (v0.22.0-alpha):</strong> the Intel package was built and accepted on the GitHub build server (install, launch, reinstall); it has not been verified live on a real Intel Mac.</li>
-              <li><strong>An installed program on macOS updates itself.</strong> Checked on GitHub build servers for both architectures: the published 0.22.5-alpha updated itself to 0.22.6-alpha with data preserved (earlier the published 0.22.4-alpha did the same, to 0.22.5-alpha, the published 0.22.3-alpha, to 0.22.4-alpha, the published 0.22.2-alpha, to 0.22.3-alpha, and the published 0.22.0-alpha, to 0.22.2-alpha). An update through the program has not yet been observed live on a user's Mac; if the program does not offer the update, download the package from this page.</li>
-            </ul>
+            <p>The app installs macOS updates automatically and preserves your data.</p>
           </div>
         </div>
-
-        <div class="table-wrap" role="region" aria-label="History of published releases in the repository" tabindex="0">
-          <table class="releases-table">
-            <thead>
-              <tr>
-                <th scope="col">Release (Tag)</th>
-                <th scope="col">Published Date</th>
-                <th scope="col">Installer &amp; Channel</th>
-                <th scope="col">Key Release Highlights</th>
-                <th scope="col">Links</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>
-                  <strong>v0.22.6-alpha</strong><br>
-                  <span class="badge badge--released">Current pre-release</span>
-                </td>
-                <td>02.12.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.22.6-alpha.exe</code><br>
-                  <code>GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg</code><br>
-                  <code>GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg</code><br>
-                  Channel: <code>stable</code> · Source SHA: <code>8d3f699c</code>
-                </td>
-                <td>
-                  New in the Windows x64 and macOS packages: one way to execute orders through MetaTrader 5 — you bind an account to an agent and press “Start”; the agent passes the order to the session of the bound account and receives the broker’s answer. The account type the broker reports (Demo or Real) is shown as a badge and does not affect the start; in earlier packages the account process executed an agent’s orders only on a demo account. Agents saved earlier with the “MT5 Demo” mode work on the bound account without being recreated; the button that starts trading in the Control Desk is called “Start”. If the broker rejects an order, the Control Desk log shows the reason and the rejection code. If the program cannot read the state of an account terminal, it does not show “Connected” for more than a few seconds: it names the loss of the session, stops trading on the account and restores the session by itself; “Connect” on such an account rebuilds the session, and “Disconnect” no longer ends with an error — the known limitation of v0.22.5-alpha is removed. After the terminal window of an idle account is closed, the Control Desk immediately says “Terminal closed”. The update and rollback tool on macOS recognises a running program even when its path goes through a symbolic link; a rollback with data restoration can be repeated with the same command. On Windows x64, v0.22.6-alpha is the first package after v0.22.3-alpha: v0.22.4-alpha and v0.22.5-alpha were not published for Windows separately, so their changes (below) reach Windows with this release; an installed v0.22.3-alpha finds and downloads v0.22.6-alpha by itself and installs it with the “Update” button (<code>stable</code> channel). macOS: the installed program updates itself — checked on GitHub build servers for both architectures: the published 0.22.5-alpha updated itself to 0.22.6-alpha with data preserved; an update through the program has not yet been observed live on a user's Mac, and if the program does not offer the update, download the package from this page. Checks of this very release: automated tests on Ubuntu and Windows; on GitHub build servers — a clean installation, an update from the previous client and data preservation: on macOS Apple Silicon and macOS Intel from 0.22.5-alpha (the program updated itself), on Windows from 0.22.3-alpha (an installed v0.22.3-alpha was updated to v0.22.6-alpha, data and a backup copy were preserved). Verified live on an Apple Silicon Mac on the acceptance build of the same order-execution revision (December 2, 2026, FTMO demo account): an ordinary “Start” for two agents, including one saved by an earlier build with the “MT5 Demo” mode; an agent sent an order on its own decision, the broker executed it, the stop and the take-profit were confirmed; the account terminal restarted while two agents were running — the loss was noticed in under a second, the session was restored in 12 s and trading did not resume by itself. The rollback on macOS was verified live on an isolated copy: 0.22.6 → 0.22.5, the program and the data in place. Verified live on a Windows x64 PC (a dedicated acceptance rig, the acceptance build of the same revision, December 2, 2026, FTMO demo account): installation over the previous build with data preserved; connecting a demo account; an ordinary “Start” of an agent; the account terminal restarted by itself while an agent was running — the loss was noticed in 2.3 s, the session was restored in 5.8 s and trading did not resume by itself; “Disconnect” and “Connect”; the reason for a refused login was named (4 of 4); Codex CLI from the Microsoft Store. The rollback on Windows was verified live on the rig: an update to a deliberately faulty build returned the previous version in 15 s, the data matched. These are checks of the acceptance build on the acceptance rig, not of the published installer. Not verified live on Windows: an agent’s order (the strategy gave no entry during the check) and a <code>Real</code> account. Not verified live on a Mac with an Intel processor and not on a <code>Real</code> account: execution on an account labelled Real is confirmed by automated tests only. The “verified live” lists of earlier releases stay with their versions and are not carried over to v0.22.6-alpha.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha">Release page</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha.exe">Download .exe</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg">Download .dmg (Apple Silicon) · macOS 14.0 (Sonoma) or later</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg">Download .dmg (Intel) · macOS 14.0 (Sonoma) or later</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.22.5-alpha</strong><br>
-                  <span class="badge badge--released">Previous release</span>
-                </td>
-                <td>02.12.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.22.5-alpha-mac-arm64.dmg</code><br>
-                  <code>GoldenBreeze-FirstInstall-0.22.5-alpha-mac-x64.dmg</code><br>
-                  Channel: <code>stable</code> · Source SHA: <code>e6671f05</code>
-                </td>
-                <td>
-                  New in the macOS packages: if the MetaTrader terminal of an account restarts by itself, the program notices it within a second, disarms trading, restores the connection and immediately checks the open positions on the new session; trading does not resume by itself. While the account session is lost or being restored, the account card, the Control Desk and the safe-stop check say so plainly and offer “Reconnect” and “Disconnect”, which also work during the recovery. If MetaTrader refuses a login (for example, because of a wrong account number), the program names the reason — the known limitation of v0.22.4-alpha is removed. The Control Desk and the safe-stop check no longer freeze while the account terminal is connecting, and the Control Desk chart is not restarted on a closed or restarted terminal. The program’s logs no longer contain the full account number or the balance. For Windows (in force since v0.22.6-alpha, the first Windows package after v0.22.3-alpha): the first MT5 connection on a new PC, Codex CLI from the Microsoft Store and the “Risk” tab in Studio. Known limitation of v0.22.5-alpha: occasionally, after the account terminal restarts by itself, the program does not notice the loss of the session and keeps showing “Connected” (seen with very frequent safe-stop check requests); what to do: press “Disconnect” (it may answer with an error, but the account will be disconnected), then “Connect”; the fix came out in v0.22.6-alpha. v0.22.5-alpha was not published for Windows: Windows went on from v0.22.3-alpha to v0.22.6-alpha, and these changes reach Windows with v0.22.6-alpha. macOS: the installed program updates itself — checked on GitHub build servers for both architectures: the published 0.22.4-alpha updated itself to 0.22.5-alpha with data preserved; an update through the program has not yet been observed live on a user's Mac, and if the program does not offer the update, download the package from this page. Checks of this very release: automated tests on Ubuntu and Windows; on GitHub build servers — a clean installation, an update from the previous client and data preservation: on macOS Apple Silicon and macOS Intel from 0.22.4-alpha (the program updated itself), on Windows from 0.22.3-alpha (this package was not published for Windows). Verified live on an Apple Silicon Mac on the acceptance build of the same revision (December 2, 2026, demo account): the account terminal restarted by itself while an agent was running — the loss was noticed in 0.9 s, the connection was restored in 12 s and trading did not resume by itself; “Disconnect” and “Reconnect” during the recovery; the reason for a refused login was named. The rollback on macOS was verified live on an isolated copy: 0.22.5 → 0.22.4, the program and the data in place. Not verified live on a Mac with an Intel processor. The “verified live” lists of earlier releases stay with their versions and are not carried over to v0.22.5-alpha.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.5-alpha">Release page</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.5-alpha/GoldenBreeze-FirstInstall-0.22.5-alpha-mac-arm64.dmg">Previous macOS 0.22.5 package: download .dmg (Apple Silicon) · macOS 14.0 (Sonoma) or later</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.5-alpha/GoldenBreeze-FirstInstall-0.22.5-alpha-mac-x64.dmg">Previous macOS 0.22.5 package: download .dmg (Intel) · macOS 14.0 (Sonoma) or later</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.22.4-alpha</strong><br>
-                  <span class="badge badge--released">Previous release</span>
-                </td>
-                <td>01.12.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.22.4-alpha-mac-arm64.dmg</code><br>
-                  <code>GoldenBreeze-FirstInstall-0.22.4-alpha-mac-x64.dmg</code><br>
-                  Channel: <code>stable</code> · Source SHA: <code>82028766</code>
-                </td>
-                <td>
-                  New in the macOS packages: the account card in “Settings” itself shows that the account session has ended (for example, after the MT5 terminal window is closed): before, “Connected” and the old balance stayed until you left the section and came back; while a program update is waiting for a safe stop, the Control Desk says that the program is updating and that starting an agent is unavailable until the update finishes; right after “Update” is pressed, the update window shows that the update is being prepared; the installed program’s log is fuller (service events) — this helps with analysing support requests. Known limitation of v0.22.4-alpha: if MetaTrader refuses a login (for example, “Invalid account”), the program may still show “reason not established”; the fix came out in v0.22.5-alpha. v0.22.4-alpha was not published for Windows: Windows went on from v0.22.3-alpha to v0.22.6-alpha, and these changes reach Windows with v0.22.6-alpha. macOS: the installed program updates itself — checked on GitHub build servers for both architectures: the published 0.22.3-alpha updated itself to 0.22.4-alpha with data preserved; an update through the program has not yet been observed live on a user's Mac, and if the program does not offer the update, download the package from this page. Checks of this very release: automated tests on Ubuntu and Windows; on GitHub build servers — a clean installation, an update from 0.22.3-alpha and data preservation on macOS Apple Silicon and macOS Intel (and, for the candidate, on Windows; this package was not published for Windows). Verified live on an Apple Silicon Mac on the acceptance build of the same revision (December 1, 2026, demo account): installation and version; the account card itself showed that the terminal had closed 2.3 s after the account session ended; connecting with the card's button; service events in the log. Not verified live on a Mac: the texts shown while an update is waiting. Did not pass: the program naming the reason for a refused login (see the known limitation). Not verified live on a Mac with an Intel processor. The “verified live” lists of earlier releases stay with their versions and are not carried over to v0.22.4-alpha.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.4-alpha">Release page</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.4-alpha/GoldenBreeze-FirstInstall-0.22.4-alpha-mac-arm64.dmg">Previous macOS 0.22.4 package: download .dmg (Apple Silicon) · macOS 14.0 (Sonoma) or later</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.4-alpha/GoldenBreeze-FirstInstall-0.22.4-alpha-mac-x64.dmg">Previous macOS 0.22.4 package: download .dmg (Intel) · macOS 14.0 (Sonoma) or later</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.22.3-alpha</strong><br>
-                  <span class="badge badge--released">Previous release</span>
-                </td>
-                <td>30.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.22.3-alpha.exe</code><br>
-                  <code>GoldenBreeze-FirstInstall-0.22.3-alpha-mac-arm64.dmg</code><br>
-                  <code>GoldenBreeze-FirstInstall-0.22.3-alpha-mac-x64.dmg</code><br>
-                  Channel: <code>stable</code> · Source SHA: <code>10abd143</code>
-                </td>
-                <td>
-                  New for Windows x64 and macOS: in “Settings → Cores”, for Claude SDK, Gemini SDK, OpenAI API (Codex) and OpenRouter you can see which API key is connected (a mask: the beginning and the end of the key, not the whole key), where it is stored and whether the provider has accepted it — “accepted by the provider”, “saved, not verified” or “rejected by the provider (HTTP 401)”; before, a key the provider had stopped accepting was still shown as connected with a green dot; “Refresh models” and “Save and verify” name the real reason for a refusal with the HTTP code (key rejected, key denied access, the provider did not respond — try again), and a key that fails verification is not saved; Studio shows the same key state, and a core with a rejected key is not offered as connected. Windows: the installed program finds the new version on its own; installation starts with the “Update” button. macOS: the installed program also updates itself — checked on GitHub build servers for both architectures: the published 0.22.2-alpha updated itself to 0.22.3-alpha with data preserved (earlier the published 0.22.0-alpha did the same, to 0.22.2-alpha); an update through the program has not yet been observed live on a user's Mac, and if the program does not offer the update, download the package from this page. Checks of this very release: automated tests on Ubuntu and Windows; on GitHub build servers — a clean installation, an update from the previous release and data preservation on Windows, macOS Apple Silicon and macOS Intel. v0.22.3-alpha was not verified live on a user's machine: the release does not change account connection, stopping the program, orders or risk. The “verified live” lists of earlier releases stay with their versions and are not carried over to v0.22.3-alpha (including the Control Desk chart checks on the v0.22.2 acceptance builds: a Windows PC, eight steps, and an Apple Silicon Mac). The packages of this release for Windows x64 and macOS are superseded by v0.22.6-alpha.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.3-alpha">Release page</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.3-alpha/GoldenBreeze-FirstInstall-0.22.3-alpha.exe">Download .exe</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.3-alpha/GoldenBreeze-FirstInstall-0.22.3-alpha-mac-arm64.dmg">Previous macOS 0.22.3 package: download .dmg (Apple Silicon) · macOS 14.0 (Sonoma) or later</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.3-alpha/GoldenBreeze-FirstInstall-0.22.3-alpha-mac-x64.dmg">Previous macOS 0.22.3 package: download .dmg (Intel) · macOS 14.0 (Sonoma) or later</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.22.2-alpha</strong><br>
-                  <span class="badge badge--released">Previous release</span>
-                </td>
-                <td>29.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.22.2-alpha.exe</code><br>
-                  <code>GoldenBreeze-FirstInstall-0.22.2-alpha-mac-arm64.dmg</code><br>
-                  <code>GoldenBreeze-FirstInstall-0.22.2-alpha-mac-x64.dmg</code><br>
-                  Channel: <code>stable</code> · Source SHA: <code>5054af29</code>
-                </td>
-                <td>
-                  New for Windows x64 and macOS: the Control Desk chart is ready before the Control Desk is opened — the program reads the market in the background from the moment the account is connected and the agent configuration is applied, so the candles are visible as soon as the Control Desk opens; switching to another section or minimizing the window does not stop the observation — on return the candles, the zoom and the selected range are where they were, anything missed is filled in without an empty screen, and starting or stopping trading does not reset the chart; on macOS the chart no longer stays empty with the message “Starting market reading…” when a disk image (for example, an installer) was open at the moment the account terminal started — before, this silently blocked market reading; the chart tells “history is not ready yet” from “no fresh quotes” and names the reason for the wait, and “Ticks stopped” is shown only when the market is open, the terminal responds and there has been no tick for more than a minute. Windows: the installed program finds the new version on its own; installation starts with the “Update” button. macOS: the installed program also updates itself — checked on GitHub build servers for both architectures: the published 0.22.0-alpha updated itself to 0.22.2-alpha with data preserved; an update through the program has not yet been observed live on a user's Mac, and if the program does not offer the update, download the package from this page. Verified live on a Windows PC on the acceptance build of the same revision (8 steps): candles received before the Control Desk was opened (the first candle 1.4 s after the account connected), opening the Control Desk — candles in 0.66 s, returning to the Control Desk after 130 s in another section and after 130 s with the window minimized — candles at once, the same zoom and range, no gaps; disconnecting and reconnecting the account; starting and stopping trading on a demo account without resetting the chart; a program update with the account connected; closing the terminal window. Verified live on an Apple Silicon Mac on the installed acceptance build: candles before the Control Desk was opened (about 2 s after the account connected), opening the Control Desk — candles in 0.2 s, returning after two minutes — at once, no gaps; loss and restoration of the connection; a minimized window on the Mac was not checked, and it has not been verified live on a real Intel Mac (the package was accepted on the build server). Windows and macOS are again in one release with one version.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.2-alpha">Release page</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.2-alpha/GoldenBreeze-FirstInstall-0.22.2-alpha.exe">Download .exe</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.2-alpha/GoldenBreeze-FirstInstall-0.22.2-alpha-mac-arm64.dmg">Download .dmg (Apple Silicon) · macOS 14.0 (Sonoma) or later</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.2-alpha/GoldenBreeze-FirstInstall-0.22.2-alpha-mac-x64.dmg">Download .dmg (Intel) · macOS 14.0 (Sonoma) or later</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.22.1-alpha</strong><br>
-                  <span class="badge badge--released">Previous release (Windows only)</span>
-                </td>
-                <td>29.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.22.1-alpha.exe</code><br>
-                  Channel: <code>stable</code> · Source SHA: <code>8be19a84</code>
-                </td>
-                <td>
-                  New for Windows x64: the program notices on its own that the MetaTrader 5 window of a trading account has been closed and shows it on the account card (after about 10 seconds) instead of continuing to show “connected”; when a MetaTrader 5 login is refused, the program no longer guesses about an expired demo account and asks you to check the account number, password and server; a program update installs with one click even if the program’s server is busy with a request at that moment, and the banner says what it is waiting for; algorithmic trading in the MetaTrader 5 copy the program prepares is no longer switched off after an account reconnects, and “Prepare for launch” switches it back on by itself; the Control Desk marks the result of a preparation made before an account reconnected as a past one and offers “Check again”. The installed program finds the new version on its own; installation starts with the “Update” button (checked on 29.11.2026: an installed 0.21.1-alpha found and downloaded 0.22.1-alpha 10 minutes after publication). Verified live on a Windows PC on the acceptance build from the same revision: closing the terminal, a refused login, the one-click update, algorithmic trading, the Control Desk; not verified live: an update while an agent’s trading cycle is running. This release has no macOS packages (macOS packages are in v0.22.0-alpha, v0.22.2-alpha, v0.22.3-alpha, v0.22.4-alpha, v0.22.5-alpha and v0.22.6-alpha).
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.1-alpha">Release page</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.1-alpha/GoldenBreeze-FirstInstall-0.22.1-alpha.exe">Download .exe</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.22.0-alpha</strong><br>
-                  <span class="badge badge--released">Previous release (macOS only)</span>
-                </td>
-                <td>—</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.22.0-alpha-mac-arm64.dmg</code><br>
-                  <code>GoldenBreeze-FirstInstall-0.22.0-alpha-mac-x64.dmg</code><br>
-                  Channel: <code>stable</code>
-                </td>
-                <td>
-                  First release with macOS packages: Apple Silicon (<code>mac-arm64</code>) and Intel (<code>mac-x64</code>); macOS 14.0 (Sonoma) or later is required. There are no Windows files in this release; the current release for Windows and macOS is <code>v0.22.6-alpha</code>. Installation, an FTMO demo account connection and one demo trade were verified live on one Apple Silicon Mac; the Intel package was accepted on the GitHub build server only and has not been verified live on a real Intel Mac. Automatic update on macOS was not promised in this release. SHA-256 checksums are in the macOS download block above.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.0-alpha">Release page</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.0-alpha/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-arm64.dmg">Download .dmg (Apple Silicon) · macOS 14.0 (Sonoma) or later</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.0-alpha/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-x64.dmg">Download .dmg (Intel) · macOS 14.0 (Sonoma) or later</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.21.1-alpha</strong>
-                </td>
-                <td>26.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.21.1-alpha.exe</code><br>
-                  Channel: <code>stable</code> · Source SHA: <code>5e1b850d</code>
-                </td>
-                <td>
-                  A fix and extension of an existing strategy: the existing "Breakout with multi-timeframe confirmation" strategy now runs on the broker's gold symbol, including broker-suffixed names such as XAUUSD.a or XAUUSDm (timeframe M5); built-in strategies are listed in Studio right after installation, before an account and instrument are chosen; the main agent in chat reads platform data only and never trades or selects, applies or launches a strategy or agent; a standard chat layout with a Stop button; a base strategy preselected in a new agent draft; chat works on any connected core, with thinking-level timeouts and concrete failure reasons. Size, SHA-256, and the first-install manifest signature were checked against the release metadata; no <code>v0.21</code> live acceptance report is published on the showcase.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.21.1-alpha">Release page</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.21.1-alpha/GoldenBreeze-FirstInstall-0.21.1-alpha.exe">Download .exe</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.20.0-alpha</strong>
-                </td>
-                <td>26.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.20.0-alpha.exe</code><br>
-                  Channel: <code>stable</code> · Source SHA: <code>c34d4d46</code>
-                </td>
-                <td>
-                  A fix with no new capabilities for the user: the source card under a chat answer points at the part of a library document the agent actually read, search hits the agent did not open are listed separately under "Found by search, not read", and answers saved earlier are shown as stored. The server part of a paper-trading simulator is added; the program has no paper-trading mode yet. Size, SHA-256, and the first-install manifest signature were checked against the release metadata; no <code>v0.20</code> live acceptance report is published on the showcase.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.20.0-alpha">Release page</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.20.0-alpha/GoldenBreeze-FirstInstall-0.20.0-alpha.exe">Download .exe</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.19.2-alpha</strong>
-                </td>
-                <td>26.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.19.2-alpha.exe</code><br>
-                  Channel: <code>stable</code> · Source SHA: <code>94abf84c</code>
-                </td>
-                <td>
-                  A corrective release with no new capabilities: the account capability check now reads an account connected through its own background process, the account-type check and label are refreshed after a reconnection, the repeated risk check counts the commission reserve, the "1. Strategy" block of the live chart shows the calculation of a user-written strategy, and "Service Checks" and the permission to execute are tied to the selected agent and its account. Size, SHA-256, and the first-install manifest signature were checked against the release metadata; no <code>v0.19</code> live acceptance report is published on the showcase.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.19.2-alpha">Release page</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.19.2-alpha/GoldenBreeze-FirstInstall-0.19.2-alpha.exe">Download .exe</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.19.1-alpha</strong>
-                </td>
-                <td>25.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.19.1-alpha.exe</code><br>
-                  Channel: <code>stable</code> · Source SHA: <code>917d6c2f</code>
-                </td>
-                <td>
-                  The graphical Control Desk (<code>v0.19</code> capabilities: a live MT5 candle chart, strategy lines, marks for signals, AI core decisions, and trades, a "Strategy → Core → Broker" decision breakdown, "Live Quote", "Market &amp; Session Context", and "Event Feed" cards) and fixes: orders from account-bound agents reach the broker again, and the execution-diagnostic readiness check and the account-mode check no longer refuse falsely on an account connected through its own background process. There was no separate v0.19.0 release for clients: after 0.18.1, the next client release is 0.19.1. Size, SHA-256, and the first-install manifest signature were checked against the release metadata; no <code>v0.19</code> live acceptance report is published on the showcase.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.19.1-alpha">Release page</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.19.1-alpha/GoldenBreeze-FirstInstall-0.19.1-alpha.exe">Download .exe</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.18.1-alpha</strong>
-                </td>
-                <td>24.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.18.1-alpha.exe</code><br>
-                  Channel: <code>stable</code> · Source SHA: <code>a43076c0</code>
-                </td>
-                <td>
-                  Fix release: paid FTMO evaluation stages and sign-in error pages are recognised correctly; an ordinary Stop is not lost and completes only after a clean exit without open positions; provider settings stay available during protective trailing; strategy cards show the actual number of checks and the exact version name. Size, SHA-256, and the first-install manifest signature were checked against the release metadata; no <code>v0.18.1</code> live acceptance report is published on the showcase.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.18.1-alpha">Release page</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.18.1-alpha/GoldenBreeze-FirstInstall-0.18.1-alpha.exe">Download .exe</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.18.0-alpha</strong>
-                </td>
-                <td>23.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.18.0-alpha.exe</code><br>
-                  Channel: <code>stable</code> · Source SHA: <code>aa1646e9</code>
-                </td>
-                <td>
-                  Several trading agents run their own cycles in parallel with their own account snapshots; shared risk control per account; separate background MT5 instances per account; a pinned panel of running agents. After this update, returning to 0.17.3 or earlier requires restoring the backup made before the update. Size, SHA-256, and the first-install manifest signature were checked against the release metadata; no <code>v0.18</code> live acceptance report is published on the showcase.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.18.0-alpha">Release page</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.18.0-alpha/GoldenBreeze-FirstInstall-0.18.0-alpha.exe">Download .exe</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.17.3-alpha</strong>
-                </td>
-                <td>22.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.17.3-alpha.exe</code><br>
-                  Channel: <code>stable</code> · Source SHA: <code>b6140fe0</code>
-                </td>
-                <td>
-                  The Control Desk shows the connected account's balance and equity; a "Create API key" button opens the provider's official key page (the key is not created or stored automatically); "Refresh models" loads current models for API providers and Ollama; the Claude API is fixed in chat and the trading cycle. Size, SHA-256, and the first-install manifest signature were checked against the release metadata; no <code>v0.17.3</code> live acceptance report is published on the showcase.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.17.3-alpha">Release page</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.17.3-alpha/GoldenBreeze-FirstInstall-0.17.3-alpha.exe">Download .exe</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.17.2-alpha</strong>
-                </td>
-                <td>20.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.17.2-alpha.exe</code><br>
-                  Channel: <code>stable</code> · Source SHA: <code>dbe73b6e</code>
-                </td>
-                <td>
-                  Background calls to connected CLI cores on Windows no longer flash terminal windows; includes the <code>v0.17.0</code>–<code>v0.17.1</code> changes. Size, SHA-256, and the first-install manifest signature were checked against the release metadata; no <code>v0.17</code> live acceptance report is published on the showcase.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.17.2-alpha">Release page</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.17.2-alpha/GoldenBreeze-FirstInstall-0.17.2-alpha.exe">Download .exe</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.17.1-alpha</strong>
-                </td>
-                <td>20.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.17.1-alpha.exe</code><br>
-                  Channel: <code>stable</code> · Source SHA: <code>2a0fe592</code>
-                </td>
-                <td>
-                  Ordered Control Desk: messages inside the action panel, a readiness checklist that folds under "Details (N/N)", MT5 account connection on demand, readiness marks tied to the current session, and a separate emergency core stop block with two-step confirmation.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.17.1-alpha">Release page</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.17.0-alpha</strong>
-                </td>
-                <td>19.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.17.0-alpha.exe</code><br>
-                  Channel: <code>stable</code> · Source SHA: <code>25abf106</code>
-                </td>
-                <td>
-                  Main chat on any connected CLI, API, or local Ollama core with a "Core / Model / Thinking" menu; four decision-memory categories and a bot activity log; no manual "Behavior Review" step for strategies on FTMO accounts.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.17.0-alpha">Release page</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.16.0-alpha</strong>
-                </td>
-                <td>18.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.16.0-alpha.exe</code><br>
-                  Channel: <code>stable</code> · Source SHA: <code>fdc0dc81</code>
-                </td>
-                <td>
-                  About window with a build passport, update controls, "What's new", and a server and memory database check; one-button anonymized diagnostic report with a <code>#GB-XXXXXX</code> reference code, including from the startup- and update-failure service windows; updating without a white overlay, with background download progress in the left menu and a seamless restart; a unified compact startup splash screen; a compact FTMO sign-in window (468 px) and a fix for the hanging "Reading the cabinet…" status. Size, SHA-256, and first-install manifest signature were checked against the release metadata; no <code>v0.16</code> live acceptance report is published on the showcase.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.16.0-alpha">Release page</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.16.0-alpha/GoldenBreeze-FirstInstall-0.16.0-alpha.exe">Download .exe</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.15.0-alpha</strong>
-                </td>
-                <td>16.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.15.0-alpha.exe</code><br>
-                  Channel: <code>stable</code> · Source SHA: <code>4651832f</code>
-                </td>
-                <td>
-                  Studio strategy catalog with recommended versions, archiving and restoring authored versions; unified Control Desk with an MT5 account check before agent activation, a launch-readiness panel, separate safety actions, a permanent emergency core stop, and a Service Checks section; up to 500 closed candles and up to three higher timeframes for strategies, confirmed broker symbol binding; signal check of authored strategies on saved history (Replay — no execution, profit, or returns; not a backtest); backup of authored strategies and history snapshots before an update. Size, SHA-256, and the first-install manifest signature were checked against the release metadata; no <code>v0.15</code> live acceptance report is published on the showcase.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.15.0-alpha">Release page</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.15.0-alpha/GoldenBreeze-FirstInstall-0.15.0-alpha.exe">Download .exe</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.14.0-alpha</strong>
-                </td>
-                <td>11.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.14.0-alpha.exe</code><br>
-                  Channel: <code>stable</code> · Source SHA: <code>bb20fb6a</code>
-                </td>
-                <td>
-                  Delivery of the 0.13–0.14-alpha cycle capabilities (including intermediate build 0.13.0-alpha from 10.11.2026, Source SHA: <code>f4556857</code>). For the published <code>stable</code> installer, clean installation, uninstallation, and 0.13 → 0.14 update preserving user data are verified in the cloud Windows environment. On the local Windows x64 acceptance rig (acceptance build of the same source revision, <code>FTMO-Demo</code> account), live checks verified: 0.13 → 0.14 update preserving the FTMO session and recovery to the working 0.14 build via the recovery window upon a faulty test package, FTMO program rules and risk barrier rejecting weaker limits, Studio configuration activation and ordinary strategy calculation/dry-run pass with order pre-check, live <code>0.01 XAUUSD</code> demo trades and <code>5/5</code> diagnostic scenarios passed (two of which verified live server-side <code>trailing-stop</code>) in the acceptance and diagnostic routes, and live main chat interaction via Claude CLI. The build also includes auto-provisioning and exit termination of the dedicated MT5 terminal, Control Desk window zoom (25%–500%) and narrow layout (≤ 700px), localization of FTMO conditions and terminal reconciliation (RU/UA/EN), "Support in development" status for GoatFunded, Knowledge Library, multimodal attachments, web search, child researcher, and in-chat strategy code release (live rig follow-up for the researcher subagent and comparison of remaining Figma screens continue separately; live trading acceptance on <code>Real</code> accounts is not claimed).
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.14.0-alpha">Release page</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.14.0-alpha/GoldenBreeze-FirstInstall-0.14.0-alpha.exe">Download .exe</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.12.0-alpha</strong>
-                </td>
-                <td>17.10.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.12.0-alpha.exe</code><br>
-                  Channel: <code>stable</code> · Source SHA: <code>6f503017</code>
-                </td>
-                <td>
-                  Trading agent profiles in Control Desk and Studio, neutral prop-firm and MT5 account cards, multi-chat management (groups, archive, drafts), dynamic model and thinking effort selection, trilingual interface (RU/UA/EN), expanded platform catalog.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.12.0-alpha">Release page</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.12.0-alpha/GoldenBreeze-FirstInstall-0.12.0-alpha.exe">Download .exe</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.11.2-alpha</strong>
-                </td>
-                <td>16.10.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.11.2-alpha.exe</code><br>
-                  Channel: <code>stable</code> · Source SHA: <code>373c17f1</code>
-                </td>
-                <td>
-                  Improved timeout reliability when downloading and verifying large update packages over slow connections and disks while preserving client state diagnostics.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.11.2-alpha">Release page</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.11.0-alpha</strong>
-                </td>
-                <td>15.10.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.11.0-alpha.exe</code><br>
-                  Channel: <code>stable</code> · Source SHA: <code>09738a1b</code>
-                </td>
-                <td>
-                  Transition to unified FirstInstall package and direct swap-update without an intermediate bridge; external process tree management via Job Object; short anonymized update failure reports; redesigned "Agent Chat" workspace.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.11.0-alpha">Release page</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.10.0-alpha</strong> · <strong>v0.9.0-alpha</strong>
-                </td>
-                <td>10–14.10.2026</td>
-                <td>
-                  Early pre-release builds
-                </td>
-                <td>
-                  Archiving of completed FTMO accounts, recording "Behavior Review" for <code>+sourcefree</code> strategy versions, initial distribution channel packaging.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases">Releases Archive</a>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
+        <p class="section__subtitle" style="margin-top: 24px;">
+          <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/CHANGELOG.md" hreflang="en">Changelog (EN)</a> ·
+          <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/en/first-start.md">Installation and first launch</a>
+        </p>
       </div>
     </section>
 
@@ -1897,7 +1118,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg</pr
             For Partners, Integrators &amp; Track Sponsors
           </h2>
           <p class="section__subtitle">
-            We develop trading connectors, multi-agent governance and risk modules, verification rigs, and domain workflows together with partners. Participation and sponsorship are tied to concrete roadmap deliverables and verifiable product outcomes.
+            We work with partners on trading platform integrations, risk controls, and agent workflows.
           </p>
         </div>
 
@@ -1905,14 +1126,14 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg</pr
           <article class="partner-card">
             <h3 class="partner-card__title">Trading Platforms &amp; Data Providers</h3>
             <p class="partner-card__text">
-              Joint engineering and testing of trading terminal and API connectors (including the planned TradeLocker integration, brokers, and prop firms), validating trading session schedules, execution rules, and market feeds.
+              Trading platforms and market data integrations, including the planned TradeLocker integration.
             </p>
           </article>
 
           <article class="partner-card">
-            <h3 class="partner-card__title">Independent Acceptance &amp; Pilot Scenarios</h3>
+            <h3 class="partner-card__title">Pilot collaboration</h3>
             <p class="partner-card__text">
-              Participating in pilot verification of trading agents on Windows x64 and macOS (Apple Silicon and Intel) systems, validating prop-firm risk rules on demo accounts, and evaluating the usability of the Control Desk, Agent Studio, and multilingual UI.
+              We invite traders to share how they would use trading agents and give feedback on the Control Panel and Agent Studio.
             </p>
           </article>
 
@@ -1960,8 +1181,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg</pr
     <section id="faq" class="section" aria-labelledby="faq-title">
       <div class="container">
         <div class="section__header">
-          <span class="section__eyebrow">FAQ &amp; Technical Reference</span>
-          <h2 id="faq-title" class="section__title">
+              <h2 id="faq-title" class="section__title">
             Answers on Platform Governance, File Verification &amp; Updates
           </h2>
         </div>
@@ -1970,7 +1190,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg</pr
           <details class="details-item">
             <summary>How are responsibilities divided between the user and AI agents in the trading workflow?</summary>
             <div class="details-item__body">
-              Golden Breeze is a multi-agent trading platform where the user sets operational boundaries and governs permissions from the <strong>Control Desk</strong>: selecting a connected trading account (<code>Demo</code> or <code>Real</code>), assigning an agent profile, a verified strategy version, and risk limits. Specialized agents analyze the market over closed bars, verify technical readiness of the trading setup, and—only after explicit session start—execute and manage positions (including protective stops and <code>trailing-stop</code>) within granted permissions. Every decision is recorded in the Control Desk log, and the user can stop the session at any moment. Installing or opening the application never starts trading automatically.
+              Select a connected account (Demo or Real), a strategy version, and risk limits in Agent Studio. Start and stop the session in the Control Desk. The agent analyses the market and, while a session is running, can place orders and manage positions within those settings. The Control Desk log shows the agent’s decisions.
             </div>
           </details>
 
@@ -1984,21 +1204,13 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg</pr
             </div>
           </details>
 
-          <details class="details-item">
-            <summary>Why do download links point to the specific tag v0.22.6-alpha rather than /releases/latest?</summary>
-            <div class="details-item__body">
-              Current Golden Breeze builds are published as pre-releases (<code>alpha</code>). On GitHub, the standard <code>/releases/latest</code> endpoint excludes pre-releases. Therefore, the showcase uses verified direct links to the <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha">v0.22.6-alpha</a> tag (Windows and macOS) and the full <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases">Releases</a> list.
-            </div>
-          </details>
+
 
           <details class="details-item">
-            <summary>What is stored in this repository and where can I read detailed documentation?</summary>
+            <summary>Where are the guides and roadmap?</summary>
             <div class="details-item__body">
-              The <code>golden-breeze-releases</code> repository is the official distribution showcase for the <code>FirstInstall</code> installer, release notes, and user guides (the core platform source code is developed in a separate private repository). Detailed materials are available directly in the repository:
-              <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/en/first-start.md">Installation &amp; First Start (EN)</a>,
-              <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/en/roadmap.md">Capabilities &amp; Roadmap (EN)</a>,
-              <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/CONTENT-MAINTENANCE.md">Showcase Maintenance Policy (RU)</a>, and
-              <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/github-pages.md">GitHub Pages Publication Note (RU)</a>.
+              <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/en/first-start.md">Installation and first launch</a> ·
+              <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/en/roadmap.md">Feature roadmap</a>
             </div>
           </details>
         </div>
@@ -2016,7 +1228,8 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg</pr
             Standalone application for Windows x64 and macOS (Apple Silicon and Intel): collaborative work of specialized AI agents across the trading workflow, market analysis, execution and position management, account governance and risk control, plus strategy research and versioning.
           </p>
           <p style="margin: 0; font-size: 0.82rem; color: var(--text-muted);">
-            Published release: <code>v0.22.6-alpha</code> (Windows x64 and macOS, 02.12.2026); size and SHA-256 checked 02.12.2026 · Showcase snapshot: 02.12.2026</p>
+            <code>v0.22.6-alpha</code> · Windows x64 and macOS · 02.12.2026
+          </p>
         </div>
 
         <div>
@@ -2024,8 +1237,6 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg</pr
           <ul class="site-footer__links">
             <li><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/en/roadmap.md">Capabilities &amp; Roadmap (EN)</a></li>
             <li><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/en/first-start.md">Installation &amp; First Start (EN)</a></li>
-            <li><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/CONTENT-MAINTENANCE.md">Showcase Maintenance Policy (RU)</a></li>
-            <li><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/github-pages.md">GitHub Pages Note (RU)</a></li>
             <li><a href="../" lang="ru" hreflang="ru" data-lang-switch="ru">Русская версия витрины (/)</a></li>
             <li><a href="../uk/" lang="uk" hreflang="uk" data-lang-switch="uk">Українська версія вітрини (/uk/)</a></li>
             <li><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases">Releases &amp; Showcase Repository</a></li>

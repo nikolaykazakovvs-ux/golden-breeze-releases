@@ -441,13 +441,6 @@ code {
   padding: 48px 0 40px;
 }
 
-.hero__grid {
-  display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
-  gap: 32px;
-  align-items: start;
-}
-
 .hero__eyebrow {
   display: inline-flex;
   align-items: center;
@@ -469,17 +462,6 @@ code {
   font-weight: 700;
   margin-bottom: 16px;
   color: var(--text-primary);
-}
-
-/* Локальная адаптация для английской витрины: заголовок в одну строку на десктопе */
-:lang(en) .hero__title {
-  font-size: clamp(2rem, 3.2vw, 2.6rem);
-}
-
-@media (min-width: 1201px) {
-  :lang(en) .hero__title {
-    white-space: nowrap;
-  }
 }
 
 .hero__lead {
@@ -709,6 +691,7 @@ code {
 }
 
 .showcase__title {
+  margin: 0;
   font-weight: 700;
   font-size: 0.98rem;
   color: var(--text-primary);
@@ -1761,7 +1744,7 @@ code {
   border-radius: var(--radius-md);
   padding: 18px 20px;
   display: grid;
-  grid-template-columns: 240px 1fr 1fr;
+  grid-template-columns: minmax(200px, 240px) minmax(0, 1fr);
   gap: 20px;
   align-items: start;
   box-shadow: var(--shadow-sm);
@@ -2051,10 +2034,10 @@ code {
 
 /* Адаптивность шапки и меню для трёх локалей (RU / UA / EN) */
 @media (max-width: 1280px) {
-  .nav-toggle {
+  .has-header-menu .nav-toggle {
     display: inline-flex;
   }
-  .site-nav {
+  .has-header-menu .site-nav {
     display: none;
     position: absolute;
     top: 100%;
@@ -2067,12 +2050,27 @@ code {
     padding: 12px 20px;
     z-index: 999;
   }
-  .site-nav.is-open {
+  .has-header-menu .site-nav.is-open {
     display: flex;
     flex-direction: column;
     align-items: stretch;
   }
-  .site-nav__list {
+  .site-header:not(.has-header-menu) {
+    position: relative;
+  }
+  .site-header:not(.has-header-menu) .site-header__inner {
+    flex-wrap: wrap;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+  .site-header:not(.has-header-menu) .site-nav {
+    flex: 0 0 100%;
+    order: 1;
+  }
+  .site-header:not(.has-header-menu) .site-nav__list {
+    flex-wrap: wrap;
+  }
+  .has-header-menu .site-nav__list {
     flex-direction: column;
     align-items: stretch;
     gap: 8px;
@@ -2094,9 +2092,6 @@ code {
 
 /* Адаптивность сетки контента для планшетов и мобильных экранов */
 @media (max-width: 1200px) {
-  .hero__grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
   .cards-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -2267,4 +2262,14 @@ code {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+#download .release-card {
+  margin-bottom: 24px;
+}
+
+html:not(.has-showcase-js) .filter-bar,
+html:not(.has-showcase-js) .copy-btn,
+html:not(.has-showcase-js) .showcase__controls {
+  display: none;
 }

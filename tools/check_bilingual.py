@@ -288,12 +288,15 @@ def extract_release_tags(t):
 
 
 def extract_byte_sizes(t):
-    raw_sizes = re.findall(
-        r"(\d[\d\s\u00a0,.]*\d)\s*(?:байт\w*|bytes?|Б|B|字节)\b", t, re.IGNORECASE
+    sizes = re.finditer(
+        r"(?P<ticks>`*)(?P<size>\d[\d\s\u00a0,.]*\d)(?P=ticks)"
+        r"\s*(?:байт\w*|bytes?|Б|B|字节)\b",
+        t,
+        re.IGNORECASE,
     )
     cleaned = set()
-    for s in raw_sizes:
-        digits = re.sub(r"[\s\u00a0,.]", "", s)
+    for match in sizes:
+        digits = re.sub(r"[\s\u00a0,.]", "", match.group("size"))
         if len(digits) >= 6:  # only substantial file byte counts
             cleaned.add(digits)
     return cleaned
@@ -387,6 +390,17 @@ def self_test():
     AR = lambda v, c: arm(v) + sha(c)
     X6 = lambda v, c: x64(v) + sha(c)
     OK, BAD = False, True
+    size_cases = [
+        ("(`408 608 136` байт / `389,7 МиБ`)", {"408608136"}),
+        ("(`408 608 137` байт / `389,7 МиБ`)", {"408608137"}),
+        ("`408,608,136` bytes; `389.123.456` B", {"408608136", "389123456"}),
+        ("408,608,136 bytes; 389.123.456 Б; 100 000 000 字节; 123 B",
+         {"408608136", "389123456", "100000000"}),
+    ]
+    for sample, expected in size_cases:
+        actual = extract_byte_sizes(sample)
+        if actual != expected:
+            fails.append(f"byte sizes in {sample!r}: got {sorted(actual)}, expected {sorted(expected)}")
     expect("windows-only", facts_errors("w", W(V, A)), OK)
     expect("macos-only", facts_errors("m", AR(M, A) + X6(M, B)), OK)
     expect("macos-arm64-only", facts_errors("m1", AR(M, A)), OK)

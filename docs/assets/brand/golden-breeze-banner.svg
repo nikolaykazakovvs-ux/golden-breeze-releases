@@ -19,7 +19,7 @@
     <text x="60" y="171" font-family="Segoe UI,Arial,sans-serif" font-size="66" font-weight="600" letter-spacing="-2" fill="#302B21">Golden Breeze</text>
     <text x="64" y="220" font-family="Segoe UI,Arial,sans-serif" font-size="23" fill="#665A43">Мультиагентная платформа для трейдинга</text>
     <path d="M64 271H456" stroke="#D9C599"/>
-    <text x="64" y="301" font-family="Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="2" fill="#87642D">DESKTOP APPLICATION · WINDOWS</text>
+    <text x="64" y="301" font-family="Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="1" fill="#87642D">DESKTOP APPLICATION · WINDOWS · MACOS</text>
   </g>
   <rect x=".5" y=".5" width="1199" height="359" rx="23.5" stroke="#E5D8B7"/>
 </svg>
