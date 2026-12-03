@@ -83,6 +83,8 @@
         siteNav.classList.remove("is-open");
       }
     });
+
+    siteNav.closest(".site-header").classList.add("has-header-menu");
   }
 
   // 2. Явное переключение языка RU / EN (сохраняет раздел, query и hash; без авто-редиректов)
@@ -254,14 +256,14 @@
         name: "«XAU · Импульс H1»",
         badgeText: "АКТИВЕН · ДЕМО-СЕССИЯ",
         badgeClass: "pult-status-tag pult-status-tag--active",
-        studioBanner: "Рабочая версия стратегии <strong>Momentum-Session v2.4.0 (+sourcefree)</strong> применена в Студии. Все условия допуска демо-контура выполнены.",
+        studioBanner: "Рабочая версия стратегии <strong>Momentum-Session v2.4.0</strong> применена в Студии. Терминал MT5 подключён.",
         symbol: "XAUUSD",
         tf: "H1 (подтв. M15)",
         account: "MT5 Demo · DEMO-01",
         contour: "Демо (MT5)",
         terminal: "MT5 · Подключён",
         llm: "Выбранная модель · Демо",
-        strategy: "Momentum v2.4.0 (+sourcefree)",
+        strategy: "Momentum v2.4.0",
         risk: "0.5% / сделка · SL обязателен",
         marketLabel: "РЫНОК · XAUUSD (ЗОЛОТО / ДОЛЛАР США)",
         marketState: "ПОТОК АКТИВЕН · ЗАКРЫТЫЕ БАРЫ + ТИК",
@@ -348,21 +350,21 @@
         baseLogs: [
           { time: "14:05:12", badge: "ОРДЕР", kind: "exec", msg: "Открыта демо-позиция <strong>BUY 0.20 XAUUSD @ 2 641.20</strong>, SL 2 634.00, TP 2 662.00." },
           { time: "14:00:04", badge: "РЫНОК", kind: "mkt", msg: "Закрыт бар H1 (2 640.90), пробой локального максимума сессии." },
-          { time: "13:58:40", badge: "ГОТОВ", kind: "ok", msg: "Проверка готовности пройдена (6/6): счёт MT5 Demo · DEMO-01, лимит риска 0.5%." }
+          { time: "13:58:40", badge: "ГОТОВ", kind: "ok", msg: "MT5 подключён · счёт Demo · DEMO-01, лимит риска 0.5%." }
         ]
       },
       "xau-m15": {
         name: "«XAU · Возврат M15»",
         badgeText: "ГОТОВ К СТАРТУ · ДЕМО",
         badgeClass: "pult-status-tag pult-status-tag--ready",
-        studioBanner: "Рабочая версия стратегии <strong>MeanRevert-Band v1.8.2 (+sourcefree)</strong> применена в Студии. Агент ожидает касания нижней границы канала M15.",
+        studioBanner: "Рабочая версия стратегии <strong>MeanRevert-Band v1.8.2</strong> применена в Студии. Агент ожидает касания нижней границы канала M15.",
         symbol: "XAUUSD",
         tf: "M15 (фильтр H4)",
         account: "MT5 Demo · DEMO-01",
         contour: "Демо (MT5)",
         terminal: "MT5 · Подключён",
         llm: "Выбранная модель · Демо",
-        strategy: "MeanRevert v1.8.2 (+sourcefree)",
+        strategy: "MeanRevert v1.8.2",
         risk: "0.35% / сделка · до 1 поз.",
         marketLabel: "РЫНОК · XAUUSD (КАНАЛ ВОЗВРАТА К СРЕДНЕМУ M15)",
         marketState: "ГОТОВ · ОЖИДАНИЕ ЗОНЫ ВХОДА",
@@ -418,7 +420,7 @@
         ],
         baseLogs: [
           { time: "14:15:00", badge: "РЫНОК", kind: "mkt", msg: "Закрыт бар M15: пересчитаны границы канала возврата и уровень VWAP (2 642.10)." },
-          { time: "14:02:18", badge: "ГОТОВ", kind: "ok", msg: "Проверка готовности (6/6): профиль риска 0.35%, терминал MT5 готов." },
+          { time: "14:02:18", badge: "ГОТОВ", kind: "ok", msg: "Терминал MT5 подключён · лимит риска 0.35%." },
           { time: "13:55:10", badge: "СТОП", kind: "sl", msg: "Проверено правило обязательного защитного стопа: дистанция 6.50 п. зафиксирована." }
         ]
       },
@@ -426,7 +428,7 @@
         name: "«EUR · Диапазон M30»",
         badgeText: "ПАУЗА · ИЗУЧЕНИЕ ИСТОРИИ",
         badgeClass: "pult-status-tag pult-status-tag--paused",
-        studioBanner: "Рабочая версия стратегии <strong>London-Range v1.3.0 (+sourcefree)</strong> загружена. Выполнено чтение закрытых баров M30 без запуска ордеров.",
+        studioBanner: "Рабочая версия стратегии <strong>London-Range v1.3.0</strong> загружена. Выполнено чтение закрытых баров M30 без запуска ордеров.",
         symbol: "EURUSD",
         tf: "M30 (сессия Лондон)",
         account: "MT5 Demo · DEMO-02",
@@ -483,7 +485,7 @@
             wickTop: 36,
             bodyY: 40,
             bodyH: 13,
-            decision: "14:20:08 · Проверка готовности: терминал и демо-счёт MT5 Demo · DEMO-02 готовы; для перехода к сделкам требуется явное действие пользователя «Запустить торговлю».",
+            decision: "14:20:08 · Проверка готовности: терминал и демо-счёт MT5 Demo · DEMO-02 готовы; для перехода к сделкам требуется явное действие пользователя «Запустить».",
             topLog: { time: "14:20:08", badge: "ГОТОВ", kind: "ok", msg: "Готовность подтверждена: сделки не открываются автоматически без команды старта." }
           }
         ],
@@ -500,14 +502,14 @@
         name: "“XAU · Momentum H1”",
         badgeText: "ACTIVE · DEMO SESSION",
         badgeClass: "pult-status-tag pult-status-tag--active",
-        studioBanner: "Active strategy version <strong>Momentum-Session v2.4.0 (+sourcefree)</strong> applied in Studio. All demo environment readiness checks passed.",
+        studioBanner: "Active strategy version <strong>Momentum-Session v2.4.0</strong> applied in Studio. MT5 terminal connected.",
         symbol: "XAUUSD",
         tf: "H1 (conf. M15)",
         account: "MT5 Demo · DEMO-01",
         contour: "Demo (MT5)",
         terminal: "MT5 · Connected",
         llm: "Selected model · Demo",
-        strategy: "Momentum v2.4.0 (+sourcefree)",
+        strategy: "Momentum v2.4.0",
         risk: "0.5% / trade · SL mandatory",
         marketLabel: "MARKET · XAUUSD (GOLD / US DOLLAR)",
         marketState: "FEED ACTIVE · CLOSED BARS + TICK",
@@ -594,21 +596,21 @@
         baseLogs: [
           { time: "14:05:12", badge: "ORDER", kind: "exec", msg: "Opened demo position <strong>BUY 0.20 XAUUSD @ 2 641.20</strong>, SL 2 634.00, TP 2 662.00." },
           { time: "14:00:04", badge: "MARKET", kind: "mkt", msg: "H1 bar closed (2 640.90), breakout above session local high." },
-          { time: "13:58:40", badge: "READY", kind: "ok", msg: "Readiness check passed (6/6): account MT5 Demo · DEMO-01, risk limit 0.5%." }
+          { time: "13:58:40", badge: "READY", kind: "ok", msg: "MT5 connected · Demo account DEMO-01, risk limit 0.5%." }
         ]
       },
       "xau-m15": {
         name: "“XAU · MeanRevert M15”",
         badgeText: "READY TO START · DEMO",
         badgeClass: "pult-status-tag pult-status-tag--ready",
-        studioBanner: "Active strategy version <strong>MeanRevert-Band v1.8.2 (+sourcefree)</strong> applied in Studio. Agent is awaiting a touch of the M15 lower channel band.",
+        studioBanner: "Active strategy version <strong>MeanRevert-Band v1.8.2</strong> applied in Studio. Agent is awaiting a touch of the M15 lower channel band.",
         symbol: "XAUUSD",
         tf: "M15 (H4 filter)",
         account: "MT5 Demo · DEMO-01",
         contour: "Demo (MT5)",
         terminal: "MT5 · Connected",
         llm: "Selected model · Demo",
-        strategy: "MeanRevert v1.8.2 (+sourcefree)",
+        strategy: "MeanRevert v1.8.2",
         risk: "0.35% / trade · max 1 pos.",
         marketLabel: "MARKET · XAUUSD (M15 MEAN REVERSION CHANNEL)",
         marketState: "READY · AWAITING ENTRY ZONE",
@@ -664,7 +666,7 @@
         ],
         baseLogs: [
           { time: "14:15:00", badge: "MARKET", kind: "mkt", msg: "M15 bar closed: recalculated reversion channel bounds and VWAP level (2 642.10)." },
-          { time: "14:02:18", badge: "READY", kind: "ok", msg: "Readiness check (6/6): risk profile 0.35%, MT5 terminal ready." },
+          { time: "14:02:18", badge: "READY", kind: "ok", msg: "MT5 connected · risk limit 0.35%." },
           { time: "13:55:10", badge: "STOP", kind: "sl", msg: "Mandatory protective stop rule verified: 6.50 pts distance locked." }
         ]
       },
@@ -672,7 +674,7 @@
         name: "“EUR · Range M30”",
         badgeText: "PAUSED · HISTORY STUDY",
         badgeClass: "pult-status-tag pult-status-tag--paused",
-        studioBanner: "Active strategy version <strong>London-Range v1.3.0 (+sourcefree)</strong> loaded. Closed M30 bars analyzed without order execution.",
+        studioBanner: "Active strategy version <strong>London-Range v1.3.0</strong> loaded. Closed M30 bars analyzed without order execution.",
         symbol: "EURUSD",
         tf: "M30 (London session)",
         account: "MT5 Demo · DEMO-02",
@@ -729,7 +731,7 @@
             wickTop: 36,
             bodyY: 40,
             bodyH: 13,
-            decision: "14:20:08 · Readiness check: terminal and demo account MT5 Demo · DEMO-02 are ready; transitioning to order execution requires explicit user action “Start Trading”.",
+            decision: "14:20:08 · Readiness check: terminal and demo account MT5 Demo · DEMO-02 are ready; transitioning to order execution requires explicit user action “Start”.",
             topLog: { time: "14:20:08", badge: "READY", kind: "ok", msg: "Readiness confirmed: orders are never opened automatically without a start command." }
           }
         ],
@@ -746,14 +748,14 @@
         name: "«XAU · Імпульс H1»",
         badgeText: "АКТИВНИЙ · ДЕМО-СЕСІЯ",
         badgeClass: "pult-status-tag pult-status-tag--active",
-        studioBanner: "Робоча версія стратегії <strong>Momentum-Session v2.4.0 (+sourcefree)</strong> застосована в Студії. Усі умови допуску демо-контуру виконано.",
+        studioBanner: "Робоча версія стратегії <strong>Momentum-Session v2.4.0</strong> застосована в Студії. Термінал MT5 підключено.",
         symbol: "XAUUSD",
         tf: "H1 (підтв. M15)",
         account: "MT5 Demo · DEMO-01",
         contour: "Демо (MT5)",
         terminal: "MT5 · Підключено",
         llm: "Обрана модель · Демо",
-        strategy: "Momentum v2.4.0 (+sourcefree)",
+        strategy: "Momentum v2.4.0",
         risk: "0.5% / угода · SL обов'язковий",
         marketLabel: "РИНОК · XAUUSD (ЗОЛОТО / ДОЛАР США)",
         marketState: "ПОТІК АКТИВНИЙ · ЗАКРИТІ БАРИ + ТІК",
@@ -840,21 +842,21 @@
         baseLogs: [
           { time: "14:05:12", badge: "ОРДЕР", kind: "exec", msg: "Відкрито демо-позицію <strong>BUY 0.20 XAUUSD @ 2 641.20</strong>, SL 2 634.00, TP 2 662.00." },
           { time: "14:00:04", badge: "РИНОК", kind: "mkt", msg: "Закрито бар H1 (2 640.90), пробій локального максимуму сесії." },
-          { time: "13:58:40", badge: "ГОТОВИЙ", kind: "ok", msg: "Перевірку готовності пройдено (6/6): рахунок MT5 Demo · DEMO-01, ліміт ризику 0.5%." }
+          { time: "13:58:40", badge: "ГОТОВИЙ", kind: "ok", msg: "MT5 підключено · рахунок Demo · DEMO-01, ліміт ризику 0.5%." }
         ]
       },
       "xau-m15": {
         name: "«XAU · Повернення M15»",
         badgeText: "ГОТОВИЙ ДО СТАРТУ · ДЕМО",
         badgeClass: "pult-status-tag pult-status-tag--ready",
-        studioBanner: "Робоча версія стратегії <strong>MeanRevert-Band v1.8.2 (+sourcefree)</strong> застосована в Студії. Агент очікує торкання нижньої межі каналу M15.",
+        studioBanner: "Робоча версія стратегії <strong>MeanRevert-Band v1.8.2</strong> застосована в Студії. Агент очікує торкання нижньої межі каналу M15.",
         symbol: "XAUUSD",
         tf: "M15 (фільтр H4)",
         account: "MT5 Demo · DEMO-01",
         contour: "Демо (MT5)",
         terminal: "MT5 · Підключено",
         llm: "Обрана модель · Демо",
-        strategy: "MeanRevert v1.8.2 (+sourcefree)",
+        strategy: "MeanRevert v1.8.2",
         risk: "0.35% / угода · до 1 поз.",
         marketLabel: "РИНОК · XAUUSD (КАНАЛ ПОВЕРНЕННЯ ДО СЕРЕДНЬОГО M15)",
         marketState: "ГОТОВИЙ · ОЧІКУВАННЯ ЗОНИ ВХОДУ",
@@ -910,7 +912,7 @@
         ],
         baseLogs: [
           { time: "14:15:00", badge: "РИНОК", kind: "mkt", msg: "Закрито бар M15: перераховано межі каналу повернення та рівень VWAP (2 642.10)." },
-          { time: "14:02:18", badge: "ГОТОВИЙ", kind: "ok", msg: "Перевірка готовності (6/6): профіль ризику 0.35%, термінал MT5 готовий." },
+          { time: "14:02:18", badge: "ГОТОВИЙ", kind: "ok", msg: "MT5 підключено · ліміт ризику 0.35%." },
           { time: "13:55:10", badge: "СТОП", kind: "sl", msg: "Перевірено правило обов'язкового захисного стопа: дистанцію 6.50 п. зафіксовано." }
         ]
       },
@@ -918,7 +920,7 @@
         name: "«EUR · Діапазон M30»",
         badgeText: "ПАУЗА · ВИВЧЕННЯ ІСТОРІЇ",
         badgeClass: "pult-status-tag pult-status-tag--paused",
-        studioBanner: "Робоча версія стратегії <strong>London-Range v1.3.0 (+sourcefree)</strong> завантажена. Виконано читання закритих барів M30 без запуску ордерів.",
+        studioBanner: "Робоча версія стратегії <strong>London-Range v1.3.0</strong> завантажена. Виконано читання закритих барів M30 без запуску ордерів.",
         symbol: "EURUSD",
         tf: "M30 (сесія Лондон)",
         account: "MT5 Demo · DEMO-02",
@@ -975,7 +977,7 @@
             wickTop: 36,
             bodyY: 40,
             bodyH: 13,
-            decision: "14:20:08 · Перевірка готовності: термінал і демо-рахунок MT5 Demo · DEMO-02 готові; для переходу до угод потрібна явна дія користувача «Запустити торгівлю».",
+            decision: "14:20:08 · Перевірка готовності: термінал і демо-рахунок MT5 Demo · DEMO-02 готові; для переходу до угод потрібна явна дія користувача «Запустити».",
             topLog: { time: "14:20:08", badge: "ГОТОВИЙ", kind: "ok", msg: "Готовність підтверджено: угоди не відкриваються автоматично без команди старту." }
           }
         ],
@@ -1241,4 +1243,5 @@
   }
 
   initPultDemo();
+  document.documentElement.classList.add("has-showcase-js");
 })();

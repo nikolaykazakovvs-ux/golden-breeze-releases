@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Golden Breeze — Мультиагентна платформа для трейдингу</title>
-  <meta name="description" content="Golden Breeze — мультиагентна платформа для трейдингу для Windows x64 та macOS (Apple Silicon та Intel): спільна робота спеціалізованих ШІ-агентів від аналізу ринку та торгових рішень до виконання, супроводу позицій і контролю ризику під керуванням користувача.">
+  <title>Golden Breeze — мультиагентна платформа для трейдингу</title>
+  <meta name="description" content="ШІ-агенти для аналізу, виконання й супроводу угод через MetaTrader 5. Торгові стратегії та контроль ризику в одному Пульті.">
   <meta name="theme-color" content="#FAF6EC">
   <link rel="canonical" href="https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/">
   <link rel="alternate" hreflang="ru" href="https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/">
@@ -46,7 +46,7 @@
         <ul class="site-nav__list">
           <li><a class="site-nav__link" href="#capabilities">Можливості</a></li>
           <li><a class="site-nav__link" href="#user-journey">Шлях користувача</a></li>
-          <li><a class="site-nav__link" href="#roadmap">Статуси та план</a></li>
+          <li><a class="site-nav__link" href="#roadmap">Можливості та плани</a></li>
           <li><a class="site-nav__link" href="#download">Завантажити і старт</a></li>
           <li><a class="site-nav__link" href="#partners">Партнерам</a></li>
         </ul>
@@ -109,23 +109,14 @@
   <main id="main-content">
     <!-- HERO -->
     <section id="top" class="hero" aria-labelledby="hero-title">
-      <div class="container hero__grid">
+      <div class="container">
         <div>
-          <div class="hero__eyebrow">Multi-Agent Trading Platform · Windows x64 &amp; macOS</div>
           <h1 id="hero-title" class="hero__title">
-            Мультиагентна платформа для трейдингу
+            Golden Breeze — мультиагентна платформа для трейдингу
           </h1>
           <p class="hero__lead">
-            Golden Breeze створюється для спільної роботи спеціалізованих ШІ-агентів у трейдингу — від аналізу ринку та торгових рішень до виконання, супроводу позицій і контролю ризику. Користувач керує агентами, їхніми завданнями та доступом до підключених рахунків із єдиного Пульта.
+            ШІ-агенти аналізують ринок, виконують угоди через MetaTrader 5 (MT5) і супроводжують позиції. У Студії ви обираєте стратегію, рахунок і ліміти ризику. У Пульті керуєте торговими сесіями та бачите рішення агентів.
           </p>
-
-          <div class="hero__Chips" aria-label="Ключові характеристики платформи">
-            <span class="chip">Спеціалізовані торгові агенти</span>
-            <span class="chip">Аналіз ринку та торгові рішення</span>
-            <span class="chip">Виконання, супровід і ризик</span>
-            <span class="chip">Дослідження та версії стратегій</span>
-            <span class="chip">Пульт керування та MT5</span>
-          </div>
 
           <div class="hero__actions">
             <a
@@ -146,104 +137,98 @@
             >
               <span>Завантажити для macOS (Intel)<small class="btn__note">macOS 14.0 (Sonoma) або новіша</small></span>
             </a>
-            <a
-              class="btn btn--secondary"
-              href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha"
-            >
-              Випуск v0.22.6-alpha (Windows)
-            </a>
-            <a
-              class="btn btn--secondary"
-              href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha"
-            >
-              Випуск v0.22.6-alpha (macOS)
-            </a>
-            <a class="btn btn--ghost" href="#roadmap">
-              Статус можливостей
-            </a>
           </div>
-
-          <p class="hero__note">
-            Попередній випуск (канал <code>stable</code>): <strong>v0.22.6-alpha</strong> для Windows x64 і macOS. Інсталятор містить власне середовище виконання і не запускає торгівлю автоматично. Windows x64 і macOS (Apple Silicon та Intel): <strong>v0.22.6-alpha</strong>.
-          </p>
         </div>
 
         <!-- Картка актуального опублікованого релізу -->
-        <aside class="release-card" aria-labelledby="release-card-heading">
-          <div class="release-card__header">
-            <div>
-              <p class="release-card__meta">Опублікований випуск · Канал stable</p>
-              <h2 id="release-card-heading" class="release-card__title">Golden Breeze v0.22.6-alpha (Windows)</h2>
-            </div>
-            <span class="badge badge--released">Alpha · 02.12.2026</span>
-          </div>
+      </div>
+    </section>
 
-          <div class="release-card__specs">
-            <div class="spec-box">
-              <span class="spec-box__label">Пакет встановлення</span>
-              <span class="spec-box__value">FirstInstall (Windows x64; macOS: Apple Silicon та Intel)</span>
-            </div>
-            <div class="spec-box">
-              <span class="spec-box__label">Розмір файлу</span>
-              <span class="spec-box__value">389,7 МіБ (408 608 136 Б)</span>
-            </div>
-            <div class="spec-box">
-              <span class="spec-box__label">Торговий контур</span>
-              <span class="spec-box__value">MT5 (TradeLocker — у плані)</span>
-            </div>
-            <div class="spec-box">
-              <span class="spec-box__label">Статус приймання</span>
-              <span class="spec-box__value">Акти живого приймання v0.22.3, v0.22.4, v0.22.5 і v0.22.6 на вітрині не опубліковано; перевірки v0.22.6-alpha (сервери збірки GitHub, стенд приймання Windows x64, Mac з Apple Silicon) — у розділі «Що змінилося у v0.22.6-alpha»; Real не заявлено</span>
-            </div>
-          </div>
-
-          <div class="hash-box">
-            <div class="hash-box__header">
-              <span class="hash-box__label">SHA-256 файлу GoldenBreeze-FirstInstall-0.22.6-alpha.exe</span>
-              <button class="copy-btn" type="button" data-copy-target="hero-sha256">
-                Копіювати SHA-256
-              </button>
-            </div>
-            <code id="hero-sha256" class="hash-box__code">09fea71eab709ccc2e84228764084d190037135d2707dc46d1d630d1a905d29f</code>
-          </div>
-
-          <p class="release-card__meta">
-            Звірка SHA-256 підтверджує точний побайтовий збіг завантаженого файлу з опублікованим файлом випуску.
+    <section id="capabilities" class="section section--alt" aria-labelledby="capabilities-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 id="capabilities-title" class="section__title">
+            Можливості Golden Breeze
+          </h2>
+          <p class="section__subtitle">
+            Підключіть рахунок MT5, налаштуйте агентів і керуйте ними з одного Пульта.
           </p>
+        </div>
 
-          <p class="release-card__meta">Windows x64 і macOS · випуск v0.22.6-alpha (Alpha · 02.12.2026). Встановлена v0.22.3-alpha на Windows сама знаходить і завантажує v0.22.6-alpha та встановлює її кнопкою «Оновити».</p>
-
-          <div class="hash-box">
-            <div class="hash-box__header">
-              <span class="hash-box__label">SHA-256 файлу GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg (586,2 МіБ (614 645 053 Б))</span>
-              <button class="copy-btn" type="button" data-copy-target="hero-sha256-mac-arm64">
-                Копіювати SHA-256
-              </button>
+        <div class="cards-grid">
+          <!-- Картка 1 -->
+          <article class="feature-card">
+            <div class="feature-card__top">
+              <div class="feature-card__header">
+                <h3 class="feature-card__title">Пульт керування</h3>
+              </div>
+              <p class="feature-card__desc">
+                Стежте за графіком MT5, позиціями й рішеннями кожного агента. Керуйте торговими сесіями з одного вікна.
+              </p>
             </div>
-            <code id="hero-sha256-mac-arm64" class="hash-box__code">dff83870a6e736cb4f5aa34c4e5c4ee8e692ddc2982ba72e97f525b422f9b307</code>
-          </div>
+          </article>
 
-          <div class="hash-box">
-            <div class="hash-box__header">
-              <span class="hash-box__label">SHA-256 файлу GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg (624,5 МіБ (654 809 234 Б))</span>
-              <button class="copy-btn" type="button" data-copy-target="hero-sha256-mac-x64">
-                Копіювати SHA-256
-              </button>
+          <!-- Картка 2 -->
+          <article class="feature-card">
+            <div class="feature-card__top">
+              <div class="feature-card__header">
+                <h3 class="feature-card__title">Діалог і Бібліотека знань</h3>
+              </div>
+              <p class="feature-card__desc">
+                Обговорюйте ідеї з обраною ШІ-моделлю. Додавайте матеріали до бібліотеки й доручайте пошук інформації агенту-досліднику.
+              </p>
             </div>
-            <code id="hero-sha256-mac-x64" class="hash-box__code">d5eb121b10b5691ba121cb01af281838b86ca0b6608afa01a11f2cc2a1921184</code>
-          </div>
+          </article>
 
+          <!-- Картка 3 -->
+          <article class="feature-card">
+            <div class="feature-card__top">
+              <div class="feature-card__header">
+                <h3 class="feature-card__title">Рахунки MT5 і ризик</h3>
+              </div>
+              <p class="feature-card__desc">
+                Підключайте рахунки Demo та Real. Агенти на одному рахунку використовують спільні ліміти ризику.
+              </p>
+            </div>
+          </article>
 
-          <div class="release-card__links">
-            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha.exe.sha256">Файл .sha256</a>
-            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/build-manifest.json">build-manifest.json</a>
-            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/first-install.json">first-install.json</a>
-            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/first-install.json.sig">Підпис маніфесту .sig</a>
-            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg.sha256">.sha256 · mac-arm64</a>
-            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg.sha256">.sha256 · mac-x64</a>
-            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases">Усі випуски</a>
-          </div>
-        </aside>
+          <!-- Картка 4 -->
+          <article class="feature-card">
+            <div class="feature-card__top">
+              <div class="feature-card__header">
+                <h3 class="feature-card__title">Агент-студія і стратегії</h3>
+              </div>
+              <p class="feature-card__desc">
+                Обирайте вбудовану стратегію або створіть власну в Діалозі. У Replay можна переглянути сигнали на збереженій історії.
+              </p>
+            </div>
+          </article>
+
+          <!-- Картка 5 -->
+          <article class="feature-card">
+            <div class="feature-card__top">
+              <div class="feature-card__header">
+                <h3 class="feature-card__title">Встановлення й оновлення</h3>
+              </div>
+              <p class="feature-card__desc">
+                FirstInstall включає середовище для роботи застосунку. Наступні оновлення завантажуються із застосунку.
+              </p>
+            </div>
+          </article>
+
+          <!-- Картка 6 -->
+          <article class="feature-card">
+            <div class="feature-card__top">
+              <div class="feature-card__header">
+                <h3 class="feature-card__title">Портфель</h3>
+                <span class="badge badge--planned">Заплановано</span>
+              </div>
+              <p class="feature-card__desc">
+                Заплановано розподіл капіталу та спільний контроль портфельного ризику.
+              </p>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -253,9 +238,7 @@
         <div class="showcase__frame">
           <div class="showcase__topbar">
             <div class="showcase__title-group">
-              <div id="showcase-heading" class="showcase__title">
-                <span>Робочий простір: Пульт керування торговими агентами Golden Breeze</span>
-              </div>
+              <h2 id="showcase-heading" class="showcase__title">Пульт керування</h2>
               <span class="showcase__caption-tag">
                 Інтерактивний приклад · демонстраційні дані
               </span>
@@ -314,7 +297,7 @@
               <!-- Інформаційна смуга статусу робочої версії -->
               <div class="pult-demo__notice-bar">
                 <span id="pult-studio-banner">
-                  Робоча версія стратегії <strong>Momentum-Session v2.4.0 (+sourcefree)</strong> застосована в Студії. Усі умови допуску демо-контуру виконано.
+                  Робоча версія стратегії <strong>Momentum-Session v2.4.0</strong> застосована в Студії. Термінал MT5 підключено.
                 </span>
                 <span class="pult-demo__notice-meta">Навчальний демонстраційний контур</span>
               </div>
@@ -432,7 +415,7 @@
                   </div>
                   <div class="pult-spec-cell">
                     <span class="pult-spec-cell__label">СТРАТЕГІЯ</span>
-                    <strong id="pult-spec-strategy" class="pult-spec-cell__val">Momentum v2.4.0 (+sourcefree)</strong>
+                    <strong id="pult-spec-strategy" class="pult-spec-cell__val">Momentum v2.4.0</strong>
                   </div>
                   <div class="pult-spec-cell">
                     <span class="pult-spec-cell__label">РИЗИК-ПРОФІЛЬ</span>
@@ -585,7 +568,7 @@
               <div class="pult-demo__section-box pult-demo__actions-box">
                 <div class="pult-demo__actions-head">
                   <span id="pult-actions-title" class="pult-demo__section-label">ДІЇ · XAU · ІМПУЛЬС H1</span>
-                  <span class="pult-demo__actions-hint">Явне розділення вивчення, перевірки готовності та старту</span>
+                  <span class="pult-demo__actions-hint">Аналіз ринку, підготовка й запуск</span>
                 </div>
 
                 <div class="pult-demo__actions-bar">
@@ -604,7 +587,7 @@
                   <div id="pult-run-state-pill" class="pult-run-pill pult-run-pill--running">
                     <span>● Торгова сесія активна (Демо)</span>
                   </div>
-                  <span class="pult-server-ok">Відповідь сервера отримано · перевірки 6/6</span>
+                  <span class="pult-server-ok">Термінал MT5 підключено</span>
                 </div>
 
                 <div class="pult-demo__ops-summary" id="pult-ops-summary">
@@ -650,7 +633,7 @@
                     <li class="pult-log-item">
                       <span class="pult-log-item__time">13:58:40</span>
                       <span class="pult-log-item__badge pult-log-item__badge--ok">ГОТОВИЙ</span>
-                      <span class="pult-log-item__msg">Перевірку готовності пройдено (6/6): рахунок MT5 Demo · DEMO-01, ліміт ризику 0.5%.</span>
+                      <span class="pult-log-item__msg">MT5 підключено · рахунок Demo · DEMO-01, ліміт ризику 0.5%.</span>
                     </li>
                   </ul>
                 </div>
@@ -699,174 +682,59 @@
     </section>
 
     <!-- БЛОК МОЖЛИВОСТЕЙ ТА АРХІТЕКТУРИ ПЛАТФОРМИ -->
-    <section id="capabilities" class="section section--alt" aria-labelledby="capabilities-title">
-      <div class="container">
-        <div class="section__header">
-          <span class="section__eyebrow">Архітектура торгової платформи</span>
-          <h2 id="capabilities-title" class="section__title">
-            Ключові модулі платформи Golden Breeze
-          </h2>
-          <p class="section__subtitle">
-            У єдиному застосунку для Windows x64 та macOS (Apple Silicon та Intel) об'єднано керування торговими агентами, підключення рахунків і правил ризику, аналіз ринку, супровід позицій та інструменти роботи зі стратегіями.
-          </p>
-        </div>
 
-        <div class="cards-grid">
-          <!-- Картка 1 -->
-          <article class="feature-card">
-            <div class="feature-card__top">
-              <div class="feature-card__header">
-                <h3 class="feature-card__title">Пульт керування та Агент-студія</h3>
-                <span class="badge badge--released">У випуску v0.22</span>
-              </div>
-              <p class="feature-card__desc">
-                Центр керування торговими агентами: призначення інструмента, рахунку та меж ризику в Студії, єдиний Пульт із підключенням і перевіркою рахунку MT5 до активації агента, панель готовності запуску (невідомий стан не показується як готовий), окремі дії «Зупинити» з продовженням захисту відкритих позицій, «Зняти допуск до ордерів», «Закрити позиції» та постійна аварійна зупинка ядра, розділ сервісних перевірок і журнал рішень. З v0.16 у Пульті з'явилося вікно «Про програму» з паспортом збірки та керуванням оновленням, а також надсилання знеособленого діагностичного звіту однією кнопкою. З v0.17 повідомлення виводяться всередині панелі дій, перелік перевірок готовності згортається під «Докладніше (N/N)», рахунок MT5 з «Налаштувань» підключається на вимогу під час підготовки до запуску, а аварійну зупинку ядра винесено в окремий блок із двокроковим підтвердженням; пам'ять рішень розділено на чотири категорії з журналом роботи бота. З v0.19 Пульт став графічним: живий графік MT5 із шарами стратегії, позначками сигналів, рішень і угод, розбором рішення «Стратегія → Ядро → Брокер», картками «Живе котирування», «Контекст ринку та сесії» і «Стрічка подій».
-              </p>
-            </div>
-            <p class="feature-card__boundary">
-              <strong>Статус і приймання:</strong> єдиний Пульт і панель готовності входять до опублікованого випуску v0.22.6-alpha (stable); акти живого приймання v0.22.3, v0.22.4, v0.22.5 і v0.22.6 на вітрині не опубліковано. Історично під час приймання v0.14.0-alpha (12.11.2026) на стенді Windows x64 підтверджено публікацію й активацію конфігурації в Студії, бар'єр ризику та розрахунковий прогін стратегії з передперевіркою ордера.
-            </p>
-          </article>
-
-          <!-- Картка 2 -->
-          <article class="feature-card">
-            <div class="feature-card__top">
-              <div class="feature-card__header">
-                <h3 class="feature-card__title">Діалог, Бібліотека знань і дослідник</h3>
-                <span class="badge badge--released">У випуску v0.22</span>
-              </div>
-              <p class="feature-card__desc">
-                Середовище постановки завдань головному агенту на будь-якому підключеному ядрі (з v0.17): Claude CLI, Codex CLI (вхід через ChatGPT без API-ключа), Antigravity CLI, Kimi CLI, API OpenAI, Claude, Gemini і OpenRouter або локальна Ollama; мультидіалоги, рівні міркувань, мультимодальні вкладення (зображення, PDF/DOCX, відеокадри), Бібліотека знань із цитуванням сторінок, вебпошук і дочірній агент-дослідник.
-              </p>
-            </div>
-            <p class="feature-card__boundary">
-              <strong>Статус і приймання:</strong> входить до випуску v0.22.6-alpha; історично під час приймання v0.14.0-alpha на стенді Windows x64 підтверджено живий діалог головного чату в десктопному інтерфейсі через Claude CLI (жива доперевірка делегування завдання дочірньому агенту-досліднику на стенді виділена окремим кроком).
-            </p>
-          </article>
-
-          <!-- Картка 3 -->
-          <article class="feature-card">
-            <div class="feature-card__top">
-              <div class="feature-card__header">
-                <h3 class="feature-card__title">Рахунки, контроль ризику та виконання (MT5)</h3>
-                <span class="badge badge--released">У випуску v0.22</span>
-              </div>
-              <p class="feature-card__desc">
-                Центральний торговий контур платформи: підключення демо та реальних рахунків через MetaTrader 5, автопідготовка й завершення виділеного термінала MT5, підтверджена прив'язка точного символу брокера до рахунку з повторною перевіркою специфікації перед виконанням, картки проп-компаній і рахунків, звірка цілей кабінету FTMO з терміналом, діагностичний демо-маршрут і супровід захисних стопів. З v0.16 вікно авторизації FTMO стало компактним, а статус «Читаємо кабінет…» більше не зависає. З v0.17 для стратегій на рахунках FTMO у програмі більше не потрібне ручне «Рев'ю поведінки» (це власне правило допуску програми, а не схвалення з боку FTMO), а відв'язані історичні рахунки приховано з карток проп-компаній.
-              </p>
-            </div>
-            <p class="feature-card__boundary">
-              <strong>Статус і приймання:</strong> входить до випуску v0.22.6-alpha; історично під час приймання v0.14.0-alpha на приймальній збірці з демо-рахунком FTMO-Demo підтверджено підключення MT5, контроль правил програми FTMO, розрахунковий прогін звичайної стратегії без відправлення ордера, а також реальні демо-угоди XAUUSD і серверний trailing-stop у приймальному та діагностичному сценаріях. Платформа підтримує підключення Demo і Real-рахунків (обмеження «лише демо» діє виключно для діагностичного тестового маршруту); завершене живе приймання торгівлі на рахунку Real не заявляється.
-            </p>
-          </article>
-
-          <!-- Картка 4 -->
-          <article class="feature-card">
-            <div class="feature-card__top">
-              <div class="feature-card__header">
-                <h3 class="feature-card__title">Виконувана логіка та випуск стратегій із діалогу</h3>
-                <span class="badge badge--released">У випуску v0.22</span>
-              </div>
-              <p class="feature-card__desc">
-                Інструментальний контур торгової логіки: каталог стратегій Студії з рекомендованою версією, архівацією та відновленням авторських версій, написання коду стратегії на Python безпосередньо в діалозі, ізольована перевірка на синтетичних барах і перевірка сигналів на записаній історії ринку (Replay) перед допуском авторської стратегії до вибору.
-              </p>
-            </div>
-            <p class="feature-card__boundary">
-              <strong>Статус і приймання:</strong> входить до випуску v0.22.6-alpha. Replay рахує лише сигнали стратегії на історії й не є бектестом: у ньому немає виконання угод, прибутку, еквіті та дохідності, а бектест у цій поставці не пропонується. Історично під час приймання v0.14.0-alpha підтверджено розрахунок сигналу штатної стратегії з передперевіркою ордера в розрахунковому режимі.
-            </p>
-          </article>
-
-          <!-- Картка 5 -->
-          <article class="feature-card">
-            <div class="feature-card__top">
-              <div class="feature-card__header">
-                <h3 class="feature-card__title">Інсталятор FirstInstall та автооновлення</h3>
-                <span class="badge badge--released">У випуску v0.22</span>
-              </div>
-              <p class="feature-card__desc">
-                Автономна поставка для Windows x64 і пряме оновлення за кнопкою з HTTPS-сервера з перевіркою підпису маніфесту Ed25519, безпечним завершенням дочірніх процесів, звіркою вбудованої мітки ревізії збірки, відновленням робочої версії при збої оновлення (автоматичним у разі незапуску нової збірки або за кнопкою у вікні відновлення) та збереженням профілів агентів, рахунків, історії, а з v0.15 — також авторських стратегій і знімків історії для Replay. З v0.16 завантаження йде у фоні з відображенням перебігу в лівому меню замість білого оверлею, а штатний перезапуск відбувається безшовно.
-              </p>
-            </div>
-            <p class="feature-card__boundary">
-              <strong>Статус і приймання:</strong> v0.22.6-alpha опубліковано; розмір і SHA-256 звірено з метаданими випуску. Історично для опублікованого інсталятора v0.14.0-alpha (stable) у хмарному Windows-середовищі підтверджено чисте встановлення, видалення та оновлення 0.13 → 0.14 зі збереженням даних; на локальному стенді Windows x64 на приймальній збірці підтверджено оновлення зі збереженням сесії FTMO та повернення до робочої збірки 0.14 за кнопкою у вікні відновлення при збої тестового пакета (відкат опублікованої збірки stable 0.14 → 0.13 окремо не перевірявся). Пакети macOS (Apple Silicon та Intel) — у випуску v0.22.6-alpha (опубліковано 02.12.2026).
-            </p>
-          </article>
-
-          <!-- Картка 6 -->
-          <article class="feature-card">
-            <div class="feature-card__top">
-              <div class="feature-card__header">
-                <h3 class="feature-card__title">Кілька торгових виконавців і портфель</h3>
-                <span class="badge badge--planned">Заплановано</span>
-              </div>
-              <p class="feature-card__desc">
-                Масштабування мультиагентної торгівлі: портфельна координація торгових агентів за різними інструментами та сесіями, розподіл капіталу, наскрізний контроль портфельного просідання, конектор TradeLocker і контур ліцензування.
-              </p>
-            </div>
-            <p class="feature-card__boundary">
-              <strong>Статус:</strong> з v0.18 паралельні цикли кількох торгових агентів із власними знімками рахунків, спільний контроль ризику рахунку, фонові екземпляри MT5 для кожного рахунку та закріплена панель запущених агентів входять до випуску; управління портфелем і капіталом, TradeLocker і рівні доступу залишаються плановими етапами.
-            </p>
-          </article>
-        </div>
-
-        <p class="section__subtitle" style="margin-top: 28px; margin-bottom: 0;">
-          Наочно про те, як ці модулі працюють разом у реальній торговій сесії:
-        </p>
-      </div>
-    </section>
 
     <!-- НАОЧНИЙ ШЛЯХ КОРИСТУВАЧА -->
     <section id="user-journey" class="section" aria-labelledby="journey-title">
       <div class="container">
         <div class="section__header">
-          <span class="section__eyebrow">Логіка роботи в трейдингу</span>
           <h2 id="journey-title" class="section__title">
-            Від налаштування рахунку й завдань агентів до виконання та контролю ризику
+            Як почати торгову сесію
           </h2>
           <p class="section__subtitle">
-            Користувач задає рахунки, межі ризику й завдання з Пульта, а агенти аналізують ринок, виробляють рішення та супроводжують позиції в межах наданих повноважень. У випуску v0.22 керування ведеться за профілями агентів у контурі MT5 з єдиного Пульта з Бібліотекою знань, дочірнім дослідником, каталогом стратегій та випуском коду стратегій із діалогу, а координація кількох торгових виконавців і портфеля розвивається наступними етапами.
+            Ви налаштовуєте агента й запускаєте його з Пульта.
           </p>
         </div>
 
         <div class="journey-steps" role="list">
           <div class="step-card" role="listitem">
             <span class="step-card__num">1</span>
-            <h3 class="step-card__title">Торговий контур, рахунок і ризик</h3>
+            <h3 class="step-card__title">Підключіть рахунок</h3>
             <p class="step-card__text">
-              Підключається термінал MetaTrader 5 і рахунок (Demo або Real), за потреби — профіль проп-компанії (FTMO) зі звіркою цілей кабінету й термінала. Задаються допустиме просідання, ризик на угоду та ліміт позицій, за межі яких агент виходити не має права.
-            </p>
+                Додайте рахунок MetaTrader 5 і задайте обмеження ризику.
+              </p>
           </div>
 
           <div class="step-card" role="listitem">
             <span class="step-card__num">2</span>
-            <h3 class="step-card__title">Профіль, знання і стратегія агента</h3>
+            <h3 class="step-card__title">Налаштуйте агента</h3>
             <p class="step-card__text">
-              В Агент-студії та діалозі налаштовуються робочий інструмент (наприклад, XAUUSD), таймфрейми, мовне ядро (Claude CLI або Codex CLI / ChatGPT) і версія стратегії з каталогу. З діалогу можна розібрати матеріали Бібліотеки знань, підготувати й ізольовано перевірити код стратегії, перевірити його сигнали на записаній історії (Replay) та додати його до каталогу Студії.
-            </p>
+                Оберіть ШІ-модель, стратегію та профіль агента в Студії.
+              </p>
           </div>
 
           <div class="step-card" role="listitem">
             <span class="step-card__num">3</span>
-            <h3 class="step-card__title">Аналіз ринку та допуск</h3>
+            <h3 class="step-card__title">Перегляньте ринок</h3>
             <p class="step-card__text">
-              За командами <strong>«Разовий розбір ринку (без угод)»</strong> і <strong>«Підготувати до запуску»</strong> агент оцінює закриті бари (включно з аналізом при закритому ринку за розкладом FTMO і підтвердженим часовим поясом сервера), а Пульт звіряє зв'язок із терміналом MT5, синхронізацію символу та дозвіл Algo Trading.
-            </p>
+                Виконайте «Разовий розбір ринку (без угод)», потім виберіть «Підготувати до запуску».
+              </p>
           </div>
 
           <div class="step-card" role="listitem">
             <span class="step-card__num">4</span>
-            <h3 class="step-card__title">Торгова сесія та виконання</h3>
+            <h3 class="step-card__title">Запустіть торгівлю</h3>
             <p class="step-card__text">
-              Після запуску сесії кнопкою <strong>«Запустити торгівлю»</strong> агент діє в межах призначеної стратегії та ризик-профілю: виробляє рішення, виставляє ордери й обов'язкові захисні стопи в контурі MT5.
-            </p>
+                Коли підключення готове, виберіть «Запустити». Пульт показує сигнали, рішення агента та виконання брокером.
+              </p>
           </div>
 
           <div class="step-card" role="listitem">
             <span class="step-card__num">5</span>
-            <h3 class="step-card__title">Супровід і контроль</h3>
+            <h3 class="step-card__title">Керуйте позицією</h3>
             <p class="step-card__text">
-              Під час сесії агент супроводжує відкриті позиції (включно з перенесенням стопа в беззбиток і trailing-stop) та фіксує кожне рішення в журналі Пульта. Користувач бачить стан рахунку і може зупинити торгівлю в будь-який момент.
-            </p>
+                «Зупинити» припиняє нові входи. Для відкритих позицій продовжують діяти захисні правила. Допуск до ордерів і закриття позицій керуються окремо.
+              </p>
           </div>
         </div>
       </div>
@@ -876,44 +744,19 @@
     <section id="roadmap" class="section section--alt" aria-labelledby="roadmap-title">
       <div class="container">
         <div class="section__header">
-          <span class="section__eyebrow">Стан напрямів · зріз 2 грудня 2026 (випуск v0.22.6 для Windows x64 і macOS — 2 грудня 2026, історичний зріз приймання v0.14 — 12 листопада 2026)</span>
           <h2 id="roadmap-title" class="section__title">
-            Що доступно у випуску v0.22, межі приймання і що заплановано
+            Можливості та плани
           </h2>
           <p class="section__subtitle">
-            Карта розвитку мультиагентної торгової платформи: опубліковано інсталятор <code>v0.22.6-alpha</code> для Windows x64 і пакети для macOS (канал <code>stable</code>, опубліковано 02.12.2026). До можливостей циклів <code>0.13–0.14-alpha</code> у <code>v0.15</code> додано каталог стратегій, єдиний Пульт, розширені ринкові дані та перевірку сигналів стратегій на історії, <code>v0.16</code> додав вікно «Про програму» з діагностичним звітом і оновлені сценарії оновлення, запуску та входу в FTMO, <code>v0.17</code> додав вибір підключених ШІ-ядер у чаті, категорії пам'яті рішень із журналом роботи бота, впорядкований Пульт і допуск для FTMO без ручного рев'ю поведінки, <code>v0.18</code> додав паралельні цикли кількох торгових агентів зі спільним контролем ризику рахунку, а <code>v0.19</code> додає графічний Пульт із живим графіком MT5, шарами стратегії та розбором рішень. Для кожного напряму ми розділяємо факт поставки у збірку та перевірені сценарії. Акти живого приймання <code>v0.22.3</code>, <code>v0.22.5</code> і <code>v0.22.6</code> на вітрині поки не опубліковано: перевірки в хмарному середовищі Windows і на демо-рахунку <code>FTMO-Demo</code>, згадані на картках, стосуються попереднього інсталятора <code>v0.14.0-alpha</code> (зріз 12.11.2026) і не переносяться на новий інсталятор. Завершене живе приймання торгівлі на підключеному <code>Real</code>-рахунку не заявляється.
+            Станом на 2 грудня 2026 року · v0.22.6-alpha для Windows x64 і macOS
           </p>
-        </div>
-
-        <!-- Пояснення статусів -->
-        <div class="status-legend" aria-label="Пояснення статусів готовності">
-          <div class="legend-item">
-            <span class="badge badge--released">У випуску v0.22</span>
-            <strong>Доставлено у збірці v0.22.6-alpha (stable) — 13 напрямів</strong>
-            Функціональність включено до опублікованого пакета FirstInstall. Статус відображає наявність можливості в поточному випуску й завжди читається разом із явною міткою контуру приймання картки.
-          </div>
-          <div class="legend-item">
-            <span class="badge badge--inprogress">Контур і межі приймання</span>
-            <strong>Перевірений маршрут і доперевірки (друга мітка карток випуску)</strong>
-            Указує на кожній картці випуску, на якому саме контурі підтверджено сценарій (хмарний Windows CI, приймальна збірка на <code>FTMO-Demo</code>, розрахунковий режим або діагностичні угоди — історично для <code>v0.14</code>) та що виділено в окремі доперевірки.
-          </div>
-          <div class="legend-item">
-            <span class="badge badge--planned">Заплановано</span>
-            <strong>Наступні цільові етапи та проєктування (2 напрями)</strong>
-            Напрями розвитку платформи та архітектурні контури на стадії проєктування, що поставляються наступними етапами.
-          </div>
-          <div class="legend-item">
-            <span class="badge badge--deferred">Відкладено</span>
-            <strong>Окремі майбутні рішення (1 напрям)</strong>
-            Самостійні модулі й опції, винесені за межі найближчих випусків.
-          </div>
         </div>
 
         <!-- Кнопки фільтрації -->
         <div class="filter-bar">
           <div class="filter-buttons" role="group" aria-label="Фільтр напрямів за статусом">
             <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">Усі напрями (16)</button>
-            <button class="filter-btn" type="button" data-filter="released" aria-pressed="false">У випуску v0.22 (13)</button>
+            <button class="filter-btn" type="button" data-filter="released" aria-pressed="false">Доступно (13)</button>
             <button class="filter-btn" type="button" data-filter="planned" aria-pressed="false">Заплановано (2)</button>
             <button class="filter-btn" type="button" data-filter="deferred" aria-pressed="false">Відкладено (1)</button>
           </div>
@@ -925,388 +768,149 @@
           <!-- 1 -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">У випуску v0.22</span>
-              <span class="badge badge--inprogress">Контур: CI і стенд</span>
-              <h3 class="matrix-item__title">Інсталятор FirstInstall і swap-автооновлення</h3>
+              <span class="badge badge--released">Доступно</span>
+              <h3 class="matrix-item__title">Встановлення й оновлення</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Що доступно у випуску v0.22</span>
-              <p class="matrix-item__text">
-                Пакет первинного встановлення <code>GoldenBreeze-FirstInstall-0.22.6-alpha.exe</code> (канал <code>stable</code>). Подальші оновлення доставляються напряму з HTTPS-сервера з підписом маніфесту Ed25519, контролем завершення дочірніх процесів через Job Object, звіркою вбудованої мітки ревізії збірки, відновленням робочої версії при збої оновлення (автоматичним у разі незапуску нової збірки або за кнопкою у вікні відновлення) та короткими знеособленими звітами про збої. З <code>v0.15</code> резервна копія перед оновленням також зберігає авторські стратегії та знімки історії для Replay. З <code>v0.16</code> оновлення завантажується у фоні, перебіг завантаження показано в нижньому блоці лівого меню замість білого оверлею, один раз за сесію з'являється компактне нагадування «Оновити» / «Пізніше», а штатний перезапуск під час оновлення відбувається безшовно, без проміжних службових вікон; стартові та відновлювальні екрани синхронізовано зі світлою й темною темою.
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Межа готовності та приймання</span>
-              <p class="matrix-item__text">
-                Для інсталятора <code>v0.22.6-alpha</code> звірено опубліковані розмір і SHA-256; чисте встановлення опублікованого інсталятора, оновлення встановленої v0.22.3-alpha до v0.22.6-alpha, збереження даних і резервну копію перевірено на серверах збірки GitHub (Windows, macOS з Apple Silicon, macOS з Intel; розділ «Що змінилося у v0.22.6-alpha»); на стенді приймання Windows x64 (збірка приймання тієї самої ревізії, 02.12.2026) наживо перевірено встановлення поверх попередньої збірки зі збереженням даних, підключення демо-рахунку, звичайний «Запустити», відновлення після самоперезапуску термінала та відкат зі свідомо несправної збірки, а ордер агента і рахунок <code>Real</code> на Windows наживо не перевірялися; перевірки наживо попередніх випусків (збірки приймання v0.22.2: Windows-ПК і Mac з Apple Silicon) стосуються тих випусків; акт живого приймання на вітрині не публікується. Історично для опублікованого інсталятора <code>v0.14.0-alpha</code> (канал <code>stable</code>) у хмарному середовищі Windows підтверджено чисте встановлення, повне видалення NSIS і живе оновлення <code>0.13.0-alpha → 0.14.0-alpha</code> за кнопкою зі збереженням бази даних, стратегій і налаштувань. На локальному стенді Windows x64 на виділеній приймальній збірці тієї самої ревізії коду підтверджено холодний старт, завершення без залишкових процесів, оновлення <code>0.13 → 0.14</code> зі збереженням сесії FTMO та повернення до робочої збірки <code>0.14</code> за кнопкою у вікні відновлення при збої тестового пакета оновлення (відкат опублікованої продуктової збірки <code>0.14.0-alpha → 0.13.0-alpha</code> окремо не перевірявся).
-               Пакети macOS (Apple Silicon та Intel) — у випуску v0.22.6-alpha (опубліковано 02.12.2026).</p>
-            </div>
+            <p class="matrix-item__text">FirstInstall включає середовище застосунку. Оновлення завантажуються у фоні, а маніфест підписано Ed25519. Програма зберігає резервну копію й може відновити робочу версію, якщо оновлення не вдалося.</p>
           </article>
 
           <!-- 2 -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">У випуску v0.22</span>
-              <span class="badge badge--inprogress">Контур: головний чат</span>
-              <h3 class="matrix-item__title">Мультидіалоговий чат ядра та вибір моделей</h3>
+              <span class="badge badge--released">Доступно</span>
+              <h3 class="matrix-item__title">Діалоги й вибір моделі</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Що доступно у випуску v0.22</span>
-              <p class="matrix-item__text">
-                Робоче середовище постановки завдань головному агенту через <strong>Claude CLI</strong> та <strong>Codex CLI (вхід через ChatGPT без API-ключа)</strong>: створення, перейменування, архівація та відновлення діалогів, групування, ізоляція чернеток, вибір моделі та рівня міркувань (thinking effort), відображення запитаної та фактичної моделі й форматування відповідей Markdown. З <code>v0.17</code> головний чат працює на будь-якому підключеному й увімкненому ядрі (див. картку <code>v0.17</code> нижче).
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Межа готовності та приймання</span>
-              <p class="matrix-item__text">
-                Входить до опублікованого випуску <code>v0.22.6-alpha</code>. Живий діалог головного чату через підключений провайдер <strong>Claude CLI</strong> історично підтверджено в десктопному інтерфейсі під час приймання <code>v0.14.0-alpha</code> на стенді Windows x64; ручне звіряння решти станів екрана з еталонами Figma триває окремо.
-              </p>
-            </div>
+            <p class="matrix-item__text">Ведіть кілька діалогів, перемикайте підключену ШІ-модель і повертайтеся до історії розмов.</p>
           </article>
 
           <!-- 3 -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">У випуску v0.22</span>
-              <span class="badge badge--inprogress">Контур: тести + звірка UI</span>
-              <h3 class="matrix-item__title">Тримовний інтерфейс (RU · UA · EN)</h3>
+              <span class="badge badge--released">Доступно</span>
+              <h3 class="matrix-item__title">Мова інтерфейсу</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Що доступно у випуску v0.22</span>
-              <p class="matrix-item__text">
-                Перемикання між російською, українською та англійською мовами в Пульті керування, Агент-студії, діалозі з агентом, пам'яті, картках проп-компаній і сповіщеннях про оновлення зі збереженням вибору й теми оформлення при перезапуску.
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Межа готовності та приймання</span>
-              <p class="matrix-item__text">
-                У <code>v0.15.0-alpha</code> трьома мовами перекладено також перевірку стратегій, прив'язку символу, панель готовності запуску та стани Пульта; раніше, у <code>v0.14.0-alpha</code>, доставлено локалізацію картки «Умови FTMO», блоку «Звірка з терміналом» і повідомлень реєстрації рахунку (<code>RU</code>/<code>UA</code>/<code>EN</code>), а внутрішні коди в Пульті замінено людиночитаними статусами; візуальне звіряння окремих екранів із макетами Figma виділено в додаткову перевірку.
-              </p>
-            </div>
+            <p class="matrix-item__text">Інтерфейс доступний українською, англійською та російською.</p>
           </article>
 
           <!-- 4 -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">У випуску v0.22</span>
-              <span class="badge badge--inprogress">Контур: FTMO-Demo + UI</span>
-              <h3 class="matrix-item__title">Аналіз закритої історії, часові пояси сервера та готовність Пульта</h3>
+              <span class="badge badge--released">Доступно</span>
+              <h3 class="matrix-item__title">Історія угод і час сервера</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Що доступно у випуску v0.22</span>
-              <p class="matrix-item__text">
-                Негайний аналіз закритої історії барів при закритому ринку без очікування живого тіка, збереження історії крізь перерви сесій, блок «Стан ринку» за офіційним розкладом FTMO, щотижневе датування барів за часовим поясом сервера (включно зі зміною зимового/літнього часу), автосинхронізація символу в «Огляді ринку» MT5, фоновий прогрів годинника брокера, масштабування вікна (25%–500%) і вузька адаптивна верстка (≤ 700px).
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Межа готовності та приймання</span>
-              <p class="matrix-item__text">
-                Входить до опублікованого інсталятора <code>v0.22.6-alpha</code> (бари без підтвердженого UTC ніколи не передаються в торговий контур). Створення, валідація, публікація й активація конфігурації в Студії, готовність і розрахунковий прогін стратегії в Пульті історично підтверджені на приймальному стенді Windows x64 під час приймання <code>v0.14.0-alpha</code>; ручне візуальне звіряння решти екранів із еталонами Figma триває окремо.
-              </p>
-            </div>
+            <p class="matrix-item__text">Переглядайте закриті угоди. Пульт враховує час торгового сервера й показує стан підключення.</p>
           </article>
 
           <!-- 5 -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">У випуску v0.22</span>
-              <span class="badge badge--inprogress">Контур: FTMO-Demo</span>
-              <h3 class="matrix-item__title">Торговий контур MT5, діагностичний демо-маршрут і правила FTMO</h3>
+              <span class="badge badge--released">Доступно</span>
+              <h3 class="matrix-item__title">Торгівля через MetaTrader 5</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Що доступно у випуску v0.22</span>
-              <p class="matrix-item__text">
-                У <code>v0.22.6-alpha</code> працюють підключення демо та реальних рахунків через MetaTrader 5, перемикач «Підключити зараз» та автовибір адаптера за платформою, автопідготовка виділеного термінала MT5 (увімкнення Algo Trading і стандартного профілю) із неактивуючим розміщенням вікна й автозавершенням при виході, картка GoatFunded зі статусом «Підтримка в розробці», звірка цілей FTMO з терміналом, а також приймальний і діагностичний маршрути перевірки виконання для демо-рахунків.
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Межа готовності та приймання</span>
-              <p class="matrix-item__text">
-                Історичний зріз приймання <code>v0.14.0-alpha</code> (12.11.2026): на приймальній збірці з демо-рахунком <code>FTMO-Demo</code> (<code>XAUUSD</code>, <code>M5</code>) наживо підтверджено підключення MT5, перевірку правил програми FTMO й автоматичне відхилення публікації конфігурації при лімітах ризику слабших за правила програми. Звичайна стратегія зі Студії перевірена в розрахунковому режимі до успішної передперевірки ордера без відправлення торгової заявки; реальне відкриття й закриття демо-позиції <code>0.01 XAUUSD</code> із контролем лімітів проп-ризику та резерву витрат виходу, серверними <code>SL</code>/<code>TP</code>, а також проходження всіх <code>5/5</code> діагностичних сценаріїв (у двох із яких перевірено живу серверну модифікацію <code>trailing-stop</code>) зі звіркою книги ордерів у стан <code>0/0</code> підтверджені приймальним і діагностичним сценаріями. Платформа підтримує роботу з <code>Demo</code> і <code>Real</code>-рахунками: обмеження «лише демо-рахунок» діє виключно для діагностичного тестового маршруту, однак завершене живе приймання торгівлі на рахунку <code>Real</code> не заявляється.
-              </p>
-            </div>
+            <p class="matrix-item__text">Підключайте рахунки Demo та Real, задавайте правила ризику й керуйте торгівлею з Пульта. Програма підтримує правила FTMO. Під час разового аналізу ринку угоди не надсилаються.</p>
           </article>
 
           <!-- 6 -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">У випуску v0.22</span>
-              <span class="badge badge--inprogress">Контур: розрахунковий режим</span>
-              <h3 class="matrix-item__title">Від ідеї в діалозі до коду стратегії та каталогу Студії</h3>
+              <span class="badge badge--released">Доступно</span>
+              <h3 class="matrix-item__title">Власні стратегії</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Що доступно у випуску v0.22</span>
-              <p class="matrix-item__text">
-                Головний агент пише й доопрацьовує код стратегії на Python безпосередньо в діалозі: програма перевіряє код за білим списком конструкцій, проганяє його в окремому процесі з обмеженням пам'яті на синтетичних барах і виводить картку стратегії з переглядом коду та кнопкою <strong>«Додати до каталогу»</strong> для негайного вибору в Агент-студії.
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Межа готовності та приймання</span>
-              <p class="matrix-item__text">
-                Входить до опублікованого інсталятора <code>v0.22.6-alpha</code>. Прогін у діалозі перевіряє виконуваність та інваріанти на синтетичних барах, а історично під час приймання <code>v0.14.0-alpha</code> на стенді Windows x64 для штатної стратегії підтверджено розрахунок сигналу на закритих барах, перевірку ШІ, розрахунок обсягу та передперевірку ордера в розрахунковому режимі без відправлення живої угоди; окремий редактор коду в Студії та глибокий історичний бектестер на датасетах відкладені.
-              </p>
-            </div>
+            <p class="matrix-item__text">Обговоріть ідею в Діалозі, створіть код і збережіть версію стратегії в каталозі Агент-студії. Авторську стратегію нового формату можна обрати після проходження Replay.</p>
           </article>
 
           <!-- 7 -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">У випуску v0.22</span>
-              <span class="badge badge--inprogress">Контур: доперевірка субагента</span>
-              <h3 class="matrix-item__title">Бібліотека знань, мультимодальні вкладення та агент-дослідник</h3>
+              <span class="badge badge--released">Доступно</span>
+              <h3 class="matrix-item__title">Бібліотека знань і дослідник</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Що доступно у випуску v0.22</span>
-              <p class="matrix-item__text">
-                У діалозі доступні вкладення (знімки екрана, таблиці, текст, <code>PDF</code>, <code>DOCX</code>, вилучення кадрів із відео до 10 МБ / 10 хв), вбудована <strong>Бібліотека знань</strong> (збереження матеріалів, пошук і читання з посиланнями на джерело та сторінку), живий <strong>вебпошук</strong> і делегування пошукових питань <strong>дочірньому агенту-досліднику</strong>.
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Межа готовності та приймання</span>
-              <p class="matrix-item__text">
-                Входить до опублікованого інсталятора <code>v0.22.6-alpha</code> (дочірній дослідник має доступ виключно до Бібліотеки знань і вебпошуку без доступу до торгового рахунку; окрема жива приймальна перевірка делегування дочірньому досліднику на стенді виділена в самостійну доперевірку). Координація кількох <em>торгових</em> субагентів-виконавців належить до планового портфельного етапу.
-              </p>
-            </div>
+            <p class="matrix-item__text">Додавайте документи й зображення до діалогу, поповнюйте бібліотеку та доручайте агенту-досліднику роботу з джерелами.</p>
           </article>
 
           <!-- 7a -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">У випуску v0.22</span>
-              <span class="badge badge--inprogress">У поставці з v0.15; живе приймання на вітрині не заявлено</span>
-              <h3 class="matrix-item__title">Каталог стратегій і єдиний Пульт керування</h3>
+              <span class="badge badge--released">Доступно</span>
+              <h3 class="matrix-item__title">Каталог стратегій і Пульт</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Що доступно у випуску v0.22</span>
-              <p class="matrix-item__text">
-                Каталог стратегій в Агент-студії: реалізовані торгові та зареєстровані авторські стратегії з однією рекомендованою версією на сімейство, збережені конфігурації без автоматичної підміни версії, архівація та відновлення авторських версій, видалення незареєстрованої чернетки з картки Діалогу та перехід до створення стратегії в Діалозі зі Студії. Єдиний Пульт: підключення й перевірка рахунку MT5 до активації агента (баланс, еквіті, підтверджений брокером тип рахунку та свіжість даних) без запуску торгівлі, панель готовності запуску, окремі дії «Зупинити» (нові входи припиняються, захист і <code>trailing-stop</code> відкритих позицій тривають до підтвердження брокером нульових позицій), «Зняти допуск до ордерів», «Закрити позиції» та постійна кнопка аварійної зупинки ядра з розрізненням підтвердженої та непідтвердженої зупинки, розділ сервісних перевірок, налаштування ризику у вкладці «Ризик» Студії та правила проп-компаній у розділі «Проп-компанії».
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Межа готовності та приймання</span>
-              <p class="matrix-item__text">
-                Входить до опублікованого інсталятора <code>v0.22.6-alpha</code> (нотатки до випуску та вихідна ревізія випуску). Акт живого приймання цих сценаріїв на вітрині не опубліковано, тому вони не позначаються як прийняті.
-              </p>
-            </div>
+            <p class="matrix-item__text">Обирайте вбудовані й авторські версії стратегій. У Пульті можна підключити рахунок, підготувати запуск, зупинити нові входи, зняти допуск до ордерів або закрити позиції.</p>
           </article>
 
           <!-- 7b -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">У випуску v0.22</span>
-              <span class="badge badge--inprogress">У поставці з v0.15; живе приймання на вітрині не заявлено</span>
-              <h3 class="matrix-item__title">Ринкові дані, історія та перевірка сигналів на історії (Replay)</h3>
+              <span class="badge badge--released">Доступно</span>
+              <h3 class="matrix-item__title">Ринкова історія й Replay</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Що доступно у випуску v0.22</span>
-              <p class="matrix-item__text">
-                Стратегія може запросити до 500 закритих свічок свого таймфрейму та до трьох старших таймфреймів; у момент рішення вона бачить лише вже закриті бари, а повнота, свіжість і розриви історії між сесіями перевіряються та записуються. Точний символ брокера прив'язується до рахунку з повною специфікацією й перевіряється повторно перед виконанням. Перевірку написаної стратегії розділено на рівні: чернетку збережено, код перевірено на синтетичних барах, Replay — прогін тієї самої логіки вікно за вікном на збереженому знімку реальної історії. Авторська стратегія нового формату стає доступною для вибору лише після пройденого Replay; «Разовий розбір ринку (без угод)» відокремлено від Replay і допуску до торгівлі.
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Межа готовності та приймання</span>
-              <p class="matrix-item__text">
-                Replay рахує лише сигнали стратегії і <strong>не є бектестом</strong>: у звіті немає виконання угод, прибутку, еквіті та дохідності; скасований або перерваний прогін не вважається пройденим. Бектест у цій поставці не пропонується. Входить до опублікованого інсталятора <code>v0.22.6-alpha</code>; акт живого приймання на вітрині не опубліковано.
-              </p>
-            </div>
+            <p class="matrix-item__text">Запускайте логіку стратегії на збережених даних. Replay показує сигнали. Виконання угод, прибуток і дохідність у Replay не обчислюються.</p>
           </article>
 
           <!-- 7c -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">У випуску v0.22</span>
-              <span class="badge badge--inprogress">У поставці v0.16; живе приймання на вітрині не заявлено</span>
-              <h3 class="matrix-item__title">Вікно «Про програму», діагностичний звіт, оновлення та вхід</h3>
+              <span class="badge badge--released">Доступно</span>
+              <h3 class="matrix-item__title">Про програму і звіти для підтримки</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Що доступно у випуску v0.22</span>
-              <p class="matrix-item__text">
-                Вікно «Про програму» в Пульті: паспорт збірки (версія, коротка ревізія з кнопкою копіювання, канал, дата збірки), керування оновленням застосунку, розділ «Що нового» з постачуваного журналу змін для поточної версії та вже завантаженого оновлення, перевірка зв'язку із сервером і базою пам'яті. Знеособлений діагностичний звіт однією кнопкою з кодом звернення <code>#GB-XXXXXX</code> — із вікна «Про програму» та зі службових вікон збою запуску й збою оновлення, навіть коли локальний сервер не зміг запуститися (код копіюється в буфер обміну, а за відсутності зв'язку звіт зберігається у файл); особисті шляхи, імена користувачів, ключі, паролі та номери рахунків приховуються автоматично. Єдина компактна безрамкова стартова заставка та повноцінне службове вікно за збою запуску. Вікно авторизації FTMO стало компактним одноколонковим вікном шириною 468 px із шапкою в палітрі Пульта та кнопкою «Назад»; зависання статусу «Читаємо кабінет…» усунено двофазним підтвердженням сесії, яке розділяє відмову авторизації та тимчасові мережеві збої. Підвищено контраст клавіатурного фокуса на картках проп-компаній і кнопці «Про програму».
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Межа готовності та приймання</span>
-              <p class="matrix-item__text">
-                Входить до опублікованого інсталятора <code>v0.22.6-alpha</code> (нотатки до випуску та вихідна ревізія випуску). Акт живого приймання цих сценаріїв на вітрині не опубліковано, тому вони не позначаються як прийняті.
-              </p>
-            </div>
+            <p class="matrix-item__text">У вікні «Про програму» доступні версія, журнал змін та оновлення. Знеособлений звіт можна зберегти й додати до звернення.</p>
           </article>
 
           <!-- 7d -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">У випуску v0.22</span>
-              <span class="badge badge--inprogress">У поставці v0.17; живе приймання на вітрині не заявлено</span>
-              <h3 class="matrix-item__title">Вибір ШІ-ядра в чаті, пам'ять рішень і впорядкований Пульт</h3>
+              <span class="badge badge--released">Доступно</span>
+              <h3 class="matrix-item__title">Провайдери ШІ й пам’ять рішень</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Що доступно у випуску v0.22</span>
-              <p class="matrix-item__text">
-                Головний чат працює на будь-якому ядрі, підключеному й увімкненому в «Налаштуваннях»: <strong>Claude CLI</strong>, <strong>Codex CLI</strong>, <strong>Antigravity CLI</strong>, <strong>Kimi CLI</strong>, API <strong>OpenAI</strong>, <strong>Claude</strong>, <strong>Gemini</strong> і <strong>OpenRouter</strong> або локальна <strong>Ollama</strong>. Меню розділено на блоки «Ядро / Модель / Мислення»: недоступні ядра згорнуто окремо зі зрозумілою причиною, а в списку моделей залишаються актуальні чатові моделі, повний список відкривається однією кнопкою. CLI-ядра працюють ізольовано від власних інструкцій розробника, хуків, MCP-серверів та інструментів користувача зі збереженням його входу; ключі API беруться із системного сховища в момент виклику. Пам'ять рішень розділено на чотири категорії — прийняті угоди, очікування (HOLD), відхилено ризиком і помилки ядра — з журналом роботи бота в «Пам'яті» та останніми подіями в «Пульті» (тривалість виклику ШІ, причина збою, ініціатива чи фільтр ядра, події <code>trailing-stop</code>); штатне очікування HOLD показується нейтральним статусом. Для стратегій на рахунках FTMO більше не потрібне ручне «Рев'ю поведінки»: стратегії каталогу мають вбудовану атестацію випуску, а інші допускаються за замовчуванням, якщо для точної версії не записано блокувального конфлікту. Пульт виводить повідомлення всередині панелі дій, згортає пройдений перелік перевірок готовності під «Докладніше (N/N)», підключає рахунок MT5 з «Налаштувань» на вимогу під час підготовки до запуску або разового розбору ринку (MT5 не запускається під час старту програми), прив'язує позначки готовності до поточної сесії та виносить аварійну зупинку ядра в окремий блок із двокроковим підтвердженням. З <code>v0.17.2</code> фонові виклики CLI у Windows відбуваються без спалахів вікон термінала. З <code>v0.17.3</code> Пульт показує баланс і еквіті підключеного рахунку; кнопка «Створити API-ключ» на картках API-провайдерів лише відкриває офіційну сторінку провайдера в браузері (ключ не створюється й не зберігається автоматично); «Оновити моделі» отримує актуальний список моделей для API-провайдерів і Ollama; Claude API коректно працює в чаті та торговому циклі.
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Межа готовності та приймання</span>
-              <p class="matrix-item__text">
-                Входить до опублікованого інсталятора <code>v0.22.6-alpha</code> (нотатки до випуску та вихідна ревізія випуску). Акт живого приймання цих сценаріїв на вітрині не опубліковано, тому вони не позначаються як прийняті. Правило допуску для FTMO — власне налаштування програми й не означає схвалення з боку FTMO.
-              </p>
-            </div>
+            <p class="matrix-item__text">Обирайте підключену модель, зокрема локальну Ollama. Журнал Пульта зберігає рішення агента, очікування сигналу, блокування за ризиком і помилки.</p>
           </article>
 
           <!-- 7e -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">У випуску v0.22</span>
-              <span class="badge badge--inprogress">У поставці v0.18; живе приймання на вітрині не заявлено</span>
-              <h3 class="matrix-item__title">Паралельні торгові агенти, спільний ризик рахунку та фонові MT5</h3>
+              <span class="badge badge--released">Доступно</span>
+              <h3 class="matrix-item__title">Кілька агентів і спільний ризик</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Що доступно у випуску v0.22</span>
-              <p class="matrix-item__text">
-                Кілька торгових агентів паралельно ведуть свої торгові цикли, у кожного — власний знімок рахунку. Агенти на одному рахунку використовують спільний контроль ризику, а угода з невідомим результатом тримає свій ризик зарезервованим, доки історія брокера її не підтвердить. Для кожного рахунку запускається власний фоновий екземпляр MT5, що не заважає власному терміналу MT5 користувача; застосування конфігурації одного агента зберігає інших застосованих агентів; захисні стопи охоплюють усі позиції Golden Breeze за символом агента; у Пульті є закріплена панель запущених агентів.
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Межа готовності та приймання</span>
-              <p class="matrix-item__text">
-                Входить до опублікованого інсталятора <code>v0.22.6-alpha</code> (нотатки до випуску та вихідна ревізія випуску). Акт живого приймання цих сценаріїв на вітрині не опубліковано, тому вони не позначаються як прийняті. Управління портфелем і капіталом залишається запланованим. Після оновлення до <code>v0.18.0-alpha</code> версії <code>0.17.3-alpha</code> і раніші не відкривають оновлені дані; для повернення потрібно відновити резервну копію, зроблену до оновлення.
-              </p>
-            </div>
+            <p class="matrix-item__text">Агенти можуть торгувати паралельно. Агенти на одному рахунку використовують спільний ліміт ризику. Для кожного рахунку Golden Breeze запускає окремий фоновий термінал MT5.</p>
           </article>
 
           <!-- 7f -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">У випуску v0.22</span>
-              <span class="badge badge--inprogress">У поставці v0.19; живе приймання на вітрині не заявлено</span>
-              <h3 class="matrix-item__title">Графічний Пульт: живий графік MT5, шари стратегії та розбір рішення</h3>
+              <span class="badge badge--released">Доступно</span>
+              <h3 class="matrix-item__title">Графік MT5 і розбір рішень</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Що доступно у випуску v0.22</span>
-              <p class="matrix-item__text">
-                Живий графік свічок із терміналу MT5: остання свічка рухається разом із ціною, доступні масштаб і гортання історії; за кількох працюючих агентів графік, картки та розбір обраного агента будуються за терміналом його рахунку. Лінії застосованої стратегії за видимою історією (для пробійної — межі цінового каналу, поріг пробою та вікно розрахунку; значення обчислює сама стратегія), позначки сигналів стратегії, рішень ядра ШІ та угод, підтверджених брокером, лінії входу, стопу та цілі відкритої позиції з кроками підтягування стопу. Розбір обраного рішення «Стратегія → Ядро → Брокер»; пробне рішення позначається «Пробний вхід» без повідомлення про надсилання ордера. Картки «Живе котирування», «Контекст ринку та сесії» (оновлюється сам; «Разовий розбір ринку (без угод)» залишається окремою дією) і «Стрічка подій». Компонування Пульта під робочу сесію: до старту — підготовка й керування, у роботі пріоритет у графіка з розбором, ризиком і керуванням обраного агента; адресна зупинка з назвою агента й маскою рахунку. Графік читає інструменти, видимі в «Огляді ринку» терміналу, і повідомляє, якщо символ приховано.
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Межа готовності та приймання</span>
-              <p class="matrix-item__text">
-                Входить до опублікованого інсталятора <code>v0.22.6-alpha</code> (нотатки до випуску та вихідна ревізія випуску); окремий випуск <code>v0.19.0</code> клієнтам не публікувався. Акт живого приймання цих сценаріїв на вітрині не опубліковано, тому вони не позначаються як прийняті; приймання торгівлі на рахунку <code>Real</code> не заявляється.
-              </p>
-            </div>
+            <p class="matrix-item__text">На графіку видно рівні стратегії, сигнали, рішення агента, виконання брокером і параметри відкритих позицій. Доступні символи з «Огляду ринку» термінала.</p>
           </article>
 
           <!-- 8 -->
           <article class="matrix-item" data-status="planned">
             <div class="matrix-item__head">
               <span class="badge badge--planned">Заплановано</span>
-              <h3 class="matrix-item__title">Окрема інтеграція TradeLocker, каталог платформ і проєктування доступу</h3>
+              <h3 class="matrix-item__title">TradeLocker і доступ до платформи</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Цільовий напрям</span>
-              <p class="matrix-item__text">
-                Розробка торгового конектора TradeLocker, підключення нових проп-компаній через єдиний розширюваний реєстр адаптерів, а також проєктування контуру ключів доступу й рівнів закритого бета-тестування (<code>Free</code> / <code>Pro</code> / <code>Tester</code>).
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Межа готовності та приймання</span>
-              <p class="matrix-item__text">
-                У поточному випуску робочим торговим конектором є MetaTrader 5 (MT5), а підтримуваною інтеграцією з проп-компанією — FTMO. Підключення TradeLocker — плановий етап, а контур ліцензування перебуває на стадії проєктування (тарифи, ціни й умови продажу ще не затверджені).
-              </p>
-            </div>
+            <p class="matrix-item__text">Заплановано підключення TradeLocker, нові інтеграції для проп-компаній і варіанти доступу. Тарифи й ціни ще не затверджено.</p>
           </article>
 
           <!-- 9 -->
           <article class="matrix-item" data-status="planned">
             <div class="matrix-item__head">
               <span class="badge badge--planned">Заплановано</span>
-              <h3 class="matrix-item__title">Управління портфелем, збережені процеси та розподіл капіталу</h3>
+              <h3 class="matrix-item__title">Портфель і робочі процеси</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Цільовий напрям</span>
-              <p class="matrix-item__text">
-                Масштабування мультиагентної торгівлі: портфельна координація спеціалізованих торгових агентів за різними інструментами та сесіями, збережені робочі процеси, розподіл капіталу, наскрізний контроль портфельного ризику й аналітика ринкових режимів.
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Межа готовності та приймання</span>
-              <p class="matrix-item__text">
-                Паралельні торгові цикли кількох агентів, спільний контроль ризику рахунку та фонові екземпляри MT5 для кожного рахунку входять до <code>v0.18.0-alpha</code> (див. картку вище). Як і раніше, заплановано окрему модель розподілу капіталу, портфельні ліміти просідання та незалежне приймання.
-              </p>
-            </div>
+            <p class="matrix-item__text">Заплановано координацію агентів у портфелі, розподіл капіталу, ліміти просідання портфеля та збережені робочі процеси.</p>
           </article>
 
           <!-- 10 -->
           <article class="matrix-item" data-status="deferred">
             <div class="matrix-item__head">
               <span class="badge badge--deferred">Відкладено</span>
-              <h3 class="matrix-item__title">Розширена Studio з редактором коду, Authenticode та окремий домен</h3>
+              <h3 class="matrix-item__title">Редактор, бектести, сертифікат і домен</h3>
             </div>
-            <div>
-              <span class="matrix-item__col-label">Що відкладено</span>
-              <p class="matrix-item__text">
-                Окремий вбудований редактор коду для ручного програмування в Студії та власний рушій глибоких історичних прогонів із датасетами (базову генерацію коду в діалозі та перевірку на синтетичних барах реалізовано в циклі 0.13–0.14-alpha, перевірку сигналів на історії (Replay) — у v0.15; Replay не замінює бектест), а також купівля платного сертифіката Authenticode та окремого домену.
-              </p>
-            </div>
-            <div>
-              <span class="matrix-item__col-label">Поточний порядок</span>
-              <p class="matrix-item__text">
-                Платний сертифікат Windows Authenticode та окремий домен відкладені до виходу продукту на прибуток. Водночас HTTPS-доставка оновлень і криптографічний підпис маніфесту оновлення (Ed25519) працюють штатно.
-              </p>
-            </div>
+            <p class="matrix-item__text">Вбудований редактор стратегій, рушій історичних прогонів, сертифікат Windows Authenticode й окремий домен відкладено.</p>
           </article>
         </div>
-
-        <div class="panel-card" style="margin-top: 20px;">
-          <h3 class="panel-card__title">Що змінилося у v0.22.6-alpha (Windows x64 і macOS, 2 грудня 2026)</h3>
-          <p style="margin-top: 0; margin-bottom: 0; font-size: 0.92rem; color: var(--text-secondary);">
-            Нове в пакетах Windows x64 і macOS: єдиний механізм виконання ордерів через MetaTrader 5 — ви прив’язуєте рахунок до агента й натискаєте «Запустити», агент передає ордер у сесію прив’язаного рахунку та отримує відповідь брокера. Тип рахунку, який повідомляє брокер (Demo або Real), показується значком і не впливає на запуск; у попередніх пакетах процес рахунку виконував ордери агента лише на демо-рахунку. Агенти, збережені раніше з режимом «MT5 Demo», працюють на прив’язаному рахунку без перестворення; кнопка запуску торгівлі в Пульті називається «Запустити». Якщо брокер відхилив ордер, журнал Пульта показує причину й код відмови. Якщо програма не може прочитати стан термінала рахунку, вона не показує «Підключено» довше за кілька секунд: називає втрату сесії, зупиняє торгівлю на рахунку й відновлює сесію сама; «Підключити» у такого рахунку перебудовує сесію, а «Відключити» не завершується помилкою — відоме обмеження v0.22.5-alpha знято. Після закриття вікна термінала рахунку, що простоює, Пульт одразу пише «Термінал закрито». Інструмент оновлення та відкату на macOS розпізнає працюючу програму й коли шлях іде через символічне посилання; відкат із відновленням даних можна виконати повторною командою. Для Windows x64 v0.22.6-alpha — перший пакет після v0.22.3-alpha: v0.22.4-alpha і v0.22.5-alpha для Windows окремо не виходили, тож їхні зміни (нижче) доходять до Windows із цим випуском; встановлена v0.22.3-alpha сама знаходить і завантажує v0.22.6-alpha та встановлює її кнопкою «Оновити» (канал <code>stable</code>). macOS: встановлена програма оновлюється сама — перевірено на серверах збірки GitHub для обох архітектур: опублікована 0.22.5-alpha сама оновилася до 0.22.6-alpha зі збереженням даних; на Mac користувача оновлення через програму наживо ще не спостерігалося, і якщо програма оновлення не запропонувала, завантажте пакет із цієї сторінки. Перевірки саме цього випуску: автоматичні тести на Ubuntu і Windows; на серверах збірки GitHub — чисте встановлення, оновлення попереднього клієнта та збереження даних: macOS з Apple Silicon і macOS з Intel — з 0.22.5-alpha (програма оновилася сама), Windows — з 0.22.3-alpha (встановлена v0.22.3-alpha оновилася до v0.22.6-alpha, дані та резервну копію збережено). Наживо на Mac з Apple Silicon на збірці приймання тієї самої ревізії коду виконання (02.12.2026, демо-рахунок FTMO): звичайний «Запустити» для двох агентів, зокрема збереженого попередньою збіркою з режимом «MT5 Demo»; агент за власним рішенням надіслав ордер, брокер його виконав, стоп і тейк підтверджено; перезапуск термінала за двох працюючих агентів — втрату помічено менш ніж за секунду, сесію відновлено за 12 с, торгівля сама не відновилася. Відкат на macOS перевірено наживо на ізольованій копії: 0.22.6 → 0.22.5, програма й дані на місці. Наживо на ПК з Windows x64 (виділений стенд приймання, збірка приймання тієї самої ревізії, 02.12.2026, демо-рахунок FTMO): встановлення поверх попередньої збірки зі збереженням даних; підключення демо-рахунку; звичайний «Запустити» агента; самоперезапуск термінала за працюючого агента — втрату помічено за 2,3 с, сесію відновлено за 5,8 с, торгівля сама не відновилася; «Відключити» і «Підключити»; причину відмови у вході названо (4 із 4); Codex CLI з Microsoft Store. Відкат на Windows перевірено наживо на стенді: оновлення на свідомо несправну збірку повернуло попередню версію за 15 с, дані збіглися. Це перевірки збірки приймання на стенді приймання, а не опублікованого інсталятора. На Windows наживо не перевірялося: ордер агента (за час перевірки стратегія не дала входу) і рахунок <code>Real</code>. Не перевірено наживо на Mac із процесором Intel і на рахунку <code>Real</code>: виконання на рахунку з позначкою Real підтверджено автоматичними тестами. Переліки «перевірено наживо» попередніх випусків залишаються за своїми версіями й на v0.22.6-alpha не переносяться.
-          </p>
-        </div>
-        <div class="panel-card" style="margin-top: 20px;">
-          <h3 class="panel-card__title">Що змінилося у v0.22.5-alpha (macOS, 2 грудня 2026)</h3>
-          <p style="margin-top: 0; margin-bottom: 0; font-size: 0.92rem; color: var(--text-secondary);">
-            Нове в пакетах macOS: якщо термінал MetaTrader рахунку перезапуститься сам, програма помічає це за секунду, знімає взведення торгівлі, відновлює підключення й одразу перевіряє відкриті позиції на новій сесії; торгівля сама не відновлюється. Поки сесію рахунку втрачено або відновлюється, картка рахунку, Пульт і перевірка безпечної зупинки кажуть про це прямо й пропонують дії «Перепідключити» та «Відключити», які працюють і під час відновлення. Якщо MetaTrader відмовив у вході (наприклад, неправильний номер рахунку), програма називає причину — раніше відоме обмеження v0.22.4-alpha знято. Пульт і перевірка безпечної зупинки більше не завмирають, поки термінал рахунку підключається; графік Пульта не перезапускається на закритому або перезапущеному терміналі. Журнали програми не містять номера рахунку повністю та балансу. Для Windows (діє з v0.22.6-alpha — першого пакета Windows після v0.22.3-alpha): перше підключення MT5 на новому ПК, Codex CLI з Microsoft Store, вкладка «Ризик» у Студії. Відоме обмеження v0.22.5-alpha: зрідка після самоперезапуску термінала рахунку програма не помічає втрату сесії й далі показує «Підключено» (спостерігалося за дуже частих запитів перевірки зупинки); що зробити: натиснути «Відключити» (може відповісти помилкою, але рахунок відключиться), потім «Підключити»; виправлення вийшло у v0.22.6-alpha. v0.22.5-alpha для Windows не виходила: Windows перейшла з v0.22.3-alpha одразу на v0.22.6-alpha, і ці зміни доходять до Windows із v0.22.6-alpha. macOS: встановлена програма оновлюється сама — перевірено на серверах збірки GitHub для обох архітектур: опублікована 0.22.4-alpha сама оновилася до 0.22.5-alpha зі збереженням даних; на Mac користувача оновлення через програму наживо ще не спостерігалося, і якщо програма оновлення не запропонувала, завантажте пакет із цієї сторінки. Перевірки саме цього випуску: автоматичні тести на Ubuntu і Windows; на серверах збірки GitHub — чисте встановлення, оновлення попереднього клієнта та збереження даних: macOS з Apple Silicon і macOS з Intel — з 0.22.4-alpha (програма оновилася сама), Windows — з 0.22.3-alpha (цей пакет для Windows не виходив). Наживо на Mac з Apple Silicon на збірці приймання тієї самої ревізії (02.12.2026, демо-рахунок): самоперезапуск термінала за працюючого агента — втрату помічено за 0,9 с, підключення відновлено за 12 с, торгівля сама не відновилася; «Відключити» і «Перепідключити» під час відновлення; причину відмови у вході названо. Відкат на macOS перевірено наживо на ізольованій копії: 0.22.5 → 0.22.4, програма й дані на місці. На Mac із процесором Intel наживо не перевірялося. Переліки «перевірено наживо» попередніх випусків лишаються за своїми версіями і на v0.22.5-alpha не переносяться.
-          </p>
-        </div>
-        <div class="panel-card" style="margin-top: 20px;">
-          <h3 class="panel-card__title">Що змінилося у v0.22.4-alpha (macOS, 1 грудня 2026)</h3>
-          <p style="margin-top: 0; margin-bottom: 0; font-size: 0.92rem; color: var(--text-secondary);">
-            Нове в пакетах macOS: картка рахунку в «Налаштуваннях» сама показує, що сесію рахунку завершено (наприклад, після закриття вікна термінала MT5): раніше «Підключено» і старий баланс лишалися, доки не вийдеш із розділу й не повернешся; поки оновлення програми чекає безпечної зупинки, Пульт повідомляє, що програма оновлюється і запуск агента недоступний до кінця оновлення; вікно оновлення одразу після натискання «Оновити» показує, що оновлення готується; журнал встановленої програми став повнішим (службові події) — це допомагає розбирати звернення до підтримки. Відоме обмеження v0.22.4-alpha: якщо MetaTrader відмовив у вході (наприклад, «Invalid account»), програма може й надалі показати «причину не встановлено»; виправлення вийшло у v0.22.5-alpha. v0.22.4-alpha для Windows не виходила: Windows перейшла з v0.22.3-alpha одразу на v0.22.6-alpha, і ці зміни доходять до Windows із v0.22.6-alpha. macOS: встановлена програма оновлюється сама — перевірено на серверах збірки GitHub для обох архітектур: опублікована 0.22.3-alpha сама оновилася до 0.22.4-alpha зі збереженням даних; на Mac користувача оновлення через програму наживо ще не спостерігалося, і якщо програма оновлення не запропонувала, завантажте пакет із цієї сторінки. Перевірки саме цього випуску: автоматичні тести на Ubuntu і Windows; на серверах збірки GitHub — чисте встановлення, оновлення з 0.22.3-alpha та збереження даних на macOS з Apple Silicon і macOS з Intel (і на Windows — для кандидата; цей пакет для Windows не виходив). Наживо на Mac з Apple Silicon на збірці приймання тієї самої ревізії (01.12.2026, демо-рахунок): встановлення і версія; картка рахунку сама показала закриття термінала через 2,3 с після завершення сесії рахунку; підключення кнопкою картки; службові події в журналі. Не перевірено наживо на Mac: тексти під час очікування оновлення. Не пройшло: називання програмою причини відмови у вході (див. відоме обмеження). На Mac із процесором Intel наживо не перевірялося. Переліки «перевірено наживо» попередніх випусків лишаються за своїми версіями і на v0.22.4-alpha не переносяться.
-          </p>
-        </div>
-
-        <div class="panel-card" style="margin-top: 20px;">
-          <h3 class="panel-card__title">Що змінилося у v0.22.3-alpha (Windows і macOS, 30 листопада 2026)</h3>
-          <p style="margin-top: 0; margin-bottom: 0; font-size: 0.92rem; color: var(--text-secondary);">
-            Нове для Windows x64 і macOS: у «Налаштуваннях → Ядра» для Claude SDK, Gemini SDK, OpenAI API (Codex) і OpenRouter видно, який API-ключ підключено (маска: початок і кінець ключа, не весь ключ), де він зберігається і чи прийняв його провайдер — «прийнято провайдером», «збережено, не перевірено» або «відхилено провайдером (HTTP 401)»; раніше ключ, який провайдер перестав приймати, як і раніше показувався як підключений із зеленою крапкою; «Оновити моделі» і «Зберегти та перевірити» називають справжню причину відмови з HTTP-кодом (ключ відхилено, ключу відмовлено в доступі, провайдер не відповів — спробувати ще раз), а за невдалої перевірки ключ не зберігається; той самий стан ключа показує Студія, а ядро з відхиленим ключем не пропонується як підключене. Windows: встановлена програма сама знаходить нову версію; встановлення — за кнопкою «Оновити». macOS: встановлена програма теж оновлюється сама — перевірено на серверах збірки GitHub для обох архітектур: опублікована 0.22.2-alpha сама оновилася до 0.22.3-alpha зі збереженням даних (раніше так само 0.22.0-alpha оновилася до 0.22.2-alpha); на Mac користувача оновлення через програму наживо ще не спостерігалося, і якщо програма оновлення не запропонувала, завантажте пакет із цієї сторінки. Перевірки саме цього випуску: автоматичні тести на Ubuntu і Windows; на серверах збірки GitHub — чисте встановлення, оновлення з попереднього випуску та збереження даних на Windows, macOS з Apple Silicon і macOS з Intel. Наживо на машині користувача v0.22.3-alpha не перевірялася: випуск не змінює підключення рахунку, зупинку програми, ордери та ризик. Переліки «перевірено наживо» попередніх випусків лишаються за своїми версіями і на v0.22.3-alpha не переносяться (зокрема перевірки графіка Пульта на збірках приймання v0.22.2: Windows-ПК, вісім кроків, і Mac з Apple Silicon). Пакети цього випуску для Windows x64 і macOS замінено на v0.22.6-alpha.
-          </p>
-        </div>
-
-        <div class="panel-card" style="margin-top: 20px;">
-          <h3 class="panel-card__title">Що змінилося у v0.22.2-alpha (Windows і macOS, 29 листопада 2026)</h3>
-          <p style="margin-top: 0; margin-bottom: 0; font-size: 0.92rem; color: var(--text-secondary);">
-            Нове для Windows x64 і macOS: графік Пульта готовий ще до відкриття Пульта — програма читає ринок у фоні з моменту, коли рахунок підключено і конфігурацію агента застосовано, тому під час відкриття Пульта свічки видно одразу; перехід в інший розділ і згортання вікна не зупиняють спостереження — після повернення свічки, масштаб і вибрана ділянка на місці, пропущене підтягується без порожнього екрана, а запуск і зупинка торгівлі графік не скидають; на macOS графік більше не лишається порожнім із написом «Запускаю читання ринку…», якщо під час запуску терміналу рахунку було відкрито образ диска (наприклад, інсталятор) — раніше це мовчки блокувало читання ринку; графік розрізняє «історія ще не готова» і «немає свіжих котирувань» та називає причину очікування, а «Тики стоять» показується лише коли ринок відкритий, термінал відповідає, а тика немає понад хвилину. Windows: встановлена програма сама знаходить нову версію; встановлення — за кнопкою «Оновити». macOS: встановлена програма теж оновлюється сама — перевірено на серверах збірки GitHub для обох архітектур: опублікована 0.22.0-alpha сама оновилася до 0.22.2-alpha зі збереженням даних; на Mac користувача оновлення через програму наживо ще не спостерігалося, і якщо програма оновлення не запропонувала, завантажте пакет із цієї сторінки. Перевірено наживо на Windows-ПК на збірці приймання з тієї самої ревізії (8 кроків): свічки отримано до відкриття Пульта (перша свічка через 1,4 с після підключення рахунку), відкриття Пульта — свічки за 0,66 с, повернення в Пульт після 130 с в іншому розділі та після 130 с згорнутого вікна — свічки одразу, масштаб і ділянка ті самі, без пропусків; відключення й підключення рахунку; запуск і зупинка торгівлі на демо-рахунку без скидання графіка; оновлення програми за підключеного рахунку; закриття вікна терміналу. Перевірено наживо на Mac з Apple Silicon на встановленій збірці приймання: свічки до відкриття Пульта (близько 2 с після підключення рахунку), відкриття Пульта — свічки за 0,2 с, повернення після двох хвилин — одразу, без пропусків; втрата й відновлення зв'язку; згорнуте вікно на Mac не перевірялося, на справжньому Intel-Mac наживо не перевірялося (пакет прийнято на сервері збірки). Windows і macOS знову в одному випуску з однією версією.
-          </p>
-        </div>
-
-        <div class="panel-card" style="margin-top: 20px;">
-          <h3 class="panel-card__title">Що змінилося у v0.22.1-alpha (Windows, 29 листопада 2026)</h3>
-          <p style="margin-top: 0; margin-bottom: 0; font-size: 0.92rem; color: var(--text-secondary);">
-            Нове для Windows x64: програма сама помічає, що вікно MetaTrader 5 торгового рахунку закрито, і показує це в картці рахунку (приблизно за 10 секунд), а не продовжує показувати «підключено»; при відмові входу в MetaTrader 5 програма більше не підказує навмання про прострочений демо-рахунок, а просить перевірити номер рахунку, пароль і сервер; оновлення програми встановлюється одним натисканням, навіть якщо сервер програми в цей момент зайнятий запитом, а банер каже, чого чекає; алготрейдинг у копії MetaTrader 5, яку готує програма, більше не вимикається після перепідключення рахунку, а «Підготувати до запуску» вмикає його назад сама; Пульт позначає результат підготовки, зробленої до перепідключення рахунку, як минулий і пропонує «Перевірити знову». Встановлена програма сама знаходить нову версію; встановлення починається за кнопкою «Оновити» (перевірено 29.11.2026: встановлена 0.21.1-alpha знайшла й завантажила 0.22.1-alpha через 10 хвилин після публікації). Перевірено наживо на Windows-ПК на збірці приймання з тієї самої ревізії: закриття терміналу, відмова входу, оновлення одним натисканням, алготрейдинг, Пульт; наживо не перевірялося: оновлення під час роботи торгового циклу агента. Пакетів macOS у цьому випуску немає (пакети macOS — у v0.22.0-alpha, v0.22.2-alpha, v0.22.3-alpha, v0.22.4-alpha, v0.22.5-alpha і v0.22.6-alpha).
-          </p>
-        </div>
-
-        <div class="panel-card" style="margin-top: 20px;">
-          <h3 class="panel-card__title">Що змінилося з минулого випуску (v0.20.0-alpha, 26 листопада 2026)</h3>
-          <p style="margin-top: 0; margin-bottom: 0; font-size: 0.92rem; color: var(--text-secondary);">
-            Порівняно з випуском <code>v0.20.0-alpha</code> (опубліковано 26 листопада 2026 року) випуск <code>v0.21.1-alpha</code> додає для користувача таке. Нове: стратегія «Пробій із підтвердженням на кількох таймфреймах» тепер працює на золоті вашого брокера, зокрема під назвою із суфіксом брокера (наприклад, XAUUSD.a або XAUUSDm), а не лише на символі XAUUSD (таймфрейм, як і раніше, M5; попередні версії стратегії залишаються як були); у Студії список вбудованих стратегій видно одразу після встановлення, ще до підключення рахунку та вибору інструмента, з позначкою «Стане доступною після підключення рахунку та вибору інструмента»; головний агент у чаті бачить дані платформи, потрібні йому, щоб писати й налагоджувати стратегії: каталог стратегій (вбудовані та написані ним самим) з обмеженнями й станом перевірок, параметри та код написаних ним стратегій, торгових агентів з їхніми налаштуваннями й станом циклу, рішення агентів з помилками та закриті угоди з підсумками. Ці дані агент лише читає: він не торгує, не вибирає, не застосовує та не запускає стратегію чи агента — це, як і раніше, робите ви в Студії та на Пульті; прочитане вказано під відповіддю карткою «Дані платформи», а код стратегії агент показує лише на ваше прохання. Змінено: чат приведено до звичного вигляду (прибрано плашку «Зі Студії», значок стану запуску, нижню смугу підзадач, кнопку «Уточнити» з другим полем, підпис «Лише читання» та службові рядки про хід відповіді); поки агент відповідає, у стрічці показується звичайний індикатор набору, а кнопка надсилання стає кнопкою «Зупинити» на тому самому місці (Enter у цей час нове запитання не надсилає); запит зі Студії потрапляє в поле введення, зокрема коли чат уже відкрито, і не стирає текст, який ви друкуєте; список розмов можна згорнути й розгорнути за будь-якої ширини вікна, вибір запам’ятовується; поле введення зростає разом із текстом; назва програми поряд із кнопкою згортання меню більше не впирається в неї. Виправлено: новий агент одразу показує базову стратегію (її вибрано в чернетці з моменту створення; нічого не запускається й не вмикається); чат працює на будь-якому підключеному ядрі й більше не показує хибного попередження «Програму Claude CLI не знайдено», коли Claude не встановлено, а інше ядро (наприклад, Antigravity або Codex) підключене й готове, а якщо не підключено жодного ядра, чат так і каже та спрямовує в Налаштування → «Ядра»; довгі режими мислення більше не уриваються на другій хвилині (час очікування відповіді залежить від рівня мислення: від двох хвилин для низького до десяти для максимального); якщо відповідь не вдалася, чат показує конкретну причину, а за перевищення часу підказує вибрати нижчий рівень мислення або повторити запит. Хостове приймання кандидата (чисте встановлення й оновлення з v0.20.0-alpha зі збереженням даних) пройдено; це перевірка доставки, а не живе приймання торгівлі. Випуск <code>v0.21.0-alpha</code> клієнтам не публікувався: перевірка його збірки не пройшла, тож його вміст уперше приходить у <code>v0.21.1-alpha</code>. Можливості <code>v0.20</code> та раніших випусків залишаються у випуску. Опублікований випуск не означає завершеного живого приймання: акт приймання <code>v0.21</code> на вітрині не опубліковано.
-          </p>
-        </div>
-
-        <p style="margin-top: 20px; margin-bottom: 0; font-size: 0.9rem; color: var(--text-secondary);">
-          Докладні документи в репозиторії:
-          <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/uk/roadmap.md">Карта можливостей і розвитку (docs/uk/roadmap.md)</a> ·
-          <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/uk/first-start.md">Встановлення та перший запуск (docs/uk/first-start.md)</a>
+        <p class="section__subtitle" style="margin-top: 24px;">
+          <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/uk/roadmap.md">Карта можливостей і плани</a>
         </p>
       </div>
     </section>
@@ -1320,9 +924,74 @@
             Завантажити Golden Breeze і розпочати роботу
           </h2>
           <p class="section__subtitle">
-            Первинне встановлення платформи виконується автономним пакетом <strong>FirstInstall</strong> для Windows 10/11 x64 та macOS (Apple Silicon та Intel). Архіви <em>Source code (zip / tar.gz)</em> на GitHub містять лише файли цієї вебвітрини і не є інсталятором програми.
+            Оберіть відповідний пакет FirstInstall для Windows 10/11 x64 або macOS (Apple Silicon та Intel).
           </p>
         </div>
+
+        <aside class="release-card" aria-labelledby="release-card-heading">
+          <div class="release-card__header">
+            <div>
+              <p class="release-card__meta">Опублікований випуск · Канал stable</p>
+              <h2 id="release-card-heading" class="release-card__title">Golden Breeze v0.22.6-alpha</h2>
+            </div>
+            <span class="badge badge--released">Alpha · 02.12.2026</span>
+          </div>
+
+          <div class="release-card__specs">
+            <div class="spec-box">
+              <span class="spec-box__label">Пакет встановлення</span>
+              <span class="spec-box__value">FirstInstall (Windows x64; macOS: Apple Silicon та Intel)</span>
+            </div>
+            <div class="spec-box">
+              <span class="spec-box__label">Розмір файлу</span>
+              <span class="spec-box__value">389,7 МіБ (408 608 136 Б)</span>
+            </div>
+          </div>
+
+          <div class="hash-box">
+            <div class="hash-box__header">
+              <span class="hash-box__label">SHA-256 файлу GoldenBreeze-FirstInstall-0.22.6-alpha.exe</span>
+              <button class="copy-btn" type="button" data-copy-target="hero-sha256">
+                Копіювати SHA-256
+              </button>
+            </div>
+            <code id="hero-sha256" class="hash-box__code">09fea71eab709ccc2e84228764084d190037135d2707dc46d1d630d1a905d29f</code>
+          </div>
+
+          <p class="release-card__meta">
+            Звірка SHA-256 підтверджує точний побайтовий збіг завантаженого файлу з опублікованим файлом випуску.
+          </p>
+
+          <div class="hash-box">
+            <div class="hash-box__header">
+              <span class="hash-box__label">SHA-256 файлу GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg (586,2 МіБ (614 645 053 Б))</span>
+              <button class="copy-btn" type="button" data-copy-target="hero-sha256-mac-arm64">
+                Копіювати SHA-256
+              </button>
+            </div>
+            <code id="hero-sha256-mac-arm64" class="hash-box__code">dff83870a6e736cb4f5aa34c4e5c4ee8e692ddc2982ba72e97f525b422f9b307</code>
+          </div>
+
+          <div class="hash-box">
+            <div class="hash-box__header">
+              <span class="hash-box__label">SHA-256 файлу GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg (624,5 МіБ (654 809 234 Б))</span>
+              <button class="copy-btn" type="button" data-copy-target="hero-sha256-mac-x64">
+                Копіювати SHA-256
+              </button>
+            </div>
+            <code id="hero-sha256-mac-x64" class="hash-box__code">d5eb121b10b5691ba121cb01af281838b86ca0b6608afa01a11f2cc2a1921184</code>
+          </div>
+
+          <div class="release-card__links">
+            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha.exe.sha256">Файл .sha256</a>
+            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/build-manifest.json">build-manifest.json</a>
+            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/first-install.json">first-install.json</a>
+            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/first-install.json.sig">Підпис маніфесту .sig</a>
+            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg.sha256">.sha256 · mac-arm64</a>
+            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg.sha256">.sha256 · mac-x64</a>
+            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases">Усі випуски</a>
+          </div>
+        </aside>
 
         <div class="two-col-grid">
           <!-- Ліва колонка: Завантаження та перевірка -->
@@ -1354,7 +1023,7 @@
             </div>
 
             <ul class="checklist" style="margin-bottom: 0;">
-              <li>Windows x64 — v0.22.6-alpha (посилання, назва файлу та <code>SHA-256</code> вище); macOS — v0.22.6-alpha (розділ «Завантажити для macOS» нижче). Встановлена v0.22.3-alpha на Windows сама знаходить і завантажує v0.22.6-alpha та встановлює її кнопкою «Оновити»; v0.22.4-alpha і v0.22.5-alpha для Windows окремо не виходили.</li>
+              <li>Windows: якщо встановлено v0.22.3-alpha, програма завантажить v0.22.6-alpha. Натисніть «Оновити», щоб її встановити.</li>
               <li>
                 Еталонний SHA-256 для <code>v0.22.6-alpha</code>:<br>
                 <code>09fea71eab709ccc2e84228764084d190037135d2707dc46d1d630d1a905d29f</code>
@@ -1373,11 +1042,11 @@
                 <strong>Вбудоване середовище:</strong> інсталятор містить власний runtime і не потребує окремого встановлення Python, Node.js або Git.
               </li>
               <li>
-                <strong>Підготовка підключень:</strong> оберіть мову інтерфейсу (<strong>RU / UA / EN</strong>), підключіть провайдера ШІ в розділі <em>Налаштування</em>, додайте торговий рахунок MetaTrader 5 (Demo або Real) і задайте обмеження ризику. Не передавайте програмі SSH-ключі, токени GitHub або секрети розробника.
+                <strong>Підготовка підключень:</strong> оберіть мову інтерфейсу (<strong>RU / UA / EN</strong>), підключіть провайдера ШІ в розділі <em>Налаштування</em>, додайте торговий рахунок MetaTrader 5 (Demo або Real) і задайте обмеження ризику.
               </li>
               <li>
                 <strong>Торговий цикл у Пульті керування:</strong><br>
-                вибір профілю агента і рахунку → <code>Разовий розбір ринку (без угод)</code> → <code>Підготувати до запуску</code> → <code>Запустити торгівлю</code> → супровід позицій у межах лімітів ризику → <code>Зупинити</code>.
+                вибір профілю агента і рахунку → <code>Разовий розбір ринку (без угод)</code> → <code>Підготувати до запуску</code> → <code>Запустити</code> → супровід позицій у межах лімітів ризику → <code>Зупинити</code>.
               </li>
               <li>
                 <strong>Автооновлення за кнопкою (канал stable):</strong> після першого встановлення оновлення надходять напряму з HTTPS-сервера Golden Breeze (без участі GitHub). Програма перевіряє криптографічний підпис маніфесту <strong>Ed25519</strong> і сповіщає: <em>«Нову версію завантажено»</em>.
@@ -1398,12 +1067,12 @@
             <ul class="checklist">
               <li>
                 <strong>Apple Silicon (<code>mac-arm64</code>):</strong><br>
-                <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg">GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg</a> (<code>614 645 053</code> байт / <code>586,2 МіБ</code>) · <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg.sha256">.sha256</a><br>
+                <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg">GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg · macOS 14.0 (Sonoma) або новіша</a> (<code>614 645 053</code> байт / <code>586,2 МіБ</code>) · <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg.sha256">.sha256</a><br>
                 SHA-256: <code>dff83870a6e736cb4f5aa34c4e5c4ee8e692ddc2982ba72e97f525b422f9b307</code>
               </li>
               <li>
                 <strong>Intel (<code>mac-x64</code>):</strong><br>
-                <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg">GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg</a> (<code>654 809 234</code> байт / <code>624,5 МіБ</code>) · <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg.sha256">.sha256</a><br>
+                <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg">GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg · macOS 14.0 (Sonoma) або новіша</a> (<code>654 809 234</code> байт / <code>624,5 МіБ</code>) · <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg.sha256">.sha256</a><br>
                 SHA-256: <code>d5eb121b10b5691ba121cb01af281838b86ca0b6608afa01a11f2cc2a1921184</code>
               </li>
             </ul>
@@ -1421,7 +1090,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg</pr
           </div>
 
           <div class="panel-card">
-            <h3 class="panel-card__title">4. Перший запуск на macOS і що перевірено</h3>
+            <h3 class="panel-card__title">Перший запуск на macOS</h3>
             <ul class="checklist">
               <li>Завантажте образ <code>.dmg</code> своєї платформи та звірте <code>SHA-256</code>. Сам образ не має підпису коду, тому справжність підтверджується лише контрольною сумою.</li>
               <li>Відкрийте образ і скопіюйте <code>Golden Breeze.app</code> до теки «Програми».</li>
@@ -1429,462 +1098,13 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg</pr
               <li>Під час першого підключення рахунку macOS може показати системний запит доступу — дозвольте його.</li>
               <li><strong>Для торгівлі</strong> потрібен MetaTrader 5 для macOS від MetaQuotes (із сайту MetaQuotes або брокера; версія з App Store — мобільна й не підходить): встановіть його, один раз запустіть і ввійдіть у рахунок — далі Golden Breeze готує власні копії терміналу сам. На Mac з Apple Silicon також потрібна Rosetta: <code>softwareupdate --install-rosetta</code>.</li>
             </ul>
-            <p><strong>Що перевірено і чого не обіцяємо</strong></p>
-            <ul class="checklist" style="margin-bottom: 0;">
-              <li><strong>Перевірено наживо (v0.22.0-alpha)</strong> на одному Mac (Apple Silicon, macOS 27): встановлення, підключення демо-рахунку FTMO і одна демо-угода.</li>
-              <li><strong>Перевірено наживо (графік Пульта, приймання v0.22.2; не на v0.22.3-alpha, v0.22.4-alpha, v0.22.5-alpha і v0.22.6-alpha)</strong> на Mac з Apple Silicon на встановленій збірці приймання: свічки графіка Пульта до відкриття Пульта (близько 2 с після підключення рахунку), після відкриття Пульта — за 0,2 с, повернення після двох хвилин — одразу, без пропусків; втрата й відновлення зв'язку. Згорнуте вікно на Mac не перевірялося.</li>
-              <li><strong>Перевірено наживо (v0.22.6-alpha, 02.12.2026)</strong> на Mac з Apple Silicon, на збірці приймання тієї самої ревізії коду виконання, на демо-рахунку FTMO: звичайний «Запустити» для двох агентів, зокрема збереженого попередньою збіркою з режимом «MT5 Demo»; агент за власним рішенням надіслав ордер, брокер його виконав, стоп і тейк підтверджено; перезапуск термінала за двох працюючих агентів — втрату помічено менш ніж за секунду, сесію відновлено за 12 с, торгівля сама не відновилася. Відкат на macOS перевірено наживо на ізольованій копії: 0.22.6 → 0.22.5, програма й дані на місці.</li>
-              <li><strong>Не перевірено наживо на Mac із процесором Intel.</strong> <strong>Не перевірено наживо на рахунку <code>Real</code>:</strong> виконання на рахунку з позначкою Real підтверджено автоматичними тестами; завершене живе приймання торгівлі на рахунку <code>Real</code> не заявляється. <strong>Відомі обмеження v0.22.6-alpha:</strong> нових немає; обмеження v0.22.5-alpha (програма зрідка продовжувала показувати «Підключено» після самоперезапуску термінала рахунку) виправлено.</li>
-              <li><strong>На серверах збірки:</strong> пакети v0.22.6-alpha прийнято на серверах збірки GitHub: macOS з Apple Silicon і з Intel — чисте встановлення, оновлення з v0.22.5-alpha (програма оновилася сама) та збереження даних; Windows — чисте встановлення опублікованого інсталятора, оновлення встановленої v0.22.3-alpha, збереження даних і резервна копія.</li>
-              <li><strong>Лише на сервері збірки (v0.22.0-alpha):</strong> пакет Intel зібрано й прийнято на сервері збірки GitHub (встановлення, запуск, перевстановлення); на справжньому Mac з Intel наживо не перевірявся.</li>
-              <li><strong>Встановлена програма на macOS оновлюється сама.</strong> Перевірено на серверах збірки GitHub для обох архітектур: опублікована 0.22.5-alpha сама оновилася до 0.22.6-alpha зі збереженням даних (раніше так само 0.22.4-alpha оновилася до 0.22.5-alpha, 0.22.3-alpha — до 0.22.4-alpha, 0.22.2-alpha — до 0.22.3-alpha, а 0.22.0-alpha — до 0.22.2-alpha). На Mac користувача оновлення через програму наживо ще не спостерігалося; якщо програма оновлення не запропонувала, завантажте пакет із цієї сторінки.</li>
-            </ul>
+            <p>Оновлення на macOS встановлюються автоматично зі збереженням даних.</p>
           </div>
         </div>
-
-        <!-- Таблиця опублікованих релізів -->
-        <div class="table-wrap" role="region" aria-label="Історія опублікованих випусків у репозиторії" tabindex="0">
-          <table class="releases-table">
-            <thead>
-              <tr>
-                <th scope="col">Випуск (тег)</th>
-                <th scope="col">Дата публікації</th>
-                <th scope="col">Інсталятор і канал</th>
-                <th scope="col">Ключові зміни випуску</th>
-                <th scope="col">Посилання</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>
-                  <strong>v0.22.6-alpha</strong><br>
-                  <span class="badge badge--released">Актуальний pre-release</span>
-                </td>
-                <td>02.12.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.22.6-alpha.exe</code><br>
-                  <code>GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg</code><br>
-                  <code>GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg</code><br>
-                  Канал: <code>stable</code> · Source SHA: <code>8d3f699c</code>
-                </td>
-                <td>
-                  Нове в пакетах Windows x64 і macOS: єдиний механізм виконання ордерів через MetaTrader 5 — ви прив’язуєте рахунок до агента й натискаєте «Запустити», агент передає ордер у сесію прив’язаного рахунку та отримує відповідь брокера. Тип рахунку, який повідомляє брокер (Demo або Real), показується значком і не впливає на запуск; у попередніх пакетах процес рахунку виконував ордери агента лише на демо-рахунку. Агенти, збережені раніше з режимом «MT5 Demo», працюють на прив’язаному рахунку без перестворення; кнопка запуску торгівлі в Пульті називається «Запустити». Якщо брокер відхилив ордер, журнал Пульта показує причину й код відмови. Якщо програма не може прочитати стан термінала рахунку, вона не показує «Підключено» довше за кілька секунд: називає втрату сесії, зупиняє торгівлю на рахунку й відновлює сесію сама; «Підключити» у такого рахунку перебудовує сесію, а «Відключити» не завершується помилкою — відоме обмеження v0.22.5-alpha знято. Після закриття вікна термінала рахунку, що простоює, Пульт одразу пише «Термінал закрито». Інструмент оновлення та відкату на macOS розпізнає працюючу програму й коли шлях іде через символічне посилання; відкат із відновленням даних можна виконати повторною командою. Для Windows x64 v0.22.6-alpha — перший пакет після v0.22.3-alpha: v0.22.4-alpha і v0.22.5-alpha для Windows окремо не виходили, тож їхні зміни (нижче) доходять до Windows із цим випуском; встановлена v0.22.3-alpha сама знаходить і завантажує v0.22.6-alpha та встановлює її кнопкою «Оновити» (канал <code>stable</code>). macOS: встановлена програма оновлюється сама — перевірено на серверах збірки GitHub для обох архітектур: опублікована 0.22.5-alpha сама оновилася до 0.22.6-alpha зі збереженням даних; на Mac користувача оновлення через програму наживо ще не спостерігалося, і якщо програма оновлення не запропонувала, завантажте пакет із цієї сторінки. Перевірки саме цього випуску: автоматичні тести на Ubuntu і Windows; на серверах збірки GitHub — чисте встановлення, оновлення попереднього клієнта та збереження даних: macOS з Apple Silicon і macOS з Intel — з 0.22.5-alpha (програма оновилася сама), Windows — з 0.22.3-alpha (встановлена v0.22.3-alpha оновилася до v0.22.6-alpha, дані та резервну копію збережено). Наживо на Mac з Apple Silicon на збірці приймання тієї самої ревізії коду виконання (02.12.2026, демо-рахунок FTMO): звичайний «Запустити» для двох агентів, зокрема збереженого попередньою збіркою з режимом «MT5 Demo»; агент за власним рішенням надіслав ордер, брокер його виконав, стоп і тейк підтверджено; перезапуск термінала за двох працюючих агентів — втрату помічено менш ніж за секунду, сесію відновлено за 12 с, торгівля сама не відновилася. Відкат на macOS перевірено наживо на ізольованій копії: 0.22.6 → 0.22.5, програма й дані на місці. Наживо на ПК з Windows x64 (виділений стенд приймання, збірка приймання тієї самої ревізії, 02.12.2026, демо-рахунок FTMO): встановлення поверх попередньої збірки зі збереженням даних; підключення демо-рахунку; звичайний «Запустити» агента; самоперезапуск термінала за працюючого агента — втрату помічено за 2,3 с, сесію відновлено за 5,8 с, торгівля сама не відновилася; «Відключити» і «Підключити»; причину відмови у вході названо (4 із 4); Codex CLI з Microsoft Store. Відкат на Windows перевірено наживо на стенді: оновлення на свідомо несправну збірку повернуло попередню версію за 15 с, дані збіглися. Це перевірки збірки приймання на стенді приймання, а не опублікованого інсталятора. На Windows наживо не перевірялося: ордер агента (за час перевірки стратегія не дала входу) і рахунок <code>Real</code>. Не перевірено наживо на Mac із процесором Intel і на рахунку <code>Real</code>: виконання на рахунку з позначкою Real підтверджено автоматичними тестами. Переліки «перевірено наживо» попередніх випусків залишаються за своїми версіями й на v0.22.6-alpha не переносяться.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha">Сторінка релізу</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha.exe">Завантажити .exe</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-arm64.dmg">Завантажити .dmg (Apple Silicon) · macOS 14.0 (Sonoma) або новіша</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg">Завантажити .dmg (Intel) · macOS 14.0 (Sonoma) або новіша</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.22.5-alpha</strong><br>
-                  <span class="badge badge--released">Попередній випуск</span>
-                </td>
-                <td>02.12.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.22.5-alpha-mac-arm64.dmg</code><br>
-                  <code>GoldenBreeze-FirstInstall-0.22.5-alpha-mac-x64.dmg</code><br>
-                  Канал: <code>stable</code> · Source SHA: <code>e6671f05</code>
-                </td>
-                <td>
-                  Нове в пакетах macOS: якщо термінал MetaTrader рахунку перезапуститься сам, програма помічає це за секунду, знімає взведення торгівлі, відновлює підключення й одразу перевіряє відкриті позиції на новій сесії; торгівля сама не відновлюється. Поки сесію рахунку втрачено або відновлюється, картка рахунку, Пульт і перевірка безпечної зупинки кажуть про це прямо й пропонують дії «Перепідключити» та «Відключити», які працюють і під час відновлення. Якщо MetaTrader відмовив у вході (наприклад, неправильний номер рахунку), програма називає причину — раніше відоме обмеження v0.22.4-alpha знято. Пульт і перевірка безпечної зупинки більше не завмирають, поки термінал рахунку підключається; графік Пульта не перезапускається на закритому або перезапущеному терміналі. Журнали програми не містять номера рахунку повністю та балансу. Для Windows (діє з v0.22.6-alpha — першого пакета Windows після v0.22.3-alpha): перше підключення MT5 на новому ПК, Codex CLI з Microsoft Store, вкладка «Ризик» у Студії. Відоме обмеження v0.22.5-alpha: зрідка після самоперезапуску термінала рахунку програма не помічає втрату сесії й далі показує «Підключено» (спостерігалося за дуже частих запитів перевірки зупинки); що зробити: натиснути «Відключити» (може відповісти помилкою, але рахунок відключиться), потім «Підключити»; виправлення вийшло у v0.22.6-alpha. v0.22.5-alpha для Windows не виходила: Windows перейшла з v0.22.3-alpha одразу на v0.22.6-alpha, і ці зміни доходять до Windows із v0.22.6-alpha. macOS: встановлена програма оновлюється сама — перевірено на серверах збірки GitHub для обох архітектур: опублікована 0.22.4-alpha сама оновилася до 0.22.5-alpha зі збереженням даних; на Mac користувача оновлення через програму наживо ще не спостерігалося, і якщо програма оновлення не запропонувала, завантажте пакет із цієї сторінки. Перевірки саме цього випуску: автоматичні тести на Ubuntu і Windows; на серверах збірки GitHub — чисте встановлення, оновлення попереднього клієнта та збереження даних: macOS з Apple Silicon і macOS з Intel — з 0.22.4-alpha (програма оновилася сама), Windows — з 0.22.3-alpha (цей пакет для Windows не виходив). Наживо на Mac з Apple Silicon на збірці приймання тієї самої ревізії (02.12.2026, демо-рахунок): самоперезапуск термінала за працюючого агента — втрату помічено за 0,9 с, підключення відновлено за 12 с, торгівля сама не відновилася; «Відключити» і «Перепідключити» під час відновлення; причину відмови у вході названо. Відкат на macOS перевірено наживо на ізольованій копії: 0.22.5 → 0.22.4, програма й дані на місці. На Mac із процесором Intel наживо не перевірялося. Переліки «перевірено наживо» попередніх випусків лишаються за своїми версіями і на v0.22.5-alpha не переносяться.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.5-alpha">Сторінка релізу</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.5-alpha/GoldenBreeze-FirstInstall-0.22.5-alpha-mac-arm64.dmg">Попередній пакет macOS 0.22.5: завантажити .dmg (Apple Silicon) · macOS 14.0 (Sonoma) або новіша</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.5-alpha/GoldenBreeze-FirstInstall-0.22.5-alpha-mac-x64.dmg">Попередній пакет macOS 0.22.5: завантажити .dmg (Intel) · macOS 14.0 (Sonoma) або новіша</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.22.4-alpha</strong><br>
-                  <span class="badge badge--released">Попередній випуск</span>
-                </td>
-                <td>01.12.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.22.4-alpha-mac-arm64.dmg</code><br>
-                  <code>GoldenBreeze-FirstInstall-0.22.4-alpha-mac-x64.dmg</code><br>
-                  Канал: <code>stable</code> · Source SHA: <code>82028766</code>
-                </td>
-                <td>
-                  Нове в пакетах macOS: картка рахунку в «Налаштуваннях» сама показує, що сесію рахунку завершено (наприклад, після закриття вікна термінала MT5): раніше «Підключено» і старий баланс лишалися, доки не вийдеш із розділу й не повернешся; поки оновлення програми чекає безпечної зупинки, Пульт повідомляє, що програма оновлюється і запуск агента недоступний до кінця оновлення; вікно оновлення одразу після натискання «Оновити» показує, що оновлення готується; журнал встановленої програми став повнішим (службові події) — це допомагає розбирати звернення до підтримки. Відоме обмеження v0.22.4-alpha: якщо MetaTrader відмовив у вході (наприклад, «Invalid account»), програма може й надалі показати «причину не встановлено»; виправлення вийшло у v0.22.5-alpha. v0.22.4-alpha для Windows не виходила: Windows перейшла з v0.22.3-alpha одразу на v0.22.6-alpha, і ці зміни доходять до Windows із v0.22.6-alpha. macOS: встановлена програма оновлюється сама — перевірено на серверах збірки GitHub для обох архітектур: опублікована 0.22.3-alpha сама оновилася до 0.22.4-alpha зі збереженням даних; на Mac користувача оновлення через програму наживо ще не спостерігалося, і якщо програма оновлення не запропонувала, завантажте пакет із цієї сторінки. Перевірки саме цього випуску: автоматичні тести на Ubuntu і Windows; на серверах збірки GitHub — чисте встановлення, оновлення з 0.22.3-alpha та збереження даних на macOS з Apple Silicon і macOS з Intel (і на Windows — для кандидата; цей пакет для Windows не виходив). Наживо на Mac з Apple Silicon на збірці приймання тієї самої ревізії (01.12.2026, демо-рахунок): встановлення і версія; картка рахунку сама показала закриття термінала через 2,3 с після завершення сесії рахунку; підключення кнопкою картки; службові події в журналі. Не перевірено наживо на Mac: тексти під час очікування оновлення. Не пройшло: називання програмою причини відмови у вході (див. відоме обмеження). На Mac із процесором Intel наживо не перевірялося. Переліки «перевірено наживо» попередніх випусків лишаються за своїми версіями і на v0.22.4-alpha не переносяться.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.4-alpha">Сторінка релізу</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.4-alpha/GoldenBreeze-FirstInstall-0.22.4-alpha-mac-arm64.dmg">Попередній пакет macOS 0.22.4: завантажити .dmg (Apple Silicon) · macOS 14.0 (Sonoma) або новіша</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.4-alpha/GoldenBreeze-FirstInstall-0.22.4-alpha-mac-x64.dmg">Попередній пакет macOS 0.22.4: завантажити .dmg (Intel) · macOS 14.0 (Sonoma) або новіша</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.22.3-alpha</strong><br>
-                  <span class="badge badge--released">Попередній випуск</span>
-                </td>
-                <td>30.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.22.3-alpha.exe</code><br>
-                  <code>GoldenBreeze-FirstInstall-0.22.3-alpha-mac-arm64.dmg</code><br>
-                  <code>GoldenBreeze-FirstInstall-0.22.3-alpha-mac-x64.dmg</code><br>
-                  Канал: <code>stable</code> · Source SHA: <code>10abd143</code>
-                </td>
-                <td>
-                  Нове для Windows x64 і macOS: у «Налаштуваннях → Ядра» для Claude SDK, Gemini SDK, OpenAI API (Codex) і OpenRouter видно, який API-ключ підключено (маска: початок і кінець ключа, не весь ключ), де він зберігається і чи прийняв його провайдер — «прийнято провайдером», «збережено, не перевірено» або «відхилено провайдером (HTTP 401)»; раніше ключ, який провайдер перестав приймати, як і раніше показувався як підключений із зеленою крапкою; «Оновити моделі» і «Зберегти та перевірити» називають справжню причину відмови з HTTP-кодом (ключ відхилено, ключу відмовлено в доступі, провайдер не відповів — спробувати ще раз), а за невдалої перевірки ключ не зберігається; той самий стан ключа показує Студія, а ядро з відхиленим ключем не пропонується як підключене. Windows: встановлена програма сама знаходить нову версію; встановлення — за кнопкою «Оновити». macOS: встановлена програма теж оновлюється сама — перевірено на серверах збірки GitHub для обох архітектур: опублікована 0.22.2-alpha сама оновилася до 0.22.3-alpha зі збереженням даних (раніше так само 0.22.0-alpha оновилася до 0.22.2-alpha); на Mac користувача оновлення через програму наживо ще не спостерігалося, і якщо програма оновлення не запропонувала, завантажте пакет із цієї сторінки. Перевірки саме цього випуску: автоматичні тести на Ubuntu і Windows; на серверах збірки GitHub — чисте встановлення, оновлення з попереднього випуску та збереження даних на Windows, macOS з Apple Silicon і macOS з Intel. Наживо на машині користувача v0.22.3-alpha не перевірялася: випуск не змінює підключення рахунку, зупинку програми, ордери та ризик. Переліки «перевірено наживо» попередніх випусків лишаються за своїми версіями і на v0.22.3-alpha не переносяться (зокрема перевірки графіка Пульта на збірках приймання v0.22.2: Windows-ПК, вісім кроків, і Mac з Apple Silicon). Пакети цього випуску для Windows x64 і macOS замінено на v0.22.6-alpha.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.3-alpha">Сторінка релізу</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.3-alpha/GoldenBreeze-FirstInstall-0.22.3-alpha.exe">Завантажити .exe</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.3-alpha/GoldenBreeze-FirstInstall-0.22.3-alpha-mac-arm64.dmg">Попередній пакет macOS 0.22.3: завантажити .dmg (Apple Silicon) · macOS 14.0 (Sonoma) або новіша</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.3-alpha/GoldenBreeze-FirstInstall-0.22.3-alpha-mac-x64.dmg">Попередній пакет macOS 0.22.3: завантажити .dmg (Intel) · macOS 14.0 (Sonoma) або новіша</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.22.2-alpha</strong><br>
-                  <span class="badge badge--released">Попередній випуск</span>
-                </td>
-                <td>29.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.22.2-alpha.exe</code><br>
-                  <code>GoldenBreeze-FirstInstall-0.22.2-alpha-mac-arm64.dmg</code><br>
-                  <code>GoldenBreeze-FirstInstall-0.22.2-alpha-mac-x64.dmg</code><br>
-                  Канал: <code>stable</code> · Source SHA: <code>5054af29</code>
-                </td>
-                <td>
-                  Нове для Windows x64 і macOS: графік Пульта готовий ще до відкриття Пульта — програма читає ринок у фоні з моменту, коли рахунок підключено і конфігурацію агента застосовано, тому під час відкриття Пульта свічки видно одразу; перехід в інший розділ і згортання вікна не зупиняють спостереження — після повернення свічки, масштаб і вибрана ділянка на місці, пропущене підтягується без порожнього екрана, а запуск і зупинка торгівлі графік не скидають; на macOS графік більше не лишається порожнім із написом «Запускаю читання ринку…», якщо під час запуску терміналу рахунку було відкрито образ диска (наприклад, інсталятор) — раніше це мовчки блокувало читання ринку; графік розрізняє «історія ще не готова» і «немає свіжих котирувань» та називає причину очікування, а «Тики стоять» показується лише коли ринок відкритий, термінал відповідає, а тика немає понад хвилину. Windows: встановлена програма сама знаходить нову версію; встановлення — за кнопкою «Оновити». macOS: встановлена програма теж оновлюється сама — перевірено на серверах збірки GitHub для обох архітектур: опублікована 0.22.0-alpha сама оновилася до 0.22.2-alpha зі збереженням даних; на Mac користувача оновлення через програму наживо ще не спостерігалося, і якщо програма оновлення не запропонувала, завантажте пакет із цієї сторінки. Перевірено наживо на Windows-ПК на збірці приймання з тієї самої ревізії (8 кроків): свічки отримано до відкриття Пульта (перша свічка через 1,4 с після підключення рахунку), відкриття Пульта — свічки за 0,66 с, повернення в Пульт після 130 с в іншому розділі та після 130 с згорнутого вікна — свічки одразу, масштаб і ділянка ті самі, без пропусків; відключення й підключення рахунку; запуск і зупинка торгівлі на демо-рахунку без скидання графіка; оновлення програми за підключеного рахунку; закриття вікна терміналу. Перевірено наживо на Mac з Apple Silicon на встановленій збірці приймання: свічки до відкриття Пульта (близько 2 с після підключення рахунку), відкриття Пульта — свічки за 0,2 с, повернення після двох хвилин — одразу, без пропусків; втрата й відновлення зв'язку; згорнуте вікно на Mac не перевірялося, на справжньому Intel-Mac наживо не перевірялося (пакет прийнято на сервері збірки). Windows і macOS знову в одному випуску з однією версією.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.2-alpha">Сторінка релізу</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.2-alpha/GoldenBreeze-FirstInstall-0.22.2-alpha.exe">Завантажити .exe</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.2-alpha/GoldenBreeze-FirstInstall-0.22.2-alpha-mac-arm64.dmg">Завантажити .dmg (Apple Silicon) · macOS 14.0 (Sonoma) або новіша</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.2-alpha/GoldenBreeze-FirstInstall-0.22.2-alpha-mac-x64.dmg">Завантажити .dmg (Intel) · macOS 14.0 (Sonoma) або новіша</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.22.1-alpha</strong><br>
-                  <span class="badge badge--released">Попередній випуск (лише Windows)</span>
-                </td>
-                <td>29.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.22.1-alpha.exe</code><br>
-                  Канал: <code>stable</code> · Source SHA: <code>8be19a84</code>
-                </td>
-                <td>
-                  Нове для Windows x64: програма сама помічає, що вікно MetaTrader 5 торгового рахунку закрито, і показує це в картці рахунку (приблизно за 10 секунд), а не продовжує показувати «підключено»; при відмові входу в MetaTrader 5 програма більше не підказує навмання про прострочений демо-рахунок, а просить перевірити номер рахунку, пароль і сервер; оновлення програми встановлюється одним натисканням, навіть якщо сервер програми в цей момент зайнятий запитом, а банер каже, чого чекає; алготрейдинг у копії MetaTrader 5, яку готує програма, більше не вимикається після перепідключення рахунку, а «Підготувати до запуску» вмикає його назад сама; Пульт позначає результат підготовки, зробленої до перепідключення рахунку, як минулий і пропонує «Перевірити знову». Встановлена програма сама знаходить нову версію; встановлення починається за кнопкою «Оновити» (перевірено 29.11.2026: встановлена 0.21.1-alpha знайшла й завантажила 0.22.1-alpha через 10 хвилин після публікації). Перевірено наживо на Windows-ПК на збірці приймання з тієї самої ревізії: закриття терміналу, відмова входу, оновлення одним натисканням, алготрейдинг, Пульт; наживо не перевірялося: оновлення під час роботи торгового циклу агента. Пакетів macOS у цьому випуску немає (пакети macOS — у v0.22.0-alpha, v0.22.2-alpha, v0.22.3-alpha, v0.22.4-alpha, v0.22.5-alpha і v0.22.6-alpha).
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.1-alpha">Сторінка релізу</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.1-alpha/GoldenBreeze-FirstInstall-0.22.1-alpha.exe">Завантажити .exe</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.22.0-alpha</strong><br>
-                  <span class="badge badge--released">Попередній випуск (лише macOS)</span>
-                </td>
-                <td>—</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.22.0-alpha-mac-arm64.dmg</code><br>
-                  <code>GoldenBreeze-FirstInstall-0.22.0-alpha-mac-x64.dmg</code><br>
-                  Канал: <code>stable</code>
-                </td>
-                <td>
-                  Перший випуск із пакетами для macOS: Apple Silicon (<code>mac-arm64</code>) та Intel (<code>mac-x64</code>); потрібна macOS 14.0 (Sonoma) або новіша. Файлів Windows у цьому випуску немає; актуальний випуск для Windows і macOS — <code>v0.22.6-alpha</code>. Встановлення, підключення демо-рахунку FTMO і одну демо-угоду перевірено наживо на одному Mac з Apple Silicon; пакет Intel прийнято лише на сервері збірки GitHub, на справжньому Mac з Intel наживо не перевірявся. Автооновлення на macOS у цьому випуску не обіцялося. Контрольні суми SHA-256 — у блоці завантаження macOS вище.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.0-alpha">Сторінка релізу</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.0-alpha/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-arm64.dmg">Завантажити .dmg (Apple Silicon) · macOS 14.0 (Sonoma) або новіша</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.0-alpha/GoldenBreeze-FirstInstall-0.22.0-alpha-mac-x64.dmg">Завантажити .dmg (Intel) · macOS 14.0 (Sonoma) або новіша</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.21.1-alpha</strong>
-                </td>
-                <td>26.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.21.1-alpha.exe</code><br>
-                  Канал: <code>stable</code> · Source SHA: <code>5e1b850d</code>
-                </td>
-                <td>
-                  Виправлення та розширення стратегії: наявна стратегія «Пробій із підтвердженням на кількох таймфреймах» тепер працює на золоті вашого брокера, зокрема під назвою із суфіксом (наприклад, XAUUSD.a або XAUUSDm), таймфрейм M5; вбудовані стратегії в Студії перелічено одразу після встановлення, ще до вибору рахунку та інструмента; головний агент у чаті читає дані платформи й ніколи не торгує, не обирає, не застосовує і не запускає стратегію чи агента; стандартний чат із кнопкою «Зупинити»; базова стратегія вибрана заздалегідь у новій чернетці агента; чат працює на будь-якому підключеному ядрі, з урахуванням таймаутів рівнів мислення та з конкретними причинами збоїв. Розмір, SHA-256 і підпис маніфесту первинного встановлення звірено з метаданими випуску; акт живого приймання <code>v0.21</code> на вітрині не опубліковано.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.21.1-alpha">Сторінка релізу</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.21.1-alpha/GoldenBreeze-FirstInstall-0.21.1-alpha.exe">Завантажити .exe</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.20.0-alpha</strong>
-                </td>
-                <td>26.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.20.0-alpha.exe</code><br>
-                  Канал: <code>stable</code> · Source SHA: <code>c34d4d46</code>
-                </td>
-                <td>
-                  Виправлення без нових можливостей для користувача: картка джерела під відповіддю чату вказує на ту частину документа бібліотеки, яку агент справді прочитав, знайдене пошуком, але не відкрите агентом показано окремо під заголовком «Знайдено пошуком, не прочитано», а раніше збережені відповіді показуються як були збережені. Додано серверну частину симулятора паперової торгівлі; режиму паперової торгівлі в програмі поки немає. Розмір, SHA-256 і підпис маніфесту первинного встановлення звірено з метаданими випуску; акт живого приймання <code>v0.20</code> на вітрині не опубліковано.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.20.0-alpha">Сторінка релізу</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.20.0-alpha/GoldenBreeze-FirstInstall-0.20.0-alpha.exe">Завантажити .exe</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.19.2-alpha</strong>
-                </td>
-                <td>26.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.19.2-alpha.exe</code><br>
-                  Канал: <code>stable</code> · Source SHA: <code>94abf84c</code>
-                </td>
-                <td>
-                  Виправний випуск без нових можливостей: перевірка можливостей рахунку тепер читає рахунок, підключений через власний фоновий процес, після перепідключення оновлюються перевірка типу й підпис рахунку, повторна перевірка ризику враховує резерв комісії, блок «1. Стратегія» живого графіка показує розрахунок стратегії користувача, а «Службові перевірки» і дозвіл на виконання прив'язані до вибраного агента та його рахунку. Розмір, SHA-256 і підпис маніфесту первинного встановлення звірено з метаданими випуску; акт живого приймання <code>v0.19</code> на вітрині не опубліковано.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.19.2-alpha">Сторінка релізу</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.19.2-alpha/GoldenBreeze-FirstInstall-0.19.2-alpha.exe">Завантажити .exe</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.19.1-alpha</strong>
-                </td>
-                <td>25.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.19.1-alpha.exe</code><br>
-                  Канал: <code>stable</code> · Source SHA: <code>917d6c2f</code>
-                </td>
-                <td>
-                  Графічний Пульт (можливості v0.19: живий графік свічок MT5, лінії стратегії, позначки сигналів, рішень ядра ШІ та угод, розбір рішення «Стратегія → Ядро → Брокер», картки «Живе котирування», «Контекст ринку та сесії» і «Стрічка подій») та виправлення: ордери агентів, прив'язаних до рахунку, знову доходять до брокера, перевірка готовності діагностики виконання та перевірка режиму рахунку не відмовляють хибно на рахунку, підключеному через власний фоновий процес. Окремий випуск v0.19.0 клієнтам не публікувався: після 0.18.1 наступний клієнтський випуск — 0.19.1. Розмір, SHA-256 і підпис маніфесту первинного встановлення звірено з метаданими випуску; акт живого приймання <code>v0.19</code> на вітрині не опубліковано.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.19.1-alpha">Сторінка релізу</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.19.1-alpha/GoldenBreeze-FirstInstall-0.19.1-alpha.exe">Завантажити .exe</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.18.1-alpha</strong>
-                </td>
-                <td>24.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.18.1-alpha.exe</code><br>
-                  Канал: <code>stable</code> · Source SHA: <code>a43076c0</code>
-                </td>
-                <td>
-                  Виправний випуск: коректно розпізнаються платні етапи перевірки FTMO та сторінки помилок входу; звичайна «Зупинка» не губиться й завершується лише після чистого виходу без відкритих позицій; налаштування провайдерів доступні під час захисного супроводу; картки стратегій показують фактичну кількість перевірок і точну назву версії. Розмір, SHA-256 і підпис маніфесту первинного встановлення звірено з метаданими випуску; акт живого приймання <code>v0.18.1</code> на вітрині не опубліковано.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.18.1-alpha">Сторінка релізу</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.18.1-alpha/GoldenBreeze-FirstInstall-0.18.1-alpha.exe">Завантажити .exe</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.18.0-alpha</strong>
-                </td>
-                <td>23.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.18.0-alpha.exe</code><br>
-                  Канал: <code>stable</code> · Source SHA: <code>aa1646e9</code>
-                </td>
-                <td>
-                  Кілька торгових агентів паралельно ведуть свої цикли з власними знімками рахунків; спільний контроль ризику рахунку; окремі фонові екземпляри MT5 для кожного рахунку; закріплена панель запущених агентів. Після цього оновлення повернення до 0.17.3 і раніших версій потребує відновлення резервної копії, зробленої до оновлення. Розмір, SHA-256 і підпис маніфесту первинного встановлення звірено з метаданими випуску; акт живого приймання <code>v0.18</code> на вітрині не опубліковано.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.18.0-alpha">Сторінка релізу</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.18.0-alpha/GoldenBreeze-FirstInstall-0.18.0-alpha.exe">Завантажити .exe</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.17.3-alpha</strong>
-                </td>
-                <td>22.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.17.3-alpha.exe</code><br>
-                  Канал: <code>stable</code> · Source SHA: <code>b6140fe0</code>
-                </td>
-                <td>
-                  Пульт показує баланс і еквіті підключеного рахунку; кнопка «Створити API-ключ» відкриває офіційну сторінку провайдера (ключ не створюється й не зберігається автоматично); «Оновити моделі» отримує актуальні моделі API-провайдерів і Ollama; виправлено роботу Claude API в чаті та торговому циклі. Розмір, SHA-256 і підпис маніфесту первинного встановлення звірено з метаданими випуску; акт живого приймання <code>v0.17.3</code> на вітрині не опубліковано.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.17.3-alpha">Сторінка релізу</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.17.3-alpha/GoldenBreeze-FirstInstall-0.17.3-alpha.exe">Завантажити .exe</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.17.2-alpha</strong>
-                </td>
-                <td>20.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.17.2-alpha.exe</code><br>
-                  Канал: <code>stable</code> · Source SHA: <code>dbe73b6e</code>
-                </td>
-                <td>
-                  Фонові виклики підключених CLI-ядер у Windows більше не спричиняють спалахів вікон термінала; містить зміни <code>v0.17.0</code>–<code>v0.17.1</code>. Розмір, SHA-256 і підпис маніфесту первинного встановлення звірено з метаданими випуску; акт живого приймання <code>v0.17</code> на вітрині не опубліковано.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.17.2-alpha">Сторінка релізу</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.17.2-alpha/GoldenBreeze-FirstInstall-0.17.2-alpha.exe">Завантажити .exe</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.17.1-alpha</strong>
-                </td>
-                <td>20.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.17.1-alpha.exe</code><br>
-                  Канал: <code>stable</code> · Source SHA: <code>2a0fe592</code>
-                </td>
-                <td>
-                  Упорядкований Пульт: повідомлення всередині панелі дій, перелік перевірок готовності згортається під «Докладніше (N/N)», підключення рахунку MT5 на вимогу, позначки готовності прив'язані до поточної сесії, окремий блок аварійної зупинки ядра з двокроковим підтвердженням.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.17.1-alpha">Сторінка релізу</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.17.0-alpha</strong>
-                </td>
-                <td>19.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.17.0-alpha.exe</code><br>
-                  Канал: <code>stable</code> · Source SHA: <code>25abf106</code>
-                </td>
-                <td>
-                  Головний чат на будь-якому підключеному CLI-, API-ядрі або локальній Ollama з меню «Ядро / Модель / Мислення»; чотири категорії пам'яті рішень і журнал роботи бота; для стратегій на рахунках FTMO більше немає ручного кроку «Рев'ю поведінки».
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.17.0-alpha">Сторінка релізу</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.16.0-alpha</strong>
-                </td>
-                <td>18.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.16.0-alpha.exe</code><br>
-                  Канал: <code>stable</code> · Source SHA: <code>fdc0dc81</code>
-                </td>
-                <td>
-                  Вікно «Про програму» з паспортом збірки, керуванням оновленням, розділом «Що нового» та перевіркою зв'язку із сервером і базою пам'яті; знеособлений діагностичний звіт однією кнопкою з кодом звернення <code>#GB-XXXXXX</code>, зокрема зі службових вікон збою запуску й оновлення; оновлення без білого оверлею з фоновим завантаженням у лівому меню та безшовним перезапуском; єдина компактна стартова заставка; компактне вікно авторизації FTMO (468 px) і виправлення зависання статусу «Читаємо кабінет…». Розмір, SHA-256 і підпис маніфесту первинного встановлення звірено з метаданими випуску; акт живого приймання <code>v0.16</code> на вітрині не опубліковано.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.16.0-alpha">Сторінка релізу</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.16.0-alpha/GoldenBreeze-FirstInstall-0.16.0-alpha.exe">Завантажити .exe</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.15.0-alpha</strong>
-                </td>
-                <td>16.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.15.0-alpha.exe</code><br>
-                  Канал: <code>stable</code> · Source SHA: <code>4651832f</code>
-                </td>
-                <td>
-                  Каталог стратегій Студії з рекомендованими версіями, архівацією та відновленням авторських версій; єдиний Пульт із перевіркою рахунку MT5 до активації агента, панеллю готовності запуску, окремими діями безпеки, постійною аварійною зупинкою ядра та розділом сервісних перевірок; до 500 закритих свічок і до трьох старших таймфреймів для стратегій, підтверджена прив'язка символу брокера; перевірка сигналів авторських стратегій на збереженій історії (Replay — без виконання, прибутку та дохідності, не бектест); резервна копія авторських стратегій і знімків історії перед оновленням. Розмір, SHA-256 і підпис маніфесту первинного встановлення звірено з метаданими випуску; акт живого приймання <code>v0.15</code> на вітрині не опубліковано.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.15.0-alpha">Сторінка релізу</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.15.0-alpha/GoldenBreeze-FirstInstall-0.15.0-alpha.exe">Завантажити .exe</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.14.0-alpha</strong>
-                </td>
-                <td>11.11.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.14.0-alpha.exe</code><br>
-                  Канал: <code>stable</code> · Source SHA: <code>bb20fb6a</code>
-                </td>
-                <td>
-                  Доставка можливостей циклу 0.13–0.14-alpha (включно з проміжною збіркою 0.13.0-alpha від 10.11.2026, Source SHA: <code>f4556857</code>). Для опублікованого інсталятора <code>stable</code> у хмарному середовищі Windows підтверджено чисте встановлення, видалення та оновлення 0.13 → 0.14 зі збереженням даних. На локальному приймальному стенді Windows x64 (приймальна збірка тієї самої ревізії коду, контур <code>FTMO-Demo</code>) підтверджено: оновлення 0.13 → 0.14 зі збереженням сесії FTMO та повернення до робочої збірки 0.14 через вікно відновлення при збої тестового пакета, правила програми FTMO і бар'єр ризику при спробі послабити ліміти, активацію конфігурації в Студії та розрахунковий прогін звичайної стратегії з передперевіркою ордера, реальні демо-угоди <code>0.01 XAUUSD</code> і проходження <code>5/5</code> діагностичних сценаріїв (у двох із яких перевірено живий серверний <code>trailing-stop</code>) у приймальному та діагностичному маршрутах, живий діалог головного чату через Claude CLI. До збірки також увійшли автопідготовка й завершення виділеного термінала MT5, масштабування вікна Пульта (25%–500%) і вузька верстка (≤ 700px), локалізація умов FTMO та звірки з терміналом (RU/UA/EN), статус «Підтримка в розробці» для GoatFunded, Бібліотека знань, мультимодальні вкладення, вебпошук, дочірній дослідник і випуск коду стратегій із діалогу (жива доперевірка дослідника на стенді та звіряння частини макетів Figma проводяться окремо; приймання торгівлі на рахунках <code>Real</code> не заявляється).
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.14.0-alpha">Сторінка релізу</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.14.0-alpha/GoldenBreeze-FirstInstall-0.14.0-alpha.exe">Завантажити .exe</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.12.0-alpha</strong>
-                </td>
-                <td>17.10.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.12.0-alpha.exe</code><br>
-                  Канал: <code>stable</code> · Source SHA: <code>6f503017</code>
-                </td>
-                <td>
-                  Профілі торгових агентів у Пульті та Студії, нейтральні картки проп-компаній і рахунків MT5, керування мультидіалогами в чаті (групи, архів, чернетки), динамічний вибір моделі та thinking effort, тримовний інтерфейс (RU/UA/EN), розширений каталог платформ.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.12.0-alpha">Сторінка релізу</a><br>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.12.0-alpha/GoldenBreeze-FirstInstall-0.12.0-alpha.exe">Завантажити .exe</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.11.2-alpha</strong>
-                </td>
-                <td>16.10.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.11.2-alpha.exe</code><br>
-                  Канал: <code>stable</code> · Source SHA: <code>373c17f1</code>
-                </td>
-                <td>
-                  Підвищено надійність очікування під час завантаження й перевірки великих пакетів оновлення на повільному з'єднанні та диску зі збереженням діагностики стану клієнта.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.11.2-alpha">Сторінка релізу</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.11.0-alpha</strong>
-                </td>
-                <td>15.10.2026</td>
-                <td>
-                  <code>GoldenBreeze-FirstInstall-0.11.0-alpha.exe</code><br>
-                  Канал: <code>stable</code> · Source SHA: <code>09738a1b</code>
-                </td>
-                <td>
-                  Перехід на єдиний пакет FirstInstall і пряме swap-оновлення без проміжного bridge; керування деревом зовнішніх процесів через Job Object; знеособлені короткі звіти про збої оновлення; оновлений розділ «Діалог з агентом».
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.11.0-alpha">Сторінка релізу</a>
-                </td>
-              </tr>
-              <tr>
-                <td>
-                  <strong>v0.10.0-alpha</strong> · <strong>v0.9.0-alpha</strong>
-                </td>
-                <td>10–14.10.2026</td>
-                <td>
-                  Ранні попередні збірки
-                </td>
-                <td>
-                  Архівація завершених рахунків FTMO, запис «Рев'ю поведінки» для версій стратегій <code>+sourcefree</code>, первинне складання каналу роздачі.
-                </td>
-                <td>
-                  <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases">Архів Releases</a>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
+        <p class="section__subtitle" style="margin-top: 24px;">
+          <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/CHANGELOG.md" hreflang="en">Журнал змін (EN)</a> ·
+          <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/uk/first-start.md">Встановлення та перший запуск</a>
+        </p>
       </div>
     </section>
 
@@ -1897,7 +1117,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg</pr
             Партнерам, інтеграторам і спонсорам напрямів
           </h2>
           <p class="section__subtitle">
-            Ми розвиваємо торгові конектори, контури мультиагентного керування й ризику, перевірочні стенди та профільні модулі платформи спільно з партнерами. Участь і підтримка прив'язуються до конкретної поставки з дорожньої карти та перевірюваного результату в продукті.
+            Розвиваємо інтеграції торгових платформ, керування ризиком і роботу агентів разом із партнерами.
           </p>
         </div>
 
@@ -1905,14 +1125,14 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg</pr
           <article class="partner-card">
             <h3 class="partner-card__title">Торгові платформи та постачальники даних</h3>
             <p class="partner-card__text">
-              Спільне опрацювання й тестування конекторів до торгових терміналів і API (включно з плановою інтеграцією TradeLocker, брокерів і проп-компаній), перевірка специфікацій торгових сесій, виконання та котирувань.
+              Торгові платформи й джерела котирувань, зокрема запланована інтеграція TradeLocker.
             </p>
           </article>
 
           <article class="partner-card">
-            <h3 class="partner-card__title">Незалежне приймання та пілотні сценарії</h3>
+            <h3 class="partner-card__title">Пілотна співпраця</h3>
             <p class="partner-card__text">
-              Участь у пілотній перевірці роботи торгових агентів на системах Windows x64 та macOS (Apple Silicon та Intel), верифікація правил ризику проп-компаній на демо-рахунках, оцінка зручності Пульта керування, Агент-студії та багатомовного інтерфейсу.
+              Запрошуємо трейдерів обговорити сценарії використання торгових агентів і поділитися досвідом роботи з Пультом та Агент-студією.
             </p>
           </article>
 
@@ -1970,7 +1190,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg</pr
           <details class="details-item">
             <summary>Як розподіляються ролі між користувачем і ШІ-агентами в торговому процесі?</summary>
             <div class="details-item__body">
-              Golden Breeze — мультиагентна платформа для трейдингу, де користувач задає межі роботи й керує допусками з <strong>Пульта керування</strong>: обирає підключений торговий рахунок (<code>Demo</code> або <code>Real</code>), призначає профіль агента, перевірену версію стратегії та ліміти ризику. Спеціалізовані агенти виконують аналіз ринку за закритими барами, перевіряють технічну готовність контуру, а після явного запуску торгової сесії ведуть виконання і супровід позицій (включно з контролем захисних стопів і <code>trailing-stop</code>) у межах наданих повноважень. Кожне рішення фіксується в журналі Пульта, а зупинити сесію можна в будь-який момент. Саме встановлення чи відкриття програми ніколи не запускає торгівлю автоматично.
+              У Студії ви обираєте підключений рахунок (Demo або Real), версію стратегії та ліміти ризику. У Пульті ви запускаєте й зупиняєте сесію. Агент аналізує ринок і під час запущеної сесії може надсилати ордери й супроводжувати позиції в межах цих налаштувань. Рішення агента видно в журналі Пульта.
             </div>
           </details>
 
@@ -1984,21 +1204,13 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg</pr
             </div>
           </details>
 
-          <details class="details-item">
-            <summary>Чому посилання ведуть на конкретний тег v0.22.6-alpha, а не на /releases/latest?</summary>
-            <div class="details-item__body">
-              Поточні випуски Golden Breeze публікуються у статусі попередніх (<code>alpha</code>, pre-release). У GitHub стандартна адреса <code>/releases/latest</code> не включає попередні випуски. Тому на вітрині використовуються прямі перевірені посилання на тег <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha">v0.22.6-alpha</a> (Windows і macOS) і загальний список <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases">Releases</a>.
-            </div>
-          </details>
+
 
           <details class="details-item">
-            <summary>Що міститься в цьому репозиторії і де читати детальну документацію?</summary>
+            <summary>Де читати інструкції та плани?</summary>
             <div class="details-item__body">
-              Репозиторій <code>golden-breeze-releases</code> є офіційною вітриною роздачі інсталятора <code>FirstInstall</code>, нотаток до випусків та користувацьких інструкцій (вихідний код ядра платформи розробляється окремо). Детальні матеріали доступні безпосередньо в репозиторії:
-              <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/uk/first-start.md">Встановлення та перший запуск (UA)</a>,
-              <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/uk/roadmap.md">Карта можливостей і розвитку (UA)</a>,
-              <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/CONTENT-MAINTENANCE.md">Регламент актуалізації вітрини (RU)</a> та
-              <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/github-pages.md">Пам'ятка з публікації вітрини (RU)</a>.
+              <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/uk/first-start.md">Встановлення та перший запуск</a> ·
+              <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/uk/roadmap.md">Карта можливостей і плани</a>
             </div>
           </details>
         </div>
@@ -2016,7 +1228,8 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg</pr
             Самостійний застосунок для Windows x64 та macOS (Apple Silicon та Intel): спільна робота спеціалізованих ШІ-агентів у торговому процесі, аналіз ринку, виконання і супровід позицій, керування рахунками та контроль ризику, а також дослідження й версіонування стратегій.
           </p>
           <p style="margin: 0; font-size: 0.82rem; color: var(--text-muted);">
-            Опублікований випуск: <code>v0.22.6-alpha</code> (Windows x64 і macOS, 02.12.2026); розмір і SHA-256 звірено 02.12.2026 · Зріз вітрини: 02.12.2026</p>
+            Випуск <code>v0.22.6-alpha</code> · Windows x64 і macOS · 02.12.2026
+          </p>
         </div>
 
         <div>
@@ -2024,8 +1237,6 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.6-alpha-mac-x64.dmg</pr
           <ul class="site-footer__links">
             <li><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/uk/roadmap.md">Карта можливостей і розвитку (UA)</a></li>
             <li><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/uk/first-start.md">Встановлення та перший запуск (UA)</a></li>
-            <li><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/CONTENT-MAINTENANCE.md">Регламент актуалізації вітрини (RU)</a></li>
-            <li><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/github-pages.md">Пам'ятка щодо GitHub Pages (RU)</a></li>
             <li><a href="../" lang="ru" hreflang="ru" data-lang-switch="ru">Русская версия витрины (/)</a></li>
             <li><a href="../en/" lang="en" hreflang="en" data-lang-switch="en">English Web Showcase (/en/)</a></li>
             <li><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases">Репозиторій вітрини та релізів</a></li>
