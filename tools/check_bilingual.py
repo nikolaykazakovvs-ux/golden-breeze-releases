@@ -115,10 +115,6 @@ def links(p):
     return re.findall(r'(?:href|src)="([^"]+)"', t)
 
 
-def extract_shas(t):
-    return [h.lower() for h in re.findall(r"\b[a-fA-F0-9]{64}\b", t)]
-
-
 PLATFORM_ORDER = ("win-x64", "mac-arm64", "mac-x64")
 INSTALLER_RE = re.compile(
     r"GoldenBreeze-FirstInstall-(?P<v>[0-9a-zA-Z.]+(?:-[0-9a-zA-Z.]+)*?)"
@@ -354,12 +350,14 @@ def label_reference(t):
 
 
 def label_errors(label, t):
+    if not label:
+        return ["compact release label not found"]
     errs = []
     ver, why = label_reference(t)
     if ver is None:
         return [why] if why else errs
     m_ver = re.match(r"^v?(\d+\.\d+)", ver)
-    if m_ver and not label.startswith(f"v{m_ver.group(1)}"):
+    if m_ver and not re.match(rf"^v{re.escape(m_ver.group(1))}(?![0-9])", label):
         errs.append(
             f"Compact label '{label}' does not match release prefix 'v{m_ver.group(1)}' (version {ver}, from {why})"
         )
@@ -440,6 +438,9 @@ def self_test():
            label_errors("v0.22-alpha", lbl(f'data-platform="mac-arm64" href="https://x/releases/tag/v{V}"', "v0.22-alpha") + arm(M)), BAD)
     expect("label without platform picks first download", label_errors("v0.21-alpha", lbl("", "v0.21-alpha") + win(V) + arm(M)), OK)
     expect("label lost alpha", label_errors("v0.22", lbl(tag(M), "v0.22") + arm(M)), BAD)
+    expect("label empty", label_errors("", lbl(tag(V), "") + win(V)), BAD)
+    expect("label None", label_errors(None, win(V)), BAD)
+    expect("label prefix boundary 0.2 vs v0.22", label_errors("v0.22-alpha", lbl("", "v0.22-alpha") + win("0.2.1-alpha")), BAD)
     # macOS minimum version note next to / before every .dmg download link
     arm_url = f"https://x/releases/download/v{M}/GoldenBreeze-FirstInstall-{M}-mac-arm64.dmg"
     x64_url = f"https://x/releases/download/v{M}/GoldenBreeze-FirstInstall-{M}-mac-x64.dmg"
@@ -568,7 +569,6 @@ for ru, uk, en in DOC_TRIPLETS:
             errors.extend(parity_errors(ru, tr, loc_path, loc_text))
 
     # --- Release tags & sizes ---
-    fi_ru = extract_first_install_versions(tr)
     tags_ru = set(extract_release_tags(tr))
     bytes_ru = extract_byte_sizes(tr)
 
