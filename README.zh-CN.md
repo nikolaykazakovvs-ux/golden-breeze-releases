@@ -10,27 +10,27 @@
 
 为 MetaTrader 5 账户配置智能体和策略。在控制台中，您可以启动或停止交易会话，查看智能体决策、持仓和账户状态。
 
-[网页展台（英文）](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [网页展台（乌克兰文）](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [网页展台（俄文）](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [版本 v0.22.6-alpha （Windows）](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha) · [版本 v0.22.8-alpha （macOS）](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.8-alpha) · [更新日志（EN）](CHANGELOG.md) · [快速上手指南（英文）](docs/en/first-start.md) · [状态与路线图（英文）](docs/en/roadmap.md) · [反馈与合作](#反馈与合作)
+[网页展台（英文）](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [网页展台（乌克兰文）](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [网页展台（俄文）](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [版本 v0.22.6-alpha （Windows）](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha) · [版本 v0.22.9-alpha （macOS）](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.9-alpha) · [更新日志（EN）](CHANGELOG.md) · [快速上手指南（英文）](docs/en/first-start.md) · [状态与路线图（英文）](docs/en/roadmap.md) · [反馈与合作](#反馈与合作)
 
 ## 下载
 
-当前预览版本（`stable` 通道）：macOS 为 **[v0.22.8-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.8-alpha)**，发布于 2026 年 12 月 3 日；Windows x64 为 **[v0.22.6-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha)**，发布于 2026 年 12 月 2 日。Windows x64 暂时仍为 v0.22.6-alpha。
+当前预览版本（`stable` 通道）：macOS 为 **[v0.22.9-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.9-alpha)**，发布于 2026 年 12 月 4 日；Windows x64 为 **[v0.22.6-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha)**，发布于 2026 年 12 月 2 日。Windows x64 暂时仍为 v0.22.6-alpha。
 
 | 平台 | 安装包 | 大小 |
 |---|---|---|
 | Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.22.6-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha.exe) | 389.7 MiB（408,608,136 字节） |
-| macOS — Apple Silicon (M1+)，macOS 14.0（Sonoma）或更高版本 | [`GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.8-alpha/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg) | 586.1 MiB（614,609,355 字节） |
-| macOS — Intel，macOS 14.0（Sonoma）或更高版本 | [`GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.8-alpha/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg) | 624.3 MiB（654,662,756 字节） |
+| macOS — Apple Silicon (M1+)，macOS 14.0（Sonoma）或更高版本 | [`GoldenBreeze-FirstInstall-0.22.9-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.9-alpha/GoldenBreeze-FirstInstall-0.22.9-alpha-mac-arm64.dmg) | 586.4 MiB（614,880,566 字节） |
+| macOS — Intel，macOS 14.0（Sonoma）或更高版本 | [`GoldenBreeze-FirstInstall-0.22.9-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.9-alpha/GoldenBreeze-FirstInstall-0.22.9-alpha-mac-x64.dmg) | 624.5 MiB（654,841,467 字节） |
 
 ```text
 GoldenBreeze-FirstInstall-0.22.6-alpha.exe
 09fea71eab709ccc2e84228764084d190037135d2707dc46d1d630d1a905d29f
 
-GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg
-92816e9c70c9c7cecbd13e82dfd94eb066c6ab74c66ff456e8d59c115f33ed9c
+GoldenBreeze-FirstInstall-0.22.9-alpha-mac-arm64.dmg
+71e8abac8c4259af762e777e015b4676cdc18538ae49ac81f4b1aac7885848bd
 
-GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg
-ffe7e4aafeeb76d3d9c40f3fbb9ce94932aea5db1f96c9c03e3ca80d67857c85
+GoldenBreeze-FirstInstall-0.22.9-alpha-mac-x64.dmg
+3486a5506345b17657b77f17e3081a3ce50261c9f9d23c5b41f0b0890c77c67c
 ```
 
 不确定您的 Mac 类型？打开左上角 Apple 菜单 →“关于本机”：Apple 芯片（M1 及更新型号）选择 Apple Silicon，Intel 处理器选择 Intel。GitHub 自动生成的 **Source code** 压缩包不是程序安装包。
@@ -50,8 +50,8 @@ Get-FileHash .\GoldenBreeze-FirstInstall-0.22.6-alpha.exe -Algorithm SHA256
 macOS（终端）：
 
 ```bash
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.9-alpha-mac-arm64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.9-alpha-mac-x64.dmg
 ```
 
 **Windows：** `.exe` 安装包尚未使用付费 Authenticode 证书签名，因此 Windows SmartScreen 可能弹出提示。核对 `SHA-256` 一致后，点击*“更多信息” → “仍要运行”*。在启用 *Smart App Control* 的 Windows 11 上，系统会阻止未签名文件。
@@ -85,6 +85,12 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg
 - **界面与维护：** 三语界面（`RU` · `UA` · `EN`）、浅色与深色主题、通过**“更新”**按钮后台更新并在失败时回滚，以及在“关于”窗口一键发送匿名诊断报告（`#GB-XXXXXX`）。
 
 ## 当前版本更新
+
+**v0.22.9-alpha（2026 年 12 月 4 日，macOS）：**
+
+- **运行中的智能体不再阻塞其他账户和智能体：** 智能体交易期间，可以添加并连接其他交易账户、编辑没有智能体运行的账户、在设置中创建新智能体，并为所选智能体开启新的验收活动。运行中智能体的工作、密码和权限不受影响。运行中智能体所用的账户仍受保护，为同一券商账户再添加一行仍会被拒绝。任何智能体运行期间，模型提供方的通用设置暂时仍处于锁定状态。
+- **聊天时限随思考等级变化：** Antigravity CLI 内核上的聊天回合现在按模型名称中的思考等级设定时限；`…-xhigh` 模型每次调用为 420 秒，而不是 180 秒。此前，智能体撰写策略的调用可能因超时被中断。
+- **回退窗口不再变空白：** “正在恢复旧版本”窗口在应用关闭前不再变空；关于数据无法读取的提示会显示在已打开的页面上，无需重新加载页面。
 
 **v0.22.8-alpha（2026 年 12 月 3 日，macOS）：**
 
@@ -124,7 +130,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg
 
 ## 反馈与合作
 
-遇到问题、有疑问或改进建议？请在 [GitHub Issues](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues) 提交。请注明准确版本（macOS 为 `0.22.8-alpha`，Windows 为 `0.22.6-alpha`）、操作系统、预期行为与实际表现，截图中请勿包含密码、API 密钥或账户号码。
+遇到问题、有疑问或改进建议？请在 [GitHub Issues](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues) 提交。请注明准确版本（macOS 为 `0.22.9-alpha`，Windows 为 `0.22.6-alpha`）、操作系统、预期行为与实际表现，截图中请勿包含密码、API 密钥或账户号码。
 
 我们欢迎围绕具体产品里程碑开展合作：
 - **交易接入与行情数据：** 交易平台、经纪商、自营交易公司连接器以及市场数据源。

@@ -1,8 +1,17 @@
 # Changelog
 
-User-facing release history for published Golden Breeze releases from `v0.16.0-alpha` through `v0.22.8-alpha` (`stable` channel). Dates reflect public GitHub Releases publication dates.
+User-facing release history for published Golden Breeze releases from `v0.16.0-alpha` through `v0.22.9-alpha` (`stable` channel). Dates reflect public GitHub Releases publication dates.
 
 Full release packages and checksums are available on [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).
+
+## [v0.22.9-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.9-alpha) — 2026-12-04
+
+*Platforms: macOS (Apple Silicon, Intel).*
+
+### Fixed
+- A running agent no longer blocks adding and connecting other trading accounts, editing accounts where no agent is running, creating new agents in Settings, or opening a new acceptance campaign for the selected agent. The work, passwords and permissions of running agents are not affected; the account of a running agent and its matching broker account stay protected, and adding another row for the same broker account is still rejected. Shared model-provider settings stay locked while any agent is running.
+- A chat turn on the Antigravity CLI core now gets a time limit based on the thinking level in the model name: `…-xhigh` models get 420 seconds per call instead of 180. Previously a call in which the agent writes a strategy could be cut off by time.
+- The “Restoring the previous version” window no longer turns empty before the app closes: the message about unreadable data appears on the already shown page without reloading it.
 
 ## [v0.22.8-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.8-alpha) — 2026-12-03
 
