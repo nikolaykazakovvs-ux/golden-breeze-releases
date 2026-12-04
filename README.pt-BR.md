@@ -10,27 +10,27 @@
 
 Configure agentes e estratégias para contas do MetaTrader 5. No Painel de controle, você pode iniciar e encerrar sessões de trading e acompanhar as decisões dos agentes, as posições e o estado da conta.
 
-[Vitrine Web (EN)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [Vitrine Web (UA)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [Vitrine Web (RU)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [Versão v0.22.6-alpha (Windows)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha) · [Versão v0.22.9-alpha (macOS)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.9-alpha) · [Histórico de mudanças (EN)](CHANGELOG.md) · [Primeiro início (em inglês)](docs/en/first-start.md) · [Status e Roadmap (em inglês)](docs/en/roadmap.md) · [Feedback e parcerias](#feedback-e-parcerias)
+[Vitrine Web (EN)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [Vitrine Web (UA)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [Vitrine Web (RU)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [Versão v0.22.6-alpha (Windows)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha) · [Versão v0.23.0-alpha (macOS)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.23.0-alpha) · [Histórico de mudanças (EN)](CHANGELOG.md) · [Primeiro início (em inglês)](docs/en/first-start.md) · [Status e Roadmap (em inglês)](docs/en/roadmap.md) · [Feedback e parcerias](#feedback-e-parcerias)
 
 ## Download
 
-Pré-lançamentos atuais (canal `stable`): **[v0.22.9-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.9-alpha)** para macOS, publicado em 4 de dezembro de 2026, e **[v0.22.6-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha)** para Windows x64, publicado em 2 de dezembro de 2026. O Windows x64 continua, por ora, na v0.22.6-alpha.
+Pré-lançamentos atuais (canal `stable`): **[v0.23.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.23.0-alpha)** para macOS, publicado em 4 de dezembro de 2026, e **[v0.22.6-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha)** para Windows x64, publicado em 2 de dezembro de 2026. O Windows x64 continua, por ora, na v0.22.6-alpha.
 
 | Plataforma | Instalador | Tamanho |
 |---|---|---|
 | Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.22.6-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha.exe) | 389,7 MiB (408.608.136 bytes) |
-| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) ou posterior | [`GoldenBreeze-FirstInstall-0.22.9-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.9-alpha/GoldenBreeze-FirstInstall-0.22.9-alpha-mac-arm64.dmg) | 586,4 MiB (614.880.566 bytes) |
-| macOS — Intel, macOS 14.0 (Sonoma) ou posterior | [`GoldenBreeze-FirstInstall-0.22.9-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.9-alpha/GoldenBreeze-FirstInstall-0.22.9-alpha-mac-x64.dmg) | 624,5 MiB (654.841.467 bytes) |
+| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) ou posterior | [`GoldenBreeze-FirstInstall-0.23.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.23.0-alpha/GoldenBreeze-FirstInstall-0.23.0-alpha-mac-arm64.dmg) | 585,8 MiB (614.232.109 bytes) |
+| macOS — Intel, macOS 14.0 (Sonoma) ou posterior | [`GoldenBreeze-FirstInstall-0.23.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.23.0-alpha/GoldenBreeze-FirstInstall-0.23.0-alpha-mac-x64.dmg) | 624,3 MiB (654.601.905 bytes) |
 
 ```text
 GoldenBreeze-FirstInstall-0.22.6-alpha.exe
 09fea71eab709ccc2e84228764084d190037135d2707dc46d1d630d1a905d29f
 
-GoldenBreeze-FirstInstall-0.22.9-alpha-mac-arm64.dmg
-71e8abac8c4259af762e777e015b4676cdc18538ae49ac81f4b1aac7885848bd
+GoldenBreeze-FirstInstall-0.23.0-alpha-mac-arm64.dmg
+e766f608b6cdca2df0cf07cf24fbf071b92dc40f5b3ed4c0b779a6614c276928
 
-GoldenBreeze-FirstInstall-0.22.9-alpha-mac-x64.dmg
-3486a5506345b17657b77f17e3081a3ce50261c9f9d23c5b41f0b0890c77c67c
+GoldenBreeze-FirstInstall-0.23.0-alpha-mac-x64.dmg
+545842195e18fbcc28c86887ef02bcdc21d23fe792a7fc65833d4d1923085a95
 ```
 
 Não sabe qual é o seu Mac? Abra o menu Apple → «Sobre Este Mac»: chip Apple (M1 ou mais recente) usa Apple Silicon; processador Intel usa Intel. Os arquivos **Source code** criados automaticamente pelo GitHub não são instaladores do programa.
@@ -50,8 +50,8 @@ Get-FileHash .\GoldenBreeze-FirstInstall-0.22.6-alpha.exe -Algorithm SHA256
 macOS (Terminal):
 
 ```bash
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.9-alpha-mac-arm64.dmg
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.9-alpha-mac-x64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.23.0-alpha-mac-arm64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.23.0-alpha-mac-x64.dmg
 ```
 
 **Windows:** o instalador `.exe` não tem certificado pago Authenticode, então o Windows SmartScreen pode exibir um alerta. Com o `SHA-256` conferido, clique em *«Mais informações» → «Executar assim mesmo»*. No Windows 11 com *Smart App Control* ativo, arquivos sem assinatura são bloqueados pelo sistema.
@@ -85,6 +85,11 @@ O Painel de Controle separa a parada normal, a gestão de posições e o desliga
 - **Interface e manutenção:** interface trilíngue (`RU` · `UA` · `EN`), temas claro e escuro, atualização em segundo plano por **«Atualizar»** com reversão em caso de falha e envio de relatório de diagnóstico anonimizado (`#GB-XXXXXX`) pela janela «Sobre».
 
 ## Novidades desta versão
+
+**v0.23.0-alpha (4 de dezembro de 2026, macOS):**
+
+- O gráfico em tempo real do painel de controle oferece períodos de M1 a D1, oito tipos de gráfico, indicadores e modo de tela cheia. As preferências de cada agente ficam salvas neste computador. Ao alterar o período do gráfico, a estratégia continua no próprio período.
+- Novas estratégias escritas no chat desenham no gráfico com base nas próprias regras. O controle de camadas da estratégia mostra ou oculta o desenho. As marcações das operações continuam visíveis.
 
 **v0.22.9-alpha (4 de dezembro de 2026, macOS):**
 
@@ -130,7 +135,7 @@ O histórico completo desde `v0.16.0-alpha` está em [CHANGELOG.md (EN)](CHANGEL
 
 ## Feedback e parcerias
 
-Encontrou um erro, tem uma dúvida ou sugestão? Abra um chamado no [GitHub Issues](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues). Informe a versão exata (`0.22.9-alpha` no macOS, `0.22.6-alpha` no Windows), a plataforma, o comportamento esperado e o real; remova senhas, chaves de API e números de conta das capturas de tela.
+Encontrou um erro, tem uma dúvida ou sugestão? Abra um chamado no [GitHub Issues](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues). Informe a versão exata (`0.23.0-alpha` no macOS, `0.22.6-alpha` no Windows), a plataforma, o comportamento esperado e o real; remova senhas, chaves de API e números de conta das capturas de tela.
 
 Estamos abertos a parcerias em entregas concretas da plataforma:
 - **Integrações e dados:** conectores para plataformas de trading, corretoras, prop firms e feeds de cotações.

@@ -1,8 +1,16 @@
 # Changelog
 
-User-facing release history for published Golden Breeze releases from `v0.16.0-alpha` through `v0.22.9-alpha` (`stable` channel). Dates reflect public GitHub Releases publication dates.
+User-facing release history for published Golden Breeze releases from `v0.16.0-alpha` through `v0.23.0-alpha` (`stable` channel). Dates reflect public GitHub Releases publication dates.
 
 Full release packages and checksums are available on [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).
+
+## [v0.23.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.23.0-alpha) — 2026-12-04
+
+*Platforms: macOS (Apple Silicon, Intel).*
+
+### Added
+- The live chart in the Control Desk now has timeframes from M1 to D1, eight chart types, indicators and full-screen mode. Each agent remembers its chart settings on this computer. Changing the chart timeframe keeps the strategy on its own timeframe.
+- New strategies written in chat include a drawing generated from their rules. The Strategy layers switch shows or hides that drawing while trade markers remain visible.
 
 ## [v0.22.9-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.9-alpha) — 2026-12-04
 

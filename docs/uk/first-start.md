@@ -2,7 +2,7 @@
 
 **Мова / Language:** **Українська** · [Русский (docs/first-start.md)](../first-start.md) · [English (docs/en/first-start.md)](../en/first-start.md)
 
-Доступні попередній випуск **v0.22.9-alpha** для macOS (Apple Silicon та Intel) від **4 грудня 2026 року** і попередній випуск **v0.22.6-alpha** для Windows 10/11 x64 від **2 грудня 2026 року**. Для першого встановлення завантажте пакет `FirstInstall` для свого комп’ютера.
+Доступні попередній випуск **v0.23.0-alpha** для macOS (Apple Silicon та Intel) від **4 грудня 2026 року** і попередній випуск **v0.22.6-alpha** для Windows 10/11 x64 від **2 грудня 2026 року**. Для першого встановлення завантажте пакет `FirstInstall` для свого комп’ютера.
 
 [Вебвітрина](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [Можливості та дорожня карта](./roadmap.md) · [Історія змін (EN)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/CHANGELOG.md)
 
@@ -31,23 +31,23 @@ Get-FileHash .\GoldenBreeze-FirstInstall-0.22.6-alpha.exe -Algorithm SHA256
 
 ### Встановлення на macOS
 
-Пакети macOS беруться з [випуску v0.22.9-alpha у розділі Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.9-alpha); Windows x64 залишається на v0.22.6-alpha.
+Пакети macOS беруться з [випуску v0.23.0-alpha у розділі Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.23.0-alpha); Windows x64 залишається на v0.22.6-alpha.
 
 Потрібна macOS 14.0 (Sonoma) або новіша. Відкрийте меню Apple → «Про цей Mac»: чип Apple (M1 або новіший) означає Apple Silicon, процесор Intel — Intel.
 
-- **Apple Silicon (`mac-arm64`):** macOS 14.0 (Sonoma) або новіша — [`GoldenBreeze-FirstInstall-0.22.9-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.9-alpha/GoldenBreeze-FirstInstall-0.22.9-alpha-mac-arm64.dmg) (`614 880 566` байт / `586,4 МіБ`)
-- **SHA-256 (`mac-arm64`):** `71e8abac8c4259af762e777e015b4676cdc18538ae49ac81f4b1aac7885848bd`
-- **Файл контрольної суми:** [`GoldenBreeze-FirstInstall-0.22.9-alpha-mac-arm64.dmg.sha256`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.9-alpha/GoldenBreeze-FirstInstall-0.22.9-alpha-mac-arm64.dmg.sha256)
+- **Apple Silicon (`mac-arm64`):** macOS 14.0 (Sonoma) або новіша — [`GoldenBreeze-FirstInstall-0.23.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.23.0-alpha/GoldenBreeze-FirstInstall-0.23.0-alpha-mac-arm64.dmg) (`614 232 109` байт / `585,8 МіБ`)
+- **SHA-256 (`mac-arm64`):** `e766f608b6cdca2df0cf07cf24fbf071b92dc40f5b3ed4c0b779a6614c276928`
+- **Файл контрольної суми:** [`GoldenBreeze-FirstInstall-0.23.0-alpha-mac-arm64.dmg.sha256`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.23.0-alpha/GoldenBreeze-FirstInstall-0.23.0-alpha-mac-arm64.dmg.sha256)
 
-- **Intel (`mac-x64`):** macOS 14.0 (Sonoma) або новіша — [`GoldenBreeze-FirstInstall-0.22.9-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.9-alpha/GoldenBreeze-FirstInstall-0.22.9-alpha-mac-x64.dmg) (`654 841 467` байт / `624,5 МіБ`)
-- **SHA-256 (`mac-x64`):** `3486a5506345b17657b77f17e3081a3ce50261c9f9d23c5b41f0b0890c77c67c`
-- **Файл контрольної суми:** [`GoldenBreeze-FirstInstall-0.22.9-alpha-mac-x64.dmg.sha256`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.9-alpha/GoldenBreeze-FirstInstall-0.22.9-alpha-mac-x64.dmg.sha256)
+- **Intel (`mac-x64`):** macOS 14.0 (Sonoma) або новіша — [`GoldenBreeze-FirstInstall-0.23.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.23.0-alpha/GoldenBreeze-FirstInstall-0.23.0-alpha-mac-x64.dmg) (`654 601 905` байт / `624,3 МіБ`)
+- **SHA-256 (`mac-x64`):** `545842195e18fbcc28c86887ef02bcdc21d23fe792a7fc65833d4d1923085a95`
+- **Файл контрольної суми:** [`GoldenBreeze-FirstInstall-0.23.0-alpha-mac-x64.dmg.sha256`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.23.0-alpha/GoldenBreeze-FirstInstall-0.23.0-alpha-mac-x64.dmg.sha256)
 
 Звірка `SHA-256` у Терміналі macOS перед відкриттям образу (підставте ім'я завантаженого файлу; значення має збігтися з наведеним вище):
 
 ```bash
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.9-alpha-mac-arm64.dmg
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.9-alpha-mac-x64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.23.0-alpha-mac-arm64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.23.0-alpha-mac-x64.dmg
 ```
 
 **Порядок встановлення на macOS**
@@ -81,4 +81,4 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.9-alpha-mac-x64.dmg
 
 ## 4. Зворотний зв'язок
 
-Запитання, звіти про помилки та пропозиції щодо співпраці приймаються в розділі [GitHub Issues](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues). Вказуйте точну версію програми (`0.22.9-alpha` для macOS, `0.22.6-alpha` для Windows), крок відтворення та додавайте знімки екрана без паролів, API-ключів і номерів рахунків.
+Запитання, звіти про помилки та пропозиції щодо співпраці приймаються в розділі [GitHub Issues](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues). Вказуйте точну версію програми (`0.23.0-alpha` для macOS, `0.22.6-alpha` для Windows), крок відтворення та додавайте знімки екрана без паролів, API-ключів і номерів рахунків.
