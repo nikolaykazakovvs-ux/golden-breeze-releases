@@ -14,13 +14,24 @@ Configure agentes e estratégias para contas do MetaTrader 5. No Painel de contr
 
 ## Download
 
-Pré-lançamentos atuais (canal `stable`): **[v0.22.8-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.8-alpha)** para macOS, publicado em 3 de dezembro de 2026, e **[v0.22.6-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha)** para Windows x64, publicado em 2 de dezembro de 2026. O Windows x64 continua, por ora, na v0.22.6-alpha. Ambos os pacotes do macOS exigem **macOS 14.0 (Sonoma) ou posterior**.
+Pré-lançamentos atuais (canal `stable`): **[v0.22.8-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.8-alpha)** para macOS, publicado em 3 de dezembro de 2026, e **[v0.22.6-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha)** para Windows x64, publicado em 2 de dezembro de 2026. O Windows x64 continua, por ora, na v0.22.6-alpha.
 
-| Plataforma | Instalador | Tamanho | SHA-256 |
-|---|---|---|---|
-| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.22.6-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha.exe) | 389,7 MiB (408.608.136 bytes) | `09fea71eab709ccc2e84228764084d190037135d2707dc46d1d630d1a905d29f` |
-| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) ou posterior | [`GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.8-alpha/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg) | 586,1 MiB (614.609.355 bytes) | `92816e9c70c9c7cecbd13e82dfd94eb066c6ab74c66ff456e8d59c115f33ed9c` |
-| macOS — Intel, macOS 14.0 (Sonoma) ou posterior | [`GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.8-alpha/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg) | 624,3 MiB (654.662.756 bytes) | `ffe7e4aafeeb76d3d9c40f3fbb9ce94932aea5db1f96c9c03e3ca80d67857c85` |
+| Plataforma | Instalador | Tamanho |
+|---|---|---|
+| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.22.6-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha.exe) | 389,7 MiB (408.608.136 bytes) |
+| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) ou posterior | [`GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.8-alpha/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg) | 586,1 MiB (614.609.355 bytes) |
+| macOS — Intel, macOS 14.0 (Sonoma) ou posterior | [`GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.8-alpha/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg) | 624,3 MiB (654.662.756 bytes) |
+
+```text
+GoldenBreeze-FirstInstall-0.22.6-alpha.exe
+09fea71eab709ccc2e84228764084d190037135d2707dc46d1d630d1a905d29f
+
+GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg
+92816e9c70c9c7cecbd13e82dfd94eb066c6ab74c66ff456e8d59c115f33ed9c
+
+GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg
+ffe7e4aafeeb76d3d9c40f3fbb9ce94932aea5db1f96c9c03e3ca80d67857c85
+```
 
 Não sabe qual é o seu Mac? Abra o menu Apple → «Sobre Este Mac»: chip Apple (M1 ou mais recente) usa Apple Silicon; processador Intel usa Intel. Os arquivos **Source code** criados automaticamente pelo GitHub não são instaladores do programa.
 
@@ -28,7 +39,7 @@ Após a instalação inicial, o aplicativo encontra novas versões sozinho e ins
 
 ## Verificar autenticidade
 
-Antes de executar o instalador, confira o `SHA-256` do arquivo baixado na tabela acima para confirmar correspondência byte a byte com o pacote publicado.
+Antes de executar o instalador, confira o `SHA-256` do arquivo baixado no bloco de somas de verificação abaixo da tabela de download acima para confirmar correspondência byte a byte com o pacote publicado.
 
 Windows (PowerShell):
 
@@ -50,7 +61,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg
 ## Início rápido
 
 1. **Instale o aplicativo.** No Windows, execute o `.exe` (não exige Python separado). No macOS, abra o `.dmg`, copie `Golden Breeze.app` para Aplicativos e confirme a primeira abertura.
-2. **Prepare o MetaTrader 5 (para operar).** No macOS, instale o MetaTrader 5 desktop do site da MetaQuotes ou da sua corretora (a versão da App Store não serve), faça login uma vez e instale o Rosetta em Apple Silicon (`softwareupdate --install-rosetta`).
+2. **Prepare o MetaTrader 5 (para operar).** No Windows, o instalador já inclui tudo o que o app precisa para rodar; conecte sua conta MT5 (Demo ou Real) em Configurações. No macOS, instale o MetaTrader 5 desktop do site da MetaQuotes ou da sua corretora (a versão da App Store não serve), faça login uma vez e instale o Rosetta em Apple Silicon (`softwareupdate --install-rosetta`).
 3. **Conecte um núcleo de IA.** Em **Configurações → Núcleos**, conecte o provedor de sua escolha (Claude CLI, Codex CLI, Antigravity CLI, Kimi CLI, APIs OpenAI/Claude/Gemini/OpenRouter ou Ollama local).
 4. **Conecte uma conta e configure um agente.** Adicione uma conta MT5 (Demo ou Real), escolha ativo, estratégia e limites de risco no **Agent Studio** e aplique a configuração.
 5. **Inicie a operação.** No **Painel de Controle**, opcionalmente execute uma análise pontual do mercado sem ordens, confira a prontidão e clique em **«Iniciar»**. Instalar ou abrir o app nunca abre ordens automaticamente.
@@ -77,9 +88,9 @@ O Painel de Controle separa a parada normal, a gestão de posições e o desliga
 
 **v0.22.8-alpha (3 de dezembro de 2026, macOS):**
 
-- **A página de reversão fica visível:** a página «Voltando à versão anterior» agora permanece na tela por pelo menos um segundo e meio. Numa reversão rápida o app podia fechar poucas dezenas de milissegundos depois de carregar a página, antes que desse tempo de vê-la.
-- **Texto correto na janela de recuperação:** após uma atualização, a janela não diz mais «Três inicializações seguidas falharam» quando falhou apenas uma tentativa; essa linha foi mantida para três inicializações falhas seguidas. Quando a inicialização para antes do servidor, a janela recomenda voltar à versão anterior; se a reversão não foi concluída, diz «Repita a reversão»; se não há versão anterior no computador, informa isso e não sugere reverter.
-- **As mudanças da v0.22.7-alpha chegam com esta versão:** a v0.22.7-alpha não foi publicada, então quem atualiza no macOS a partir da v0.22.6-alpha também recebe as mudanças dela: a reversão roda na própria janela «Voltando à versão anterior» e a versão anterior reabre sozinha, em vez de o app desaparecer; o comentário da ordem não cita mais o tipo de conta. Limitação conhecida: se o auxiliar falhar depois que o app fechar, o app não reabre sozinho; ao abrir o Golden Breeze aparece a janela de recuperação, que oferece repetir a reversão.
+- **A página de reversão fica visível:** a página «Voltando à versão anterior» agora permanece na tela por pelo menos 1,5 segundo e não desaparece mais antes de poder ser vista numa reversão rápida.
+- **Texto correto na janela de recuperação:** após uma atualização, a janela não mostra mais três falhas seguidas quando apenas uma tentativa falhou. Se a inicialização falhar no início, recomenda voltar à versão anterior; se a reversão não concluir, diz «Repita a reversão»; se não houver versão anterior instalada, informa isso sem sugerir reversão.
+- **Mudanças da v0.22.7-alpha incluídas:** a v0.22.7-alpha não foi publicada; ao atualizar no macOS desde a v0.22.6-alpha, a reversão ocorre na janela «Voltando à versão anterior» com reabertura automática e o comentário da ordem não cita mais o tipo de conta. Se a reversão falhar após o app fechar, abra o Golden Breeze para repeti-la.
 
 **v0.22.6-alpha (2 de dezembro de 2026, Windows x64 e macOS; o Windows x64 continua nesta versão):**
 
@@ -94,8 +105,7 @@ O histórico completo desde `v0.16.0-alpha` está em [CHANGELOG.md (EN)](CHANGEL
 ## Limitações
 
 - **Status Alpha:** o produto está em desenvolvimento ativo; formatos de dados, interface e recursos podem mudar.
-- **Assinatura e primeira abertura:** sem certificados comerciais Authenticode e Apple Developer ID, Windows e macOS exibem alertas padrão na primeira instalação.
-- **Requisitos do macOS:** exige **macOS 14.0 (Sonoma) ou posterior**, MetaTrader 5 desktop da MetaQuotes e Rosetta no Apple Silicon.
+- **Requisitos do macOS para operar:** exige MetaTrader 5 desktop da MetaQuotes e Rosetta no Apple Silicon.
 - **Replay não é backtest:** o Replay conta apenas sinais da estratégia no histórico e não simula execução de ordens, lucro ou retorno.
 - **Modo de negociação em papel:** ainda não está disponível na interface do aplicativo.
 - **Compatibilidade de dados:** após atualizar para `v0.18` ou superior, voltar para `v0.17.3` ou anterior exige restaurar o backup feito antes da atualização.

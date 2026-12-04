@@ -14,13 +14,24 @@
 
 ## 下载
 
-当前预览版本（`stable` 通道）：macOS 为 **[v0.22.8-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.8-alpha)**，发布于 2026 年 12 月 3 日；Windows x64 为 **[v0.22.6-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha)**，发布于 2026 年 12 月 2 日。Windows x64 暂时仍为 v0.22.6-alpha。两款 macOS 安装包均需要 **macOS 14.0（Sonoma）或更高版本**。
+当前预览版本（`stable` 通道）：macOS 为 **[v0.22.8-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.8-alpha)**，发布于 2026 年 12 月 3 日；Windows x64 为 **[v0.22.6-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha)**，发布于 2026 年 12 月 2 日。Windows x64 暂时仍为 v0.22.6-alpha。
 
-| 平台 | 安装包 | 大小 | SHA-256 |
-|---|---|---|---|
-| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.22.6-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha.exe) | 389.7 MiB（408,608,136 字节） | `09fea71eab709ccc2e84228764084d190037135d2707dc46d1d630d1a905d29f` |
-| macOS — Apple Silicon (M1+)，macOS 14.0（Sonoma）或更高版本 | [`GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.8-alpha/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg) | 586.1 MiB（614,609,355 字节） | `92816e9c70c9c7cecbd13e82dfd94eb066c6ab74c66ff456e8d59c115f33ed9c` |
-| macOS — Intel，macOS 14.0（Sonoma）或更高版本 | [`GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.8-alpha/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg) | 624.3 MiB（654,662,756 字节） | `ffe7e4aafeeb76d3d9c40f3fbb9ce94932aea5db1f96c9c03e3ca80d67857c85` |
+| 平台 | 安装包 | 大小 |
+|---|---|---|
+| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.22.6-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha.exe) | 389.7 MiB（408,608,136 字节） |
+| macOS — Apple Silicon (M1+)，macOS 14.0（Sonoma）或更高版本 | [`GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.8-alpha/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg) | 586.1 MiB（614,609,355 字节） |
+| macOS — Intel，macOS 14.0（Sonoma）或更高版本 | [`GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.8-alpha/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg) | 624.3 MiB（654,662,756 字节） |
+
+```text
+GoldenBreeze-FirstInstall-0.22.6-alpha.exe
+09fea71eab709ccc2e84228764084d190037135d2707dc46d1d630d1a905d29f
+
+GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg
+92816e9c70c9c7cecbd13e82dfd94eb066c6ab74c66ff456e8d59c115f33ed9c
+
+GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg
+ffe7e4aafeeb76d3d9c40f3fbb9ce94932aea5db1f96c9c03e3ca80d67857c85
+```
 
 不确定您的 Mac 类型？打开左上角 Apple 菜单 →“关于本机”：Apple 芯片（M1 及更新型号）选择 Apple Silicon，Intel 处理器选择 Intel。GitHub 自动生成的 **Source code** 压缩包不是程序安装包。
 
@@ -28,7 +39,7 @@
 
 ## 校验真实性
 
-运行安装包前，请将已下载文件的 `SHA-256` 与上表核对，以确认文件与已发布安装包逐字节一致。
+运行安装包前，请将已下载文件的 `SHA-256` 与上方下载表下的校验和区块核对，以确认文件与已发布安装包逐字节一致。
 
 Windows（PowerShell）：
 
@@ -50,7 +61,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg
 ## 快速上手
 
 1. **安装应用。** Windows 用户直接运行 `.exe`（无需另行安装 Python）。macOS 用户打开 `.dmg`，将 `Golden Breeze.app` 拖入“应用程序”文件夹并确认首次打开。
-2. **准备 MetaTrader 5（如需交易）。** macOS 用户请从 MetaQuotes 或经纪商官网安装桌面版 MetaTrader 5（App Store 中的移动版不适用），登录一次账户；Apple Silicon 机型还需安装 Rosetta（`softwareupdate --install-rosetta`）。
+2. **准备 MetaTrader 5（如需交易）。** Windows 安装包已包含运行应用所需的全部组件，在设置中连接您的 MT5 账户（Demo 或 Real）即可。macOS 用户请从 MetaQuotes 或经纪商官网安装桌面版 MetaTrader 5（App Store 中的移动版不适用），登录一次账户；Apple Silicon 机型还需安装 Rosetta（`softwareupdate --install-rosetta`）。
 3. **连接 AI 内核。** 在**设置 → 内核**中连接常用提供商（Claude CLI、Codex CLI、Antigravity CLI、Kimi CLI、OpenAI/Claude/Gemini/OpenRouter API 或本地 Ollama）。
 4. **连接账户并配置智能体。** 添加 MT5 账户（Demo 或 Real），在**智能体工作室（Agent Studio）**中选择品种、策略与风控上限并应用配置。
 5. **开始运行。** 在**控制台（Control Desk）**中可先执行“单次市场分析（不交易）”，确认就绪后点击**“启动”**。安装或打开程序本身绝不会自动下单。
@@ -77,9 +88,9 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg
 
 **v0.22.8-alpha（2026 年 12 月 3 日，macOS）：**
 
-- **回退页面可见：** “正在恢复旧版本”页面现在至少会在屏幕上停留一秒半。快速回退时，应用可能在页面加载后几十毫秒就关闭，来不及看到页面。
-- **恢复窗口提示更准确：** 更新后，若只失败了一次，恢复窗口不再显示“连续三次启动失败”；该提示仅在连续三次启动失败时出现。当启动在服务器之前中止时，窗口会建议恢复到上一版本；回退未完成时显示“请重试回退”；若电脑上没有旧版本，窗口会如实说明，并且不再建议回退。
-- **v0.22.7-alpha 的变更随本版本一并提供：** v0.22.7-alpha 未发布，因此从 v0.22.6-alpha 更新的 macOS 用户也会获得其变更：回退在程序自己的“正在恢复旧版本”窗口中进行，旧版本会自动重新打开，而不是应用直接消失；订单备注不再显示账户类型。已知限制：若辅助程序在应用关闭后失败，应用不会自动重新打开；此时打开 Golden Breeze 会出现恢复窗口，提供重试回退的选项。
+- **回退页面可见：** “正在恢复旧版本”页面现在至少会在屏幕上停留 1.5 秒，快速回退时不再来不及看清就关闭。
+- **恢复窗口提示更准确：** 更新后，若仅失败一次，不再提示“连续三次启动失败”。启动早期中止时建议恢复上一版本；回退未完成时显示“请重试回退”；若电脑上没有旧版本，则如实说明且不再建议回退。
+- **包含 v0.22.7-alpha 变更：** 该版本未单独发布。应用内会显示“正在恢复旧版本”，回退成功后自动打开旧版本。订单备注不再显示账户类型。若应用关闭后回退失败，重新打开 Golden Breeze，再在恢复窗口中重试。
 
 **v0.22.6-alpha（2026 年 12 月 2 日，Windows x64 与 macOS；Windows x64 目前仍为此版本）：**
 
@@ -94,8 +105,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg
 ## 已知限制
 
 - **Alpha 阶段：** 产品仍在快速迭代，数据格式、界面和功能可能会调整。
-- **代码签名与首次启动：** 在取得付费 Authenticode 和 Apple Developer ID 公证前，Windows 和 macOS 首次安装会弹出未知发布者提示。
-- **macOS 系统要求：** 需要 **macOS 14.0（Sonoma）或更高版本**、MetaQuotes 桌面版 MetaTrader 5，以及 Apple Silicon 机型上的 Rosetta。
+- **macOS 交易要求：** 需要 MetaQuotes 桌面版 MetaTrader 5，以及 Apple Silicon 机型上的 Rosetta。
 - **Replay 并非回测：** Replay 仅统计历史 K 线上的策略信号，不模拟成交、盈亏或收益率。
 - **模拟盘模式：** 应用界面中暂未提供内置模拟盘（Paper Trading）模式。
 - **数据兼容性：** 升级到 `v0.18` 及以上版本后，如需退回 `v0.17.3` 或更早版本，必须恢复升级前创建的备份。

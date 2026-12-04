@@ -14,13 +14,24 @@ Set up agents and strategies for MetaTrader 5 accounts. In the Control Desk, you
 
 ## Download
 
-Current pre-releases (`stable` channel): **[v0.22.8-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.8-alpha)** for macOS, published December 3, 2026, and **[v0.22.6-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha)** for Windows x64, published December 2, 2026. Windows x64 stays on v0.22.6-alpha for now. Both macOS packages require **macOS 14.0 (Sonoma) or later**.
+Current pre-releases (`stable` channel): **[v0.22.8-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.8-alpha)** for macOS, published December 3, 2026, and **[v0.22.6-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha)** for Windows x64, published December 2, 2026. Windows x64 stays on v0.22.6-alpha for now.
 
-| Platform | Installer | Size | SHA-256 |
-|---|---|---|---|
-| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.22.6-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha.exe) | 389.7 MiB (408,608,136 bytes) | `09fea71eab709ccc2e84228764084d190037135d2707dc46d1d630d1a905d29f` |
-| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) or later | [`GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.8-alpha/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg) | 586.1 MiB (614,609,355 bytes) | `92816e9c70c9c7cecbd13e82dfd94eb066c6ab74c66ff456e8d59c115f33ed9c` |
-| macOS — Intel, macOS 14.0 (Sonoma) or later | [`GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.8-alpha/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg) | 624.3 MiB (654,662,756 bytes) | `ffe7e4aafeeb76d3d9c40f3fbb9ce94932aea5db1f96c9c03e3ca80d67857c85` |
+| Platform | Installer | Size |
+|---|---|---|
+| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.22.6-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha.exe) | 389.7 MiB (408,608,136 bytes) |
+| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) or later | [`GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.8-alpha/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg) | 586.1 MiB (614,609,355 bytes) |
+| macOS — Intel, macOS 14.0 (Sonoma) or later | [`GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.8-alpha/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg) | 624.3 MiB (654,662,756 bytes) |
+
+```text
+GoldenBreeze-FirstInstall-0.22.6-alpha.exe
+09fea71eab709ccc2e84228764084d190037135d2707dc46d1d630d1a905d29f
+
+GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg
+92816e9c70c9c7cecbd13e82dfd94eb066c6ab74c66ff456e8d59c115f33ed9c
+
+GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg
+ffe7e4aafeeb76d3d9c40f3fbb9ce94932aea5db1f96c9c03e3ca80d67857c85
+```
 
 Not sure which Mac you have? Open Apple menu → About This Mac: an Apple chip (M1 or newer) needs Apple Silicon; an Intel processor needs Intel. The **Source code** archives generated automatically by GitHub are not application installers.
 
@@ -28,7 +39,7 @@ After initial installation, the app finds new versions automatically and install
 
 ## Verify Authenticity
 
-Before running the installer, verify its `SHA-256` checksum against the table above to confirm the file matches the published package byte for byte.
+Before running the installer, verify its `SHA-256` checksum against the checksum block under the download table above to confirm the file matches the published package byte for byte.
 
 Windows (PowerShell):
 
@@ -50,7 +61,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg
 ## Quick Start
 
 1. **Install the app.** On Windows, run the `.exe` (no separate Python needed). On macOS, open the `.dmg`, copy `Golden Breeze.app` to Applications, and confirm first launch.
-2. **Prepare MetaTrader 5 (for trading).** On macOS, install desktop MetaTrader 5 from MetaQuotes or your broker (the App Store mobile version does not work), sign in once, and install Rosetta on Apple Silicon (`softwareupdate --install-rosetta`).
+2. **Prepare MetaTrader 5 (for trading).** On Windows, the installer includes everything needed to run the app—connect your MT5 account (Demo or Real) in Settings. On macOS, install desktop MetaTrader 5 from MetaQuotes or your broker (the App Store mobile version does not work), sign in once, and install Rosetta on Apple Silicon (`softwareupdate --install-rosetta`).
 3. **Connect an AI core.** In **Settings → Cores**, connect your preferred provider (Claude CLI, Codex CLI, Antigravity CLI, Kimi CLI, OpenAI/Claude/Gemini/OpenRouter APIs, or local Ollama).
 4. **Connect an account and configure an agent.** Add an MT5 account (Demo or Real), choose your symbol, strategy, and risk limits in **Agent Studio**, and apply the configuration.
 5. **Start trading.** In the **Control Desk**, optionally run “One-shot market check (no trades)”, review readiness, and click **“Start”**. Installing or opening the app never opens trades automatically.
@@ -77,9 +88,9 @@ The Control Desk separates normal stopping, position management, and emergency s
 
 **v0.22.8-alpha (December 3, 2026, macOS):**
 
-- **Return page stays visible:** the “Restoring the previous version” page now stays on screen for at least 1.5 seconds. On a fast rollback the app could close within a few dozen milliseconds of the page loading, before it could be seen.
-- **Accurate recovery window:** after an update, the recovery window no longer says “Three launches in a row failed” when only one attempt failed; that line is kept for three failed launches in a row. When the launch stops before the server, the window recommends restoring the previous version; when the rollback did not complete, it says “Repeat the rollback”; if there is no previous version on the computer, it says so and does not suggest a rollback.
-- **Changes from v0.22.7-alpha arrive here:** v0.22.7-alpha was not published, so macOS users updating from v0.22.6-alpha also get its changes: the rollback runs in the program's own “Restoring the previous version” window and the previous version reopens by itself, instead of the app disappearing; the order comment no longer names the account type. Known limitation: if the helper fails after the app has closed, the app does not reopen by itself; opening Golden Breeze then shows the recovery window, which offers to repeat the rollback.
+- **Rollback page stays visible:** the “Restoring the previous version” page now stays on screen for at least 1.5 seconds, so it no longer disappears before you can see it during a fast rollback.
+- **Accurate recovery window:** after an update, the recovery window no longer reports three failed launches after a single failure. When startup fails early, it recommends restoring the previous version; if a rollback did not finish, it says “Repeat the rollback”; if no previous version is installed, it says so and does not suggest a rollback.
+- **Included v0.22.7-alpha changes:** because v0.22.7-alpha was not published, macOS users updating from v0.22.6-alpha also get in-window rollback (“Restoring the previous version”) with automatic relaunch, and order comments no longer name the account type. If rollback fails after the app closes, opening Golden Breeze shows the recovery window to repeat the rollback.
 
 **v0.22.6-alpha (December 2, 2026, Windows x64 and macOS; Windows x64 is still on this release):**
 
@@ -94,8 +105,7 @@ Full release history since `v0.16.0-alpha` is available in [CHANGELOG.md (EN)](C
 ## Limitations
 
 - **Alpha status:** the product is in active development; data formats, UI, and features may evolve.
-- **Code signing & first launch:** without paid Authenticode or Apple Developer ID notarization, Windows and macOS show standard unknown-publisher warnings on first install.
-- **macOS requirements:** requires **macOS 14.0 (Sonoma) or later**, desktop MetaTrader 5 from MetaQuotes, and Rosetta on Apple Silicon.
+- **macOS trading requirements:** requires desktop MetaTrader 5 from MetaQuotes and Rosetta on Apple Silicon.
 - **Replay is not a backtest:** Replay counts strategy signals on historical bars only and does not simulate order fills, profit, or returns.
 - **Paper-trading mode:** a user-facing paper-trading mode is not yet available in the app.
 - **Data compatibility:** after upgrading to `v0.18` or newer, returning to `v0.17.3` or earlier requires restoring a backup made before the update.
