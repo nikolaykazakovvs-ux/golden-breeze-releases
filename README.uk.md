@@ -14,13 +14,24 @@
 
 ## Завантажити
 
-Актуальні попередні випуски (канал `stable`): **[v0.22.8-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.8-alpha)** для macOS від 03.12.2026 і **[v0.22.6-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha)** для Windows x64 від 02.12.2026. Windows x64 поки залишається на v0.22.6-alpha. Обидва пакети для macOS потребують **macOS 14.0 (Sonoma) або новішої**.
+Актуальні попередні випуски (канал `stable`): **[v0.22.8-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.8-alpha)** для macOS від 03.12.2026 і **[v0.22.6-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha)** для Windows x64 від 02.12.2026. Windows x64 поки залишається на v0.22.6-alpha.
 
-| Платформа | Інсталятор | Розмір | SHA-256 |
-|---|---|---|---|
-| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.22.6-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha.exe) | 389,7 МіБ (408 608 136 байтів) | `09fea71eab709ccc2e84228764084d190037135d2707dc46d1d630d1a905d29f` |
-| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) або новіша | [`GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.8-alpha/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg) | 586,1 МіБ (614 609 355 байтів) | `92816e9c70c9c7cecbd13e82dfd94eb066c6ab74c66ff456e8d59c115f33ed9c` |
-| macOS — Intel, macOS 14.0 (Sonoma) або новіша | [`GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.8-alpha/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg) | 624,3 МіБ (654 662 756 байтів) | `ffe7e4aafeeb76d3d9c40f3fbb9ce94932aea5db1f96c9c03e3ca80d67857c85` |
+| Платформа | Інсталятор | Розмір |
+|---|---|---|
+| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.22.6-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha.exe) | 389,7 МіБ (408 608 136 байтів) |
+| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) або новіша | [`GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.8-alpha/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg) | 586,1 МіБ (614 609 355 байтів) |
+| macOS — Intel, macOS 14.0 (Sonoma) або новіша | [`GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.8-alpha/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg) | 624,3 МіБ (654 662 756 байтів) |
+
+```text
+GoldenBreeze-FirstInstall-0.22.6-alpha.exe
+09fea71eab709ccc2e84228764084d190037135d2707dc46d1d630d1a905d29f
+
+GoldenBreeze-FirstInstall-0.22.8-alpha-mac-arm64.dmg
+92816e9c70c9c7cecbd13e82dfd94eb066c6ab74c66ff456e8d59c115f33ed9c
+
+GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg
+ffe7e4aafeeb76d3d9c40f3fbb9ce94932aea5db1f96c9c03e3ca80d67857c85
+```
 
 Не знаєте, який у вас Mac? Відкрийте меню Apple → «Про цей Mac»: чип Apple (M1 і новіше) — це Apple Silicon, процесор Intel — Intel. Архіви **Source code**, які автоматично створює GitHub, не є інсталятором програми.
 
@@ -28,7 +39,7 @@
 
 ## Перевірка справжності
 
-Перед запуском звірте `SHA-256` завантаженого файлу з таблицею вище — він підтверджує побайтовий збіг з опублікованим пакетом.
+Перед запуском звірте `SHA-256` завантаженого файлу з блоком контрольних сум під таблицею завантаження вище — він підтверджує побайтовий збіг з опублікованим пакетом.
 
 Windows (PowerShell):
 
@@ -50,7 +61,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg
 ## Швидкий старт
 
 1. **Встановіть застосунок.** На Windows запустіть `.exe` (окремий Python не потрібен). На macOS відкрийте `.dmg`, скопіюйте `Golden Breeze.app` до теки «Програми» й підтвердьте перший запуск.
-2. **Підготуйте MetaTrader 5 (якщо плануєте торгувати).** На macOS встановіть настільний MetaTrader 5 із сайту MetaQuotes або брокера (версія з App Store не підходить), один раз увійдіть у рахунок і за потреби встановіть Rosetta (`softwareupdate --install-rosetta` для Apple Silicon).
+2. **Підготуйте MetaTrader 5 (якщо плануєте торгувати).** На Windows інсталятор уже містить усе потрібне для запуску програми — підключіть рахунок MT5 (Demo або Real) у налаштуваннях. На macOS встановіть настільний MetaTrader 5 із сайту MetaQuotes або брокера (версія з App Store не підходить), один раз увійдіть у рахунок і за потреби встановіть Rosetta (`softwareupdate --install-rosetta` для Apple Silicon).
 3. **Підключіть ШІ-ядро.** У розділі **Налаштування → Ядра** підключіть зручного провайдера (Claude CLI, Codex CLI, Antigravity CLI, Kimi CLI, API OpenAI/Claude/Gemini/OpenRouter або локальну Ollama).
 4. **Підключіть рахунок і налаштуйте агента.** Додайте рахунок MT5 (Demo або Real), оберіть інструмент, стратегію й ліміти ризику в **Агент-студії** та застосуйте конфігурацію.
 5. **Запустіть роботу.** У **Пульті** за бажанням виконайте «Разовий розбір ринку (без угод)», перевірте готовність і натисніть **«Запустити»**. Саме встановлення та запуск програми ніколи не відкривають угоди автоматично.
@@ -77,9 +88,9 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg
 
 **v0.22.8-alpha (03.12.2026, macOS):**
 
-- **Сторінка повернення видна:** сторінка «Повертаємо попередню версію» тепер залишається на екрані щонайменше півтори секунди. За швидкого повернення програма могла закритися за кілька десятків мілісекунд після завантаження сторінки, не давши її побачити.
-- **Точний текст вікна відновлення:** після оновлення вікно більше не пише «Три запуски поспіль не вдалися», коли невдала спроба була одна; цей рядок залишився для трьох невдалих запусків поспіль. Коли запуск зупинено до сервера, вікно радить повернути попередню версію; коли повернення не виконано — пише «Повторіть відкат»; якщо попередньої версії на комп’ютері немає, вікно каже про це й повернення не радить.
-- **Зміни v0.22.7-alpha приходять із цим випуском:** v0.22.7-alpha не публікувався, тому користувачі macOS, які оновлюються з v0.22.6-alpha, отримують і його зміни: повернення виконується у власному вікні програми «Повертаємо попередню версію», і попередня версія відкривається сама, а програма не просто зникає; коментар до ордера більше не називає тип рахунку. Відоме обмеження: якщо помічник завершився помилкою після закриття програми, вона сама не відкриється; під час запуску Golden Breeze з’явиться вікно відновлення з пропозицією повторити відкат.
+- **Сторінка повернення видна:** сторінка «Повертаємо попередню версію» тепер залишається на екрані щонайменше півтори секунди й більше не зникає за швидкого відкату раніше, ніж її встигають побачити.
+- **Точний текст вікна відновлення:** після оновлення вікно більше не пише «Три запуски поспіль не вдалися» після однієї невдачі. У разі раннього збою запуску воно радить повернути попередню версію; якщо відкат не завершився — пише «Повторіть відкат»; якщо попередньої версії на комп’ютері немає, повідомляє про це й відкат не радить.
+- **Зміни v0.22.7-alpha входять у цей випуск:** v0.22.7-alpha не публікувався, тому користувачі macOS під час оновлення з v0.22.6-alpha отримують відкат у власному вікні «Повертаємо попередню версію» з автоматичним відкриттям попередньої версії, а коментар до ордера більше не вказує тип рахунку. Якщо відкат зірвався після закриття програми, відкрийте Golden Breeze — вікно відновлення запропонує повторити відкат.
 
 **v0.22.6-alpha (02.12.2026, Windows x64 і macOS; Windows x64 поки на цьому випуску):**
 
@@ -94,8 +105,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.22.8-alpha-mac-x64.dmg
 ## Обмеження
 
 - **Статус Alpha:** продукт активно розвивається; формат даних, інтерфейс і склад можливостей можуть змінюватися.
-- **Підпис і перший запуск:** без платних сертифікатів Authenticode та Apple Developer ID системи Windows і macOS показують стандартне попередження під час першого встановлення.
-- **Вимоги macOS:** потрібна **macOS 14.0 (Sonoma) або новіша**, настільний MetaTrader 5 від MetaQuotes і Rosetta для Apple Silicon.
+- **Вимоги macOS для торгівлі:** потрібен настільний MetaTrader 5 від MetaQuotes і Rosetta для Apple Silicon.
 - **Replay — не бектест:** перевірка Replay рахує лише сигнали стратегії на історії й не моделює виконання угод, прибуток або дохідність.
 - **Режим паперової торгівлі:** вбудований режим паперової торгівлі в інтерфейсі програми поки недоступний.
 - **Сумісність даних:** після переходу на `v0.18` і новіше для повернення до `v0.17.3` та раніших версій потрібно відновити резервну копію, зроблену до оновлення.
