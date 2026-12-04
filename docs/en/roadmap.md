@@ -8,7 +8,7 @@ Golden Breeze is a trading platform where multiple AI agents can analyze markets
 
 ## Available in the release
 
-The **v0.22.8-alpha** preview for macOS (Apple Silicon and Intel), released on **December 3, 2026**, and the **v0.22.6-alpha** preview for Windows x64, released on **December 2, 2026**, are available.
+The **v0.22.9-alpha** preview for macOS (Apple Silicon and Intel), released on **December 4, 2026**, and the **v0.22.6-alpha** preview for Windows x64, released on **December 2, 2026**, are available.
 
 - **Trading agents.** Set the strategy, instrument, account, and risk limits in Studio. In the Control Desk, select **Start** to let an agent send orders through its assigned account. MetaTrader 5 (MT5) Demo and Real accounts are supported. Signing in to FTMO applies the program’s risk rules.
 - **Agents running in parallel.** Each agent has its own trading cycle. Agents on the same account share risk limits. The app runs a separate background MT5 instance for each account. If a connection drops and is restored, start trading again manually.
