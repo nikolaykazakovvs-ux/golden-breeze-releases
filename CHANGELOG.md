@@ -6,11 +6,12 @@ Full release packages and checksums are available on [GitHub Releases](https://g
 
 ## [v0.23.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.23.0-alpha) — 2026-12-04
 
-*Platforms: macOS (Apple Silicon, Intel).*
+*Platforms: Windows x64, macOS (Apple Silicon, Intel).*
 
 ### Added
 - The live chart in the Control Desk now has timeframes from M1 to D1, eight chart types, indicators and full-screen mode. Each agent remembers its chart settings on this computer. Changing the chart timeframe keeps the strategy on its own timeframe.
 - New strategies written in chat include a drawing generated from their rules. The Strategy layers switch shows or hides that drawing while trade markers remain visible.
+- Updating Windows from 0.22.6 also brings improvements from earlier versions. You can add another account while an agent is running, and the rollback window keeps showing which program is holding the installation folder.
 
 ## [v0.22.9-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.9-alpha) — 2026-12-04
 

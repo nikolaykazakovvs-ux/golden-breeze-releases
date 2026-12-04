@@ -2,25 +2,25 @@
 
 **Мова / Language:** **Українська** · [Русский (docs/first-start.md)](../first-start.md) · [English (docs/en/first-start.md)](../en/first-start.md)
 
-Доступні попередній випуск **v0.23.0-alpha** для macOS (Apple Silicon та Intel) від **4 грудня 2026 року** і попередній випуск **v0.22.6-alpha** для Windows 10/11 x64 від **2 грудня 2026 року**. Для першого встановлення завантажте пакет `FirstInstall` для свого комп’ютера.
+Попередній випуск **[v0.23.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.23.0-alpha)** доступний у каналі `stable` для Windows 10/11 x64 і macOS (Apple Silicon та Intel). Для першого встановлення завантажте пакет `FirstInstall` для свого комп’ютера.
 
 [Вебвітрина](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [Можливості та дорожня карта](./roadmap.md) · [Історія змін (EN)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/CHANGELOG.md)
 
 ## 1. Встановлення на Windows
 
-1. Відкрийте [випуск v0.22.6-alpha в розділі Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha) та ознайомтеся з нотатками до випуску.
-2. Завантажте автономний інсталятор **[GoldenBreeze-FirstInstall-0.22.6-alpha.exe](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha.exe)** (`408 608 136` байт / `389,7 МіБ`) і файл контрольної суми **[GoldenBreeze-FirstInstall-0.22.6-alpha.exe.sha256](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha.exe.sha256)**.
+1. Відкрийте [випуск v0.23.0-alpha в розділі Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.23.0-alpha) та ознайомтеся з нотатками до випуску.
+2. Завантажте автономний інсталятор **[GoldenBreeze-FirstInstall-0.23.0-alpha.exe](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.23.0-alpha/GoldenBreeze-FirstInstall-0.23.0-alpha.exe)** (`408 676 626` байт / `389,7 МіБ`) і файл контрольної суми **[GoldenBreeze-FirstInstall-0.23.0-alpha.exe.sha256](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.23.0-alpha/GoldenBreeze-FirstInstall-0.23.0-alpha.exe.sha256)**.
    - *Примітка:* архіви `Source code (zip / tar.gz)`, що автоматично створюються GitHub, містять лише файли інформаційної вітрини та не є інсталятором програми.
 3. Перед запуском перевірте контрольну суму `SHA-256` у Windows PowerShell (вона підтверджує побайтовий збіг завантаженого файлу з довіреним артефактом випуску):
 
 ```powershell
-Get-FileHash .\GoldenBreeze-FirstInstall-0.22.6-alpha.exe -Algorithm SHA256
+Get-FileHash .\GoldenBreeze-FirstInstall-0.23.0-alpha.exe -Algorithm SHA256
 ```
 
 Звірте результат із контрольною сумою нижче. Якщо значення різняться, завантажте файл знову.
 
-Еталонне значення `SHA-256` для `v0.22.6-alpha` (Windows):
-`09fea71eab709ccc2e84228764084d190037135d2707dc46d1d630d1a905d29f`
+Еталонне значення `SHA-256` для `v0.23.0-alpha` (Windows):
+`f303aec93f6e2a33483727095ad7e03592d8f38b464cc45c37d6431c224aae2a`
 
 4. **Підпис виконуваного файлу та захисник Windows:**
    - Виконуваний файл `.exe` наразі не підписаний платним сертифікатом видавця Windows **Authenticode** (його купівлю відкладено до виходу продукту на прибуток).
@@ -31,7 +31,7 @@ Get-FileHash .\GoldenBreeze-FirstInstall-0.22.6-alpha.exe -Algorithm SHA256
 
 ### Встановлення на macOS
 
-Пакети macOS беруться з [випуску v0.23.0-alpha у розділі Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.23.0-alpha); Windows x64 залишається на v0.22.6-alpha.
+Пакети macOS беруться з [випуску v0.23.0-alpha у розділі Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.23.0-alpha).
 
 Потрібна macOS 14.0 (Sonoma) або новіша. Відкрийте меню Apple → «Про цей Mac»: чип Apple (M1 або новіший) означає Apple Silicon, процесор Intel — Intel.
 
@@ -81,4 +81,4 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.23.0-alpha-mac-x64.dmg
 
 ## 4. Зворотний зв'язок
 
-Запитання, звіти про помилки та пропозиції щодо співпраці приймаються в розділі [GitHub Issues](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues). Вказуйте точну версію програми (`0.23.0-alpha` для macOS, `0.22.6-alpha` для Windows), крок відтворення та додавайте знімки екрана без паролів, API-ключів і номерів рахунків.
+Запитання, звіти про помилки та пропозиції щодо співпраці приймаються в розділі [GitHub Issues](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues). Вказуйте точну версію програми (`0.23.0-alpha`), крок відтворення та додавайте знімки екрана без паролів, API-ключів і номерів рахунків.

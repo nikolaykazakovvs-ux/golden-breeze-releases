@@ -10,21 +10,21 @@
 
 为 MetaTrader 5 账户配置智能体和策略。在控制台中，您可以启动或停止交易会话，查看智能体决策、持仓和账户状态。
 
-[网页展台（英文）](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [网页展台（乌克兰文）](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [网页展台（俄文）](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [版本 v0.22.6-alpha （Windows）](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha) · [版本 v0.23.0-alpha （macOS）](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.23.0-alpha) · [更新日志（EN）](CHANGELOG.md) · [快速上手指南（英文）](docs/en/first-start.md) · [状态与路线图（英文）](docs/en/roadmap.md) · [反馈与合作](#反馈与合作)
+[网页展台（英文）](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [网页展台（乌克兰文）](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [网页展台（俄文）](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [版本 v0.23.0-alpha · Windows x64 与 macOS](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.23.0-alpha) · [更新日志（EN）](CHANGELOG.md) · [快速上手指南（英文）](docs/en/first-start.md) · [状态与路线图（英文）](docs/en/roadmap.md) · [反馈与合作](#反馈与合作)
 
 ## 下载
 
-当前预览版本（`stable` 通道）：macOS 为 **[v0.23.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.23.0-alpha)**，发布于 2026 年 12 月 4 日；Windows x64 为 **[v0.22.6-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha)**，发布于 2026 年 12 月 2 日。Windows x64 暂时仍为 v0.22.6-alpha。
+当前预览版 **[v0.23.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.23.0-alpha)** 已在 `stable` 通道发布，支持 Windows x64 和 macOS（Apple Silicon 和 Intel）。
 
 | 平台 | 安装包 | 大小 |
 |---|---|---|
-| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.22.6-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha.exe) | 389.7 MiB（408,608,136 字节） |
+| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.23.0-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.23.0-alpha/GoldenBreeze-FirstInstall-0.23.0-alpha.exe) | 389.7 MiB（408,676,626 字节） |
 | macOS — Apple Silicon (M1+)，macOS 14.0（Sonoma）或更高版本 | [`GoldenBreeze-FirstInstall-0.23.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.23.0-alpha/GoldenBreeze-FirstInstall-0.23.0-alpha-mac-arm64.dmg) | 585.8 MiB（614,232,109 字节） |
 | macOS — Intel，macOS 14.0（Sonoma）或更高版本 | [`GoldenBreeze-FirstInstall-0.23.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.23.0-alpha/GoldenBreeze-FirstInstall-0.23.0-alpha-mac-x64.dmg) | 624.3 MiB（654,601,905 字节） |
 
 ```text
-GoldenBreeze-FirstInstall-0.22.6-alpha.exe
-09fea71eab709ccc2e84228764084d190037135d2707dc46d1d630d1a905d29f
+GoldenBreeze-FirstInstall-0.23.0-alpha.exe
+f303aec93f6e2a33483727095ad7e03592d8f38b464cc45c37d6431c224aae2a
 
 GoldenBreeze-FirstInstall-0.23.0-alpha-mac-arm64.dmg
 e766f608b6cdca2df0cf07cf24fbf071b92dc40f5b3ed4c0b779a6614c276928
@@ -44,7 +44,7 @@ GoldenBreeze-FirstInstall-0.23.0-alpha-mac-x64.dmg
 Windows（PowerShell）：
 
 ```powershell
-Get-FileHash .\GoldenBreeze-FirstInstall-0.22.6-alpha.exe -Algorithm SHA256
+Get-FileHash .\GoldenBreeze-FirstInstall-0.23.0-alpha.exe -Algorithm SHA256
 ```
 
 macOS（终端）：
@@ -86,10 +86,12 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.23.0-alpha-mac-x64.dmg
 
 ## 当前版本更新
 
-**v0.23.0-alpha（2026 年 12 月 4 日，macOS）：**
+**v0.23.0-alpha · Windows x64 与 macOS**
 
 - 控制台的实时图表支持从 M1 到 D1 的周期、八种图表类型、技术指标和全屏模式。每个智能体的图表设置都会保存在本机。切换图表周期后，策略仍按原有周期运行。
 - 在聊天中编写的新策略会根据自身规则在图表上绘图。策略图层开关可以显示或隐藏这些图形，交易标记始终可见。
+
+- Windows 用户从 0.22.6 更新后，也能使用先前版本中的改进。代理运行期间可以添加其他账户。回退时，窗口会持续显示哪个程序正在占用安装目录。
 
 **v0.22.9-alpha（2026 年 12 月 4 日，macOS）：**
 
@@ -103,7 +105,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.23.0-alpha-mac-x64.dmg
 - **恢复窗口提示更准确：** 更新后，若仅失败一次，不再提示“连续三次启动失败”。启动早期中止时建议恢复上一版本；回退未完成时显示“请重试回退”；若电脑上没有旧版本，则如实说明且不再建议回退。
 - **包含 v0.22.7-alpha 变更：** 该版本未单独发布。应用内会显示“正在恢复旧版本”，回退成功后自动打开旧版本。订单备注不再显示账户类型。若应用关闭后回退失败，重新打开 Golden Breeze，再在恢复窗口中重试。
 
-**v0.22.6-alpha（2026 年 12 月 2 日，Windows x64 与 macOS；Windows x64 目前仍为此版本）：**
+**v0.22.6-alpha（2026 年 12 月 2 日，Windows x64 与 macOS）：**
 
 - **通过 MT5 执行订单：** 点击**“启动”**开启智能体会话。策略生成订单后，订单通过绑定的 Demo 或 Real 账户发送。账户类型会显示在智能体旁边。原先以“MT5 Demo”模式保存的智能体可继续运行。
 - **清晰的经纪商拒单信息：** 当经纪商拒绝订单时，控制台日志会显示具体原因与拒绝代码。
@@ -135,7 +137,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.23.0-alpha-mac-x64.dmg
 
 ## 反馈与合作
 
-遇到问题、有疑问或改进建议？请在 [GitHub Issues](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues) 提交。请注明准确版本（macOS 为 `0.23.0-alpha`，Windows 为 `0.22.6-alpha`）、操作系统、预期行为与实际表现，截图中请勿包含密码、API 密钥或账户号码。
+遇到问题、有疑问或改进建议？请在 [GitHub Issues](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues) 提交。请注明准确版本（`0.23.0-alpha`）、操作系统、预期行为与实际表现，截图中请勿包含密码、API 密钥或账户号码。
 
 我们欢迎围绕具体产品里程碑开展合作：
 - **交易接入与行情数据：** 交易平台、经纪商、自营交易公司连接器以及市场数据源。

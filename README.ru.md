@@ -10,21 +10,21 @@
 
 Настраивайте агентов и стратегии для счетов MetaTrader 5. В Пульте можно запускать и останавливать торговые сессии, видеть решения агентов, позиции и состояние счёта.
 
-[Веб-витрина (RU)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [Вебвітрина (UA)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [Web Showcase (EN)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [Выпуск v0.22.6-alpha (Windows)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha) · [Выпуск v0.23.0-alpha (macOS)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.23.0-alpha) · [История изменений (EN)](CHANGELOG.md) · [Первый запуск](docs/first-start.md) · [Состояние и развитие](docs/roadmap.md) · [Обратная связь и партнёрство](#обратная-связь-и-партнёрство)
+[Веб-витрина (RU)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [Вебвітрина (UA)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [Web Showcase (EN)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [Выпуск v0.23.0-alpha · Windows x64 и macOS](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.23.0-alpha) · [История изменений (EN)](CHANGELOG.md) · [Первый запуск](docs/first-start.md) · [Состояние и развитие](docs/roadmap.md) · [Обратная связь и партнёрство](#обратная-связь-и-партнёрство)
 
 ## Скачать
 
-Актуальные предварительные выпуски (канал `stable`): **[v0.23.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.23.0-alpha)** для macOS от 04.12.2026 и **[v0.22.6-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha)** для Windows x64 от 02.12.2026. Windows x64 пока остаётся на v0.22.6-alpha.
+Предварительный выпуск **[v0.23.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.23.0-alpha)** доступен в канале `stable` для Windows x64 и macOS (Apple Silicon и Intel).
 
 | Платформа | Установщик | Размер |
 |---|---|---|
-| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.22.6-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha.exe) | 389,7 МиБ (408 608 136 байт) |
+| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.23.0-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.23.0-alpha/GoldenBreeze-FirstInstall-0.23.0-alpha.exe) | 389,7 МиБ (408 676 626 байт) |
 | macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) или новее | [`GoldenBreeze-FirstInstall-0.23.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.23.0-alpha/GoldenBreeze-FirstInstall-0.23.0-alpha-mac-arm64.dmg) | 585,8 МиБ (614 232 109 байт) |
 | macOS — Intel, macOS 14.0 (Sonoma) или новее | [`GoldenBreeze-FirstInstall-0.23.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.23.0-alpha/GoldenBreeze-FirstInstall-0.23.0-alpha-mac-x64.dmg) | 624,3 МиБ (654 601 905 байт) |
 
 ```text
-GoldenBreeze-FirstInstall-0.22.6-alpha.exe
-09fea71eab709ccc2e84228764084d190037135d2707dc46d1d630d1a905d29f
+GoldenBreeze-FirstInstall-0.23.0-alpha.exe
+f303aec93f6e2a33483727095ad7e03592d8f38b464cc45c37d6431c224aae2a
 
 GoldenBreeze-FirstInstall-0.23.0-alpha-mac-arm64.dmg
 e766f608b6cdca2df0cf07cf24fbf071b92dc40f5b3ed4c0b779a6614c276928
@@ -44,7 +44,7 @@ GoldenBreeze-FirstInstall-0.23.0-alpha-mac-x64.dmg
 Windows (PowerShell):
 
 ```powershell
-Get-FileHash .\GoldenBreeze-FirstInstall-0.22.6-alpha.exe -Algorithm SHA256
+Get-FileHash .\GoldenBreeze-FirstInstall-0.23.0-alpha.exe -Algorithm SHA256
 ```
 
 macOS (Терминал):
@@ -86,10 +86,12 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.23.0-alpha-mac-x64.dmg
 
 ## Что нового в текущем выпуске
 
-**v0.23.0-alpha (04.12.2026, macOS):**
+**v0.23.0-alpha · Windows x64 и macOS**
 
 - На живом графике Пульта доступны таймфреймы от M1 до D1, восемь типов графика, индикаторы и полноэкранный режим. Пульт запоминает настройки графика каждого агента на этом компьютере. При переключении таймфрейма графика стратегия продолжает работать на своём.
 - Новые стратегии, написанные в чате, отображают на графике рисунок по своим правилам. Переключатель «Слои стратегии» показывает и скрывает рисунок. Отметки сделок остаются видны.
+
+- Обновление Windows с 0.22.6 также включает ранее выпущенные улучшения. Пока работает агент, можно добавить другой счёт. При возврате к предыдущей версии окно продолжает показывать, какая программа удерживает папку установки.
 
 **v0.22.9-alpha (04.12.2026, macOS):**
 
@@ -103,7 +105,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.23.0-alpha-mac-x64.dmg
 - **Точный текст окна восстановления:** после обновления окно больше не пишет «Три запуска подряд не удались» после одной неудачи. При раннем сбое запуска оно советует вернуть предыдущую версию; при незавершённом откате пишет «Повторите откат»; если прежней версии на компьютере нет, сообщает об этом и откат не предлагает.
 - **Изменения v0.22.7-alpha входят в этот выпуск:** v0.22.7-alpha не публиковался, поэтому пользователи macOS при обновлении с v0.22.6-alpha получают откат в собственном окне «Возвращаем прежнюю версию» с автоматическим открытием прежней версии, а комментарий к ордеру больше не указывает тип счёта. Если откат сорвался после закрытия программы, откройте Golden Breeze — окно восстановления предложит повторить откат.
 
-**v0.22.6-alpha (02.12.2026, Windows x64 и macOS; Windows x64 пока на этом выпуске):**
+**v0.22.6-alpha (02.12.2026, Windows x64 и macOS):**
 
 - **Исполнение через MT5:** кнопка **«Запустить»** запускает сессию агента. Когда стратегия формирует ордер, он направляется на привязанный счёт Demo или Real. Тип счёта отображается рядом с агентом. Ранее сохранённые агенты с режимом «MT5 Demo» продолжают работать.
 - **Прозрачные ответы брокера:** если брокер отклонил ордер, журнал Пульта показывает причину и код отказа.
@@ -135,7 +137,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.23.0-alpha-mac-x64.dmg
 
 ## Обратная связь и партнёрство
 
-Нашли ошибку, есть вопрос или предложение? Напишите в [GitHub Issues](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues). Укажите точную версию (`0.23.0-alpha` для macOS, `0.22.6-alpha` для Windows), платформу, ожидаемое и фактическое поведение; не прикладывайте к снимкам экрана пароли, API-ключи и номера счетов.
+Нашли ошибку, есть вопрос или предложение? Напишите в [GitHub Issues](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues). Укажите точную версию (`0.23.0-alpha`), платформу, ожидаемое и фактическое поведение; не прикладывайте к снимкам экрана пароли, API-ключи и номера счетов.
 
 Мы открыты к сотрудничеству вокруг конкретных этапов развития платформы:
 - **Интеграции и данные:** коннекторы к торговым платформам, брокерам, проп-компаниям и источникам котировок.
