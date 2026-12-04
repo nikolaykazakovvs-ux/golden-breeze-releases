@@ -10,21 +10,21 @@
 
 Configure agentes y estrategias para cuentas de MetaTrader 5. En el Panel de control puede iniciar y detener sesiones de trading y consultar las decisiones, las posiciones y el estado de la cuenta.
 
-[Escaparate web (EN)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [Escaparate web (UA)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [Escaparate web (RU)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [Lanzamiento v0.22.6-alpha (Windows)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha) · [Lanzamiento v0.23.0-alpha (macOS)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.23.0-alpha) · [Historial de cambios (EN)](CHANGELOG.md) · [Primer inicio (en inglés)](docs/en/first-start.md) · [Estado y hoja de ruta (en inglés)](docs/en/roadmap.md) · [Contacto y colaboración](#contacto-y-colaboración)
+[Escaparate web (EN)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [Escaparate web (UA)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [Escaparate web (RU)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [Lanzamiento v0.23.0-alpha · Windows x64 y macOS](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.23.0-alpha) · [Historial de cambios (EN)](CHANGELOG.md) · [Primer inicio (en inglés)](docs/en/first-start.md) · [Estado y hoja de ruta (en inglés)](docs/en/roadmap.md) · [Contacto y colaboración](#contacto-y-colaboración)
 
 ## Descargar
 
-Versiones preliminares actuales (canal `stable`): **[v0.23.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.23.0-alpha)** para macOS, publicada el 4 de diciembre de 2026, y **[v0.22.6-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.22.6-alpha)** para Windows x64, publicada el 2 de diciembre de 2026. Windows x64 sigue por ahora en v0.22.6-alpha.
+La versión preliminar **[v0.23.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.23.0-alpha)** está disponible en el canal `stable` para Windows x64 y macOS (Apple Silicon e Intel).
 
 | Plataforma | Instalador | Tamaño |
 |---|---|---|
-| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.22.6-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.22.6-alpha/GoldenBreeze-FirstInstall-0.22.6-alpha.exe) | 389,7 MiB (408 608 136 bytes) |
+| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.23.0-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.23.0-alpha/GoldenBreeze-FirstInstall-0.23.0-alpha.exe) | 389,7 MiB (408 676 626 bytes) |
 | macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) o posterior | [`GoldenBreeze-FirstInstall-0.23.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.23.0-alpha/GoldenBreeze-FirstInstall-0.23.0-alpha-mac-arm64.dmg) | 585,8 MiB (614 232 109 bytes) |
 | macOS — Intel, macOS 14.0 (Sonoma) o posterior | [`GoldenBreeze-FirstInstall-0.23.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.23.0-alpha/GoldenBreeze-FirstInstall-0.23.0-alpha-mac-x64.dmg) | 624,3 MiB (654 601 905 bytes) |
 
 ```text
-GoldenBreeze-FirstInstall-0.22.6-alpha.exe
-09fea71eab709ccc2e84228764084d190037135d2707dc46d1d630d1a905d29f
+GoldenBreeze-FirstInstall-0.23.0-alpha.exe
+f303aec93f6e2a33483727095ad7e03592d8f38b464cc45c37d6431c224aae2a
 
 GoldenBreeze-FirstInstall-0.23.0-alpha-mac-arm64.dmg
 e766f608b6cdca2df0cf07cf24fbf071b92dc40f5b3ed4c0b779a6614c276928
@@ -44,7 +44,7 @@ Antes de ejecutar el instalador, compruebe su suma `SHA-256` con el bloque de su
 Windows (PowerShell):
 
 ```powershell
-Get-FileHash .\GoldenBreeze-FirstInstall-0.22.6-alpha.exe -Algorithm SHA256
+Get-FileHash .\GoldenBreeze-FirstInstall-0.23.0-alpha.exe -Algorithm SHA256
 ```
 
 macOS (Terminal):
@@ -86,10 +86,12 @@ El Panel de Control separa la parada normal, la gestión de posiciones y el apag
 
 ## Novedades de esta versión
 
-**v0.23.0-alpha (4 de diciembre de 2026, macOS):**
+**v0.23.0-alpha · Windows x64 y macOS**
 
 - El gráfico en tiempo real del panel de control permite elegir intervalos de M1 a D1, ocho tipos de gráfico, indicadores y un modo de pantalla completa. La vista de cada agente se guarda en este equipo. Cambiar el intervalo del gráfico mantiene el intervalo propio de la estrategia.
 - Las nuevas estrategias escritas en el chat dibujan en el gráfico según sus propias reglas. El control de capas de la estrategia permite mostrar u ocultar el dibujo. Las marcas de las operaciones siguen visibles.
+
+- Al actualizar Windows desde la versión 0.22.6 también se incorporan mejoras de versiones anteriores. Se puede añadir otra cuenta mientras un agente está activo. Al volver a la versión anterior, la ventana sigue indicando qué programa mantiene abierta la carpeta de instalación.
 
 **v0.22.9-alpha (4 de diciembre de 2026, macOS):**
 
@@ -103,7 +105,7 @@ El Panel de Control separa la parada normal, la gestión de posiciones y el apag
 - **Texto exacto en la ventana de recuperación:** tras una actualización, ya no indica tres inicios fallidos seguidos cuando solo falló uno. Si el inicio falla al principio, recomienda volver a la versión anterior; si la reversión no terminó, dice «Repita la reversión»; si no hay versión anterior instalada, lo indica y no sugiere revertir.
 - **Cambios de v0.22.7-alpha incluidos:** v0.22.7-alpha no se publicó; al actualizar en macOS desde v0.22.6-alpha, la reversión ocurre en la ventana «Volvemos a la versión anterior» con reapertura automática y el comentario de la orden ya no indica el tipo de cuenta. Si la reversión falla tras cerrar la app, abra Golden Breeze para repetirla.
 
-**v0.22.6-alpha (2 de diciembre de 2026, Windows x64 y macOS; Windows x64 sigue en esta versión):**
+**v0.22.6-alpha (2 de diciembre de 2026, Windows x64 y macOS):**
 
 - **Ejecución mediante MT5:** pulse **«Iniciar»** para iniciar la sesión del agente. Cuando la estrategia genera una orden, se envía a la cuenta Demo o Real vinculada. El tipo de cuenta aparece junto al agente. Los agentes guardados en modo «MT5 Demo» siguen funcionando.
 - **Rechazos claros del bróker:** si el bróker rechaza una orden, el registro del Panel muestra el motivo y el código de rechazo.
@@ -135,7 +137,7 @@ El historial completo desde `v0.16.0-alpha` está en [CHANGELOG.md (EN)](CHANGEL
 
 ## Contacto y colaboración
 
-¿Encontró un error, tiene una pregunta o una sugerencia? Abra un ticket en [GitHub Issues](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues). Indique la versión exacta (`0.23.0-alpha` en macOS, `0.22.6-alpha` en Windows), plataforma, comportamiento esperado y real; no incluya contraseñas, claves API ni números de cuenta en las capturas.
+¿Encontró un error, tiene una pregunta o una sugerencia? Abra un ticket en [GitHub Issues](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues). Indique la versión exacta (`0.23.0-alpha`), plataforma, comportamiento esperado y real; no incluya contraseñas, claves API ni números de cuenta en las capturas.
 
 Estamos abiertos a colaborar en hitos concretos de la plataforma:
 - **Integraciones y datos:** conectores para plataformas de trading, brókeres, empresas de fondeo y fuentes de cotizaciones.
