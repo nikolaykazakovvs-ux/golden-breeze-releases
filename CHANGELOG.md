@@ -6,7 +6,7 @@ Full release packages and checksums are available on [GitHub Releases](https://g
 
 ## [v0.23.1-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.23.1-alpha) — 2026-12-05
 
-*Platforms: macOS (Apple Silicon, Intel). Windows x64 continues on `v0.23.0-alpha`.*
+*Platforms: Windows x64, macOS (Apple Silicon, Intel).*
 
 ### Fixed
 - Checking a running account in Settings keeps the agent's active connection.
