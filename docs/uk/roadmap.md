@@ -8,7 +8,7 @@ Golden Breeze — платформа для трейдингу, де кільк�
 
 ## Доступно у випуску
 
-Попередні випуски в каналі `stable`: **[v0.23.1-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.23.1-alpha)** для Windows x64 і **[v0.23.1-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.23.1-alpha)** для macOS (Apple Silicon та Intel).
+Попередні випуски в каналі `stable`: **[v0.24.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.24.0-alpha)** для Windows x64 і **[v0.24.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.24.0-alpha)** для macOS (Apple Silicon та Intel).
 
 - **Графік MT5 і розбір рішень.** У версії 0.23.0 можна змінювати таймфрейм від M1 до D1, додавати індикатори й показувати або приховувати побудови стратегії.
 - **Торговий агент.** У Студії задаються стратегія, інструмент, рахунок і ліміти ризику. У Пульті кнопка **«Запустити»** дозволяє агенту надсилати ордери через прив’язаний рахунок. Підтримуються рахунки MetaTrader 5 (MT5) типів Demo і Real. Якщо увійти до кабінету FTMO, застосовуються правила ризику програми FTMO.
