@@ -1,8 +1,23 @@
 # Changelog
 
-User-facing release history for published Golden Breeze releases from `v0.16.0-alpha` through `v0.23.1-alpha` (`stable` channel). Dates reflect public GitHub Releases publication dates.
+User-facing release history for published Golden Breeze releases from `v0.16.0-alpha` through `v0.24.0-alpha` (`stable` channel). Dates reflect public GitHub Releases publication dates.
 
 Full release packages and checksums are available on [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).
+
+## [v0.24.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.24.0-alpha) — 2026-12-07
+
+*Platforms: Windows x64, macOS (Apple Silicon, Intel).*
+
+### Added
+- Settings -> Cores -> OpenRouter API now lists `openrouter/free` as the zero-cost model option (requiring a free key, without paid model fallback).
+
+### Changed
+- The Windows update and rollback window uses a frameless card matching the Golden Breeze light theme with step progress and full DPI redraw.
+
+### Fixed
+- On FTMO MT5 accounts, market-data projection, readiness checks, and strategy validators preserve pre-break closed bars across confirmed session breaks and scheduled maintenance windows while rejecting unexpected gaps during trading hours.
+- Safe stop verifies managed positions across every connected account before permitting an update.
+- Rollback checks and error reporting are strengthened on both macOS and Windows, and `gb-swap.exe` retries transient file locks when writing `journal.json`.
 
 ## [v0.23.1-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.23.1-alpha) — 2026-12-05
 
