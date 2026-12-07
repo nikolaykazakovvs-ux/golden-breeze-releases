@@ -88,8 +88,10 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.24.0-alpha-mac-x64.dmg
 
 **v0.24.0-alpha · Windows x64 · macOS（Apple Silicon 和 Intel）**
 
-- 在设置中检查运行中的账户时，保持智能体的活动连接不断开。
-- 版本回退窗口现在完整显示说明文字与进度条。
+- 设置 → 核心 → OpenRouter API 新增 `openrouter/free` 免费起步选项（需要 API 密钥，不会暗中替换为付费模型）。
+- FTMO MT5 账户在已确认的休市时段和计划维护窗口期间保留已收盘 K 线，同时拒绝交易时段内的异常缺口。
+- 安全停止会在执行更新前检查所有已连接账户的受管持仓。
+- Windows 更新与版本回退窗口采用无边框应用卡片样式，macOS 和 Windows 的回退校验与可靠性进一步增强。
 
 **v0.23.0-alpha · Windows x64 与 macOS**
 

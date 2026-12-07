@@ -88,8 +88,10 @@ O Painel de Controle separa a parada normal, a gestão de posições e o desliga
 
 **v0.24.0-alpha · Windows x64 · macOS (Apple Silicon e Intel)**
 
-- Verificar uma conta em execução nas Configurações mantém ativa a conexão do agente.
-- A janela de reversão para a versão anterior agora exibe o texto e a barra de progresso por completo.
+- Em Configurações → Núcleos → OpenRouter API foi adicionada a opção `openrouter/free` para início gratuito (requer chave de API, sem troca para modelo pago).
+- Em contas FTMO MT5, as barras fechadas são preservadas durante intervalos confirmados de sessão e janelas de manutenção, rejeitando lacunas inesperadas na sessão aberta.
+- A parada segura verifica as posições gerenciadas em todas as contas conectadas antes de iniciar uma atualização.
+- No Windows, a janela de atualização e reversão usa o cartão no estilo do aplicativo, e as verificações de reversão foram reforçadas no macOS e Windows.
 
 **v0.23.0-alpha · Windows x64 e macOS**
 

@@ -88,8 +88,10 @@ The Control Desk separates normal stopping, position management, and emergency s
 
 **v0.24.0-alpha · Windows x64 · macOS (Apple Silicon and Intel)**
 
-- Checking a running account in Settings keeps the agent's active connection.
-- The rollback window now shows the full text and progress bar.
+- Settings -> Cores -> OpenRouter API now includes `openrouter/free` for a zero-cost start (API key required; never falls back to a paid model).
+- FTMO MT5 accounts preserve closed market bars across confirmed session breaks and scheduled maintenance windows while rejecting unexpected intraday gaps.
+- Safe stop checks managed positions across every connected account before starting an update.
+- On Windows, the update and rollback window uses the frameless app card theme, and rollback verification and journal lock handling are strengthened on macOS and Windows.
 
 **v0.23.0-alpha · Windows x64 and macOS**
 

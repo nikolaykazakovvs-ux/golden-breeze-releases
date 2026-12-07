@@ -88,8 +88,10 @@ El Panel de Control separa la parada normal, la gestión de posiciones y el apag
 
 **v0.24.0-alpha · Windows x64 · macOS (Apple Silicon e Intel)**
 
-- Comprobar una cuenta en ejecución en Ajustes mantiene activa la conexión del agente.
-- La ventana de reversión a la versión anterior ahora muestra completos el texto y la barra de progreso.
+- En Ajustes → Núcleos → OpenRouter API se añade `openrouter/free` para empezar sin coste (requiere clave API, sin sustitución por modelos de pago).
+- Las cuentas FTMO MT5 conservan las barras cerradas durante descansos confirmados de sesión y ventanas de mantenimiento, rechazando huecos inesperados en sesión abierta.
+- La detención segura comprueba las posiciones gestionadas de todas las cuentas conectadas antes de actualizar.
+- En Windows la ventana de actualización y reversión adopta el diseño en tarjeta de la aplicación, y las comprobaciones de reversión se refuerzan en macOS y Windows.
 
 **v0.23.0-alpha · Windows x64 y macOS**
 
