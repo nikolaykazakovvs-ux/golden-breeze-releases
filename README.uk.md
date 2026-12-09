@@ -10,27 +10,27 @@
 
 Налаштовуйте агентів і стратегії для рахунків MetaTrader 5. З Пульта можна запускати й зупиняти торгові сесії, бачити рішення агентів, позиції та стан рахунку.
 
-[Вебвітрина (UA)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [Web Showcase (EN)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [Вебвітрина (RU)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [Випуск v0.24.0-alpha · Windows x64](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.24.0-alpha) · [Випуск v0.24.0-alpha · macOS](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.24.0-alpha) · [Історія змін (EN)](CHANGELOG.md) · [Перший запуск](docs/uk/first-start.md) · [Стан і розвиток](docs/uk/roadmap.md) · [Зворотний зв'язок і партнерство](#зворотний-звязок-і-партнерство)
+[Вебвітрина (UA)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [Web Showcase (EN)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [Вебвітрина (RU)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [Випуск v0.25.2-alpha · Windows x64](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.25.2-alpha) · [Випуск v0.26.0-alpha · macOS](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.26.0-alpha) · [Історія змін (EN)](CHANGELOG.md) · [Перший запуск](docs/uk/first-start.md) · [Стан і розвиток](docs/uk/roadmap.md) · [Зворотний зв'язок і партнерство](#зворотний-звязок-і-партнерство)
 
 ## Завантажити
 
-Попередні випуски в каналі `stable`: **[v0.24.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.24.0-alpha)** для Windows x64 і **[v0.24.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.24.0-alpha)** для macOS (Apple Silicon та Intel).
+Попередні випуски в каналі `stable`: **[v0.25.2-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.25.2-alpha)** для Windows x64 і **[v0.26.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.26.0-alpha)** для macOS (Apple Silicon та Intel).
 
 | Платформа | Інсталятор | Розмір |
 |---|---|---|
-| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.24.0-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.24.0-alpha/GoldenBreeze-FirstInstall-0.24.0-alpha.exe) | 389,9 МіБ (408 799 927 байтів) |
-| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) або новіша | [`GoldenBreeze-FirstInstall-0.24.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.24.0-alpha/GoldenBreeze-FirstInstall-0.24.0-alpha-mac-arm64.dmg) | 586,1 МіБ (614 590 064 байтів) |
-| macOS — Intel, macOS 14.0 (Sonoma) або новіша | [`GoldenBreeze-FirstInstall-0.24.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.24.0-alpha/GoldenBreeze-FirstInstall-0.24.0-alpha-mac-x64.dmg) | 624,5 МіБ (654 828 583 байтів) |
+| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.25.2-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.25.2-alpha/GoldenBreeze-FirstInstall-0.25.2-alpha.exe) | 389,9 МіБ (408 837 340 байтів) |
+| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) або новіша | [`GoldenBreeze-FirstInstall-0.26.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.0-alpha/GoldenBreeze-FirstInstall-0.26.0-alpha-mac-arm64.dmg) | 586,5 МіБ (614 997 935 байтів) |
+| macOS — Intel, macOS 14.0 (Sonoma) або новіша | [`GoldenBreeze-FirstInstall-0.26.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.0-alpha/GoldenBreeze-FirstInstall-0.26.0-alpha-mac-x64.dmg) | 624,6 МіБ (654 978 133 байтів) |
 
 ```text
-GoldenBreeze-FirstInstall-0.24.0-alpha.exe
-42e27a0d05e29fa48db6e33d822b4923a604b7d180246d064ca6fa57a407cb88
+GoldenBreeze-FirstInstall-0.25.2-alpha.exe
+48cfcb8abc20377abb9ced7a6e78992f6a023ca95e8b60d8ed081d729970fd48
 
-GoldenBreeze-FirstInstall-0.24.0-alpha-mac-arm64.dmg
-4bc6e6f2fd979c1bac8cf7d12266b972126f01caf0e24effbb08968d299cb082
+GoldenBreeze-FirstInstall-0.26.0-alpha-mac-arm64.dmg
+b0512dda538a618f1c21bc340e9dd5dcc30704fe4a9127c0e2556b9ae506c63e
 
-GoldenBreeze-FirstInstall-0.24.0-alpha-mac-x64.dmg
-58ec6359efab4423b607a10943521ca12fe32d5675ae065a6ef3138d92103d41
+GoldenBreeze-FirstInstall-0.26.0-alpha-mac-x64.dmg
+320c3281be9fa4a3e3fc13accf11053dc7e4e94de6622baa440e21f899d96b09
 ```
 
 Не знаєте, який у вас Mac? Відкрийте меню Apple → «Про цей Mac»: чип Apple (M1 і новіше) — це Apple Silicon, процесор Intel — Intel. Архіви **Source code**, які автоматично створює GitHub, не є інсталятором програми.
@@ -44,14 +44,14 @@ GoldenBreeze-FirstInstall-0.24.0-alpha-mac-x64.dmg
 Windows (PowerShell):
 
 ```powershell
-Get-FileHash .\GoldenBreeze-FirstInstall-0.24.0-alpha.exe -Algorithm SHA256
+Get-FileHash .\GoldenBreeze-FirstInstall-0.25.2-alpha.exe -Algorithm SHA256
 ```
 
 macOS (Термінал):
 
 ```bash
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.24.0-alpha-mac-arm64.dmg
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.24.0-alpha-mac-x64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.26.0-alpha-mac-arm64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.26.0-alpha-mac-x64.dmg
 ```
 
 **Windows:** інсталятор `.exe` не підписано платним сертифікатом Authenticode, тому Windows SmartScreen може показати попередження. Якщо `SHA-256` збігся, натисніть *«Докладніше» → «Усе одно виконати»*. У Windows 11 з активним *Smart App Control* непідписані файли блокуються системою.
@@ -85,6 +85,19 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.24.0-alpha-mac-x64.dmg
 - **Інтерфейс та обслуговування:** перемикання мов (`RU` · `UA` · `EN`), світла й темна теми, фонове оновлення за кнопкою **«Оновити»** з відкатом у разі збою та надсилання знеособленого діагностичного звіту (`#GB-XXXXXX`) із вікна «Про програму».
 
 ## Що нового в поточному випуску
+
+**v0.26.0-alpha · macOS (Apple Silicon та Intel)**
+
+- Пульт зібрано з двох колонок карток, які можна перетягувати (рахунок і керування, жива котирування, контекст ринку й сесії, позиції та заявки, робота й рішення агента, журнал подій); торгові агенти винесено другим рівнем у ліве меню.
+- Пам’ять показується за обраним агентом (пам’ять агента, загальний огляд, архів без прив’язки) з датою, часовим поясом, номером угоди та причиною кожного рішення; чат з агентом читає лише його рішення, доки явно не названо іншого.
+- Картка графіка за відсутності даних називає точну причину й пропонує дію; картки LLM-провайдерів показують «підключено» (зелений) або «не підключено» з причиною (червоний).
+- Виправлення: «Запустити» більше не скидає підтверджену готовність, агент із невідомим статусом показується як «немає даних», а не «готовий», суворіше перевіряється прив’язка термінала MT5 після його оновлення, а в текстах помилок брокера в пам’яті приховано номери рахунків і шляхи.
+- Для macOS також розпізнаються запущений термінал MetaTrader 5 під Wine 11.7 та оновлений офіційний пакет MetaTrader 5.
+
+**v0.25.2-alpha · Windows x64**
+
+- У Налаштуваннях і Студії → Ядро показано рекомендації моделей CLI за реальними вимірами (якість, вкладання в бюджет таймфрейму, стан квоти) та явну кнопку «Виміряти»; обрана вами модель автоматично не підміняється.
+- Запуск безперервного спостереження використовує обраного агента, навіть якщо раніше обраного агента видалено; якщо агента не обрано, запит відхиляється, а спостереження не дає права на торгівлю.
 
 **v0.24.0-alpha · Windows x64 · macOS (Apple Silicon та Intel)**
 
@@ -144,7 +157,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.24.0-alpha-mac-x64.dmg
 
 ## Зворотний зв'язок і партнерство
 
-Знайшли помилку, маєте запитання чи пропозицію? Напишіть у [GitHub Issues](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues). Вкажіть точну версію (`0.24.0-alpha` на Windows або `0.24.0-alpha` на macOS), платформу, очікувану й фактичну поведінку; не додавайте до знімків екрана паролі, API-ключі та номери рахунків.
+Знайшли помилку, маєте запитання чи пропозицію? Напишіть у [GitHub Issues](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues). Вкажіть точну версію (`0.25.2-alpha` на Windows або `0.26.0-alpha` на macOS), платформу, очікувану й фактичну поведінку; не додавайте до знімків екрана паролі, API-ключі та номери рахунків.
 
 Ми відкриті до співпраці навколо конкретних етапів розвитку платформи:
 - **Інтеграції та дані:** конектори до торгових платформ, брокерів, проп-компаній і джерел котирувань.
