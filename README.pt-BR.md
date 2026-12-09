@@ -10,27 +10,27 @@
 
 Configure agentes e estratégias para contas do MetaTrader 5. No Painel de controle, você pode iniciar e encerrar sessões de trading e acompanhar as decisões dos agentes, as posições e o estado da conta.
 
-[Vitrine Web (EN)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [Vitrine Web (UA)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [Vitrine Web (RU)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [Versão v0.24.0-alpha · Windows x64](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.24.0-alpha) · [Versão v0.24.0-alpha · macOS](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.24.0-alpha) · [Histórico de mudanças (EN)](CHANGELOG.md) · [Primeiro início (em inglês)](docs/en/first-start.md) · [Status e Roadmap (em inglês)](docs/en/roadmap.md) · [Feedback e parcerias](#feedback-e-parcerias)
+[Vitrine Web (EN)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [Vitrine Web (UA)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [Vitrine Web (RU)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [Versão v0.25.2-alpha · Windows x64](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.25.2-alpha) · [Versão v0.26.0-alpha · macOS](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.26.0-alpha) · [Histórico de mudanças (EN)](CHANGELOG.md) · [Primeiro início (em inglês)](docs/en/first-start.md) · [Status e Roadmap (em inglês)](docs/en/roadmap.md) · [Feedback e parcerias](#feedback-e-parcerias)
 
 ## Download
 
-As versões preliminares estão disponíveis no canal `stable`: **[v0.24.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.24.0-alpha)** para Windows x64 e **[v0.24.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.24.0-alpha)** para macOS (Apple Silicon e Intel).
+As versões preliminares estão disponíveis no canal `stable`: **[v0.25.2-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.25.2-alpha)** para Windows x64 e **[v0.26.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.26.0-alpha)** para macOS (Apple Silicon e Intel).
 
 | Plataforma | Instalador | Tamanho |
 |---|---|---|
-| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.24.0-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.24.0-alpha/GoldenBreeze-FirstInstall-0.24.0-alpha.exe) | 389,9 MiB (408.799.927 bytes) |
-| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) ou posterior | [`GoldenBreeze-FirstInstall-0.24.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.24.0-alpha/GoldenBreeze-FirstInstall-0.24.0-alpha-mac-arm64.dmg) | 586,1 MiB (614.590.064 bytes) |
-| macOS — Intel, macOS 14.0 (Sonoma) ou posterior | [`GoldenBreeze-FirstInstall-0.24.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.24.0-alpha/GoldenBreeze-FirstInstall-0.24.0-alpha-mac-x64.dmg) | 624,5 MiB (654.828.583 bytes) |
+| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.25.2-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.25.2-alpha/GoldenBreeze-FirstInstall-0.25.2-alpha.exe) | 389,9 MiB (408.837.340 bytes) |
+| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) ou posterior | [`GoldenBreeze-FirstInstall-0.26.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.0-alpha/GoldenBreeze-FirstInstall-0.26.0-alpha-mac-arm64.dmg) | 586,5 MiB (614.997.935 bytes) |
+| macOS — Intel, macOS 14.0 (Sonoma) ou posterior | [`GoldenBreeze-FirstInstall-0.26.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.0-alpha/GoldenBreeze-FirstInstall-0.26.0-alpha-mac-x64.dmg) | 624,6 MiB (654.978.133 bytes) |
 
 ```text
-GoldenBreeze-FirstInstall-0.24.0-alpha.exe
-42e27a0d05e29fa48db6e33d822b4923a604b7d180246d064ca6fa57a407cb88
+GoldenBreeze-FirstInstall-0.25.2-alpha.exe
+48cfcb8abc20377abb9ced7a6e78992f6a023ca95e8b60d8ed081d729970fd48
 
-GoldenBreeze-FirstInstall-0.24.0-alpha-mac-arm64.dmg
-4bc6e6f2fd979c1bac8cf7d12266b972126f01caf0e24effbb08968d299cb082
+GoldenBreeze-FirstInstall-0.26.0-alpha-mac-arm64.dmg
+b0512dda538a618f1c21bc340e9dd5dcc30704fe4a9127c0e2556b9ae506c63e
 
-GoldenBreeze-FirstInstall-0.24.0-alpha-mac-x64.dmg
-58ec6359efab4423b607a10943521ca12fe32d5675ae065a6ef3138d92103d41
+GoldenBreeze-FirstInstall-0.26.0-alpha-mac-x64.dmg
+320c3281be9fa4a3e3fc13accf11053dc7e4e94de6622baa440e21f899d96b09
 ```
 
 Não sabe qual é o seu Mac? Abra o menu Apple → «Sobre Este Mac»: chip Apple (M1 ou mais recente) usa Apple Silicon; processador Intel usa Intel. Os arquivos **Source code** criados automaticamente pelo GitHub não são instaladores do programa.
@@ -44,14 +44,14 @@ Antes de executar o instalador, confira o `SHA-256` do arquivo baixado no bloco 
 Windows (PowerShell):
 
 ```powershell
-Get-FileHash .\GoldenBreeze-FirstInstall-0.24.0-alpha.exe -Algorithm SHA256
+Get-FileHash .\GoldenBreeze-FirstInstall-0.25.2-alpha.exe -Algorithm SHA256
 ```
 
 macOS (Terminal):
 
 ```bash
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.24.0-alpha-mac-arm64.dmg
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.24.0-alpha-mac-x64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.26.0-alpha-mac-arm64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.26.0-alpha-mac-x64.dmg
 ```
 
 **Windows:** o instalador `.exe` não tem certificado pago Authenticode, então o Windows SmartScreen pode exibir um alerta. Com o `SHA-256` conferido, clique em *«Mais informações» → «Executar assim mesmo»*. No Windows 11 com *Smart App Control* ativo, arquivos sem assinatura são bloqueados pelo sistema.
@@ -85,6 +85,19 @@ O Painel de Controle separa a parada normal, a gestão de posições e o desliga
 - **Interface e manutenção:** interface trilíngue (`RU` · `UA` · `EN`), temas claro e escuro, atualização em segundo plano por **«Atualizar»** com reversão em caso de falha e envio de relatório de diagnóstico anonimizado (`#GB-XXXXXX`) pela janela «Sobre».
 
 ## Novidades desta versão
+
+**v0.26.0-alpha · macOS (Apple Silicon e Intel)**
+
+- O Painel de controle foi reorganizado em duas colunas de cartões arrastáveis (conta e controle, cotação ao vivo, contexto de mercado e sessão, posições e ordens, trabalho e decisões do agente, registro de eventos); os agentes de trading ficam em um segundo nível do menu à esquerda.
+- A memória é exibida por agente selecionado (memória do agente, visão geral, arquivo sem vínculo) com data, fuso horário, número da operação e motivo de cada decisão; o chat com o agente lê apenas as decisões dele até que outro seja nomeado.
+- O cartão do gráfico informa o motivo exato quando não há dados e sugere uma ação; os cartões de provedores de LLM mostram conectado (verde) ou não conectado com o motivo (vermelho).
+- Correções: «Iniciar» não zera mais a prontidão confirmada, um agente com status desconhecido mostra «sem dados» em vez de «pronto», a revinculação do terminal MT5 após sua atualização é verificada com mais rigor e os textos de erro da corretora na memória ocultam números de conta e caminhos.
+- No macOS também são reconhecidos um terminal MetaTrader 5 em execução sob o Wine 11.7 e o pacote oficial atualizado do MetaTrader 5.
+
+**v0.25.2-alpha · Windows x64**
+
+- Em Configurações e Studio → Núcleo aparecem recomendações de modelos CLI baseadas em medições reais (qualidade, ajuste ao orçamento do timeframe, estado da cota) com um botão explícito «Medir»; o modelo escolhido por você não é substituído automaticamente.
+- O início da observação contínua usa o agente selecionado mesmo que o agente escolhido antes tenha sido excluído; sem agente selecionado, a solicitação é recusada e a observação não autoriza negociar.
 
 **v0.24.0-alpha · Windows x64 · macOS (Apple Silicon e Intel)**
 
@@ -144,7 +157,7 @@ O histórico completo desde `v0.16.0-alpha` está em [CHANGELOG.md (EN)](CHANGEL
 
 ## Feedback e parcerias
 
-Encontrou um erro, tem uma dúvida ou sugestão? Abra um chamado no [GitHub Issues](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues). Informe a versão exata (`0.24.0-alpha` no Windows ou `0.24.0-alpha` no macOS), a plataforma, o comportamento esperado e o real; remova senhas, chaves de API e números de conta das capturas de tela.
+Encontrou um erro, tem uma dúvida ou sugestão? Abra um chamado no [GitHub Issues](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues). Informe a versão exata (`0.25.2-alpha` no Windows ou `0.26.0-alpha` no macOS), a plataforma, o comportamento esperado e o real; remova senhas, chaves de API e números de conta das capturas de tela.
 
 Estamos abertos a parcerias em entregas concretas da plataforma:
 - **Integrações e dados:** conectores para plataformas de trading, corretoras, prop firms e feeds de cotações.

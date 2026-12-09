@@ -1,8 +1,52 @@
 # Changelog
 
-User-facing release history for published Golden Breeze releases from `v0.16.0-alpha` through `v0.24.0-alpha` (`stable` channel). Dates reflect public GitHub Releases publication dates.
+User-facing release history for published Golden Breeze releases from `v0.16.0-alpha` through `v0.26.0-alpha` (`stable` channel). Dates reflect public GitHub Releases publication dates.
 
 Full release packages and checksums are available on [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).
+
+## [v0.26.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.26.0-alpha) — 2026-12-09
+
+*Platforms: macOS (Apple Silicon, Intel).*
+
+### Added
+- The Control Desk is rebuilt from two columns of draggable cards: Account and control, Live quote, Market and session context, Positions and orders, Agent work and decisions, and Event log. Trading agents sit in a second-level menu on the left.
+- Memory is shown for the selected agent in three areas (Agent memory, General overview, Unassigned archive), with one row of counters and compact entries showing date, time and time zone, trade number, the reason for the decision and, separately, the reason for execution or refusal; older entries load on demand.
+- A chat with a trading agent reads that agent's decisions and results only, until another agent is named explicitly.
+- When there is no data, the chart card names the exact reason and offers an action: wait, reconnect the account, or open settings.
+- The server gives the Control Desk the agent's work phase (starting, running, stopping, position protection only), a risk summary for any account and the moment of the account snapshot.
+- Decision reasons in Memory, the state of the one-off market review and the reasons in the readiness row are shown in words in three languages; the original server text stays in the tooltip and in Details.
+
+### Changed
+- The Account and control card is compact: a one-line header, a Balance / Equity / Open PnL / Daily limit grid, a single readiness row with a list of checks (the time of the last check comes first) and two buttons, Prepare and Start; after launch only Stop remains. Operation results moved to the decisions card.
+- Studio has a single execution mode, trading through the connected account, and no mode selector. An agent saved earlier in observation mode or with execution switched off keeps showing its previous mode and moves to trading only through an explicit button.
+- The chart header no longer shows the strategy name or the Beginner / Pro switch; it has two menus, Layers and indicators and Chart view, and a separate Full screen button.
+- LLM provider cards in Settings are green when connected and red with a plain-language reason when not. A key that is saved but not verified does not count as connected.
+- MT5 account fields in Settings and the market selection block in Studio share one grid and stay aligned on narrow widths and when the language changes.
+
+### Fixed
+- Pressing Start no longer resets confirmed readiness to not ready, and a completed Prepare step no longer asks for repetition because of a stale cache; the launch itself still re-checks the conditions live. A lost account session immediately cancels a completed Prepare step.
+- An agent whose status could not be computed is shown as no data, not as ready.
+- The reason market reading stopped is no longer lost: after the observer fails, the pause names the last reason.
+- Re-binding the MT5 terminal after its update accepts only the same generation with all fields equal, or the next generation with a changed terminal file. The terminal and data directory paths must stay as saved; a hard link, symbolic link or reparse point is refused. After a refusal the account process does not stay connected to the terminal and its session is treated as lost.
+- Reconnecting after an accepted terminal update no longer fails with a configuration conflict, and a chart session refresh no longer queues behind a trading call.
+- Polling the Control Desk while the agent is stopped no longer reads the terminal or writes risk state on every request; the risk summary is built from the current account connection and does not show numbers from a previous one.
+- Broker error texts in decision memory hide account numbers and paths, including paths with spaces; the message after a path stays readable.
+- The Memory feed no longer loses or duplicates entries during background refresh and does not bring back the Load more button after the end of the feed.
+- An LLM provider card follows the fresh server answer: red right after signing out of the CLI, green after signing in.
+- macOS: the updated official MetaTrader 5 package is recognised and the terminal is verified to start after LiveUpdate before a new account terminal is prepared.
+- macOS: with the Wine 11.7 of MetaTrader 5.app, a running terminal copy is recognised, so the check that exactly one terminal of the account is running no longer fails for a terminal that is running and readable.
+- *Note:* `v0.25.0-alpha`, `v0.25.1-alpha` and `v0.25.2-alpha` were not published for macOS, so their macOS user-facing changes arrive with this release.
+
+## [v0.25.2-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.25.2-alpha) — 2026-12-09
+
+*Platforms: Windows x64.*
+
+### Added
+- Settings and Studio → Core show CLI model recommendations with an explanation based on measured results (quality on reference scenarios, fit to the timeframe budget and quota state) and an explicit Measure button; the model you selected is never replaced automatically.
+
+### Fixed
+- Starting continuous observation uses the selected agent, even after a previously selected agent is deleted. If no agent is selected, the request is refused. Observation does not authorize trading.
+- *Note:* `v0.25.0-alpha` and `v0.25.1-alpha` were not published, so their Windows user-facing changes arrive with this release.
 
 ## [v0.24.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.24.0-alpha) — 2026-12-07
 
