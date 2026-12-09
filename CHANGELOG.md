@@ -1,8 +1,15 @@
 # Changelog
 
-User-facing release history for published Golden Breeze releases from `v0.16.0-alpha` through `v0.26.0-alpha` (`stable` channel). Dates reflect public GitHub Releases publication dates.
+User-facing release history for published Golden Breeze releases from `v0.16.0-alpha` through `v0.26.1-alpha` (`stable` channel). Dates reflect public GitHub Releases publication dates.
 
 Full release packages and checksums are available on [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).
+
+## [v0.26.1-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.26.1-alpha) — 2026-12-09
+
+*Platforms: macOS (Apple Silicon, Intel).*
+
+### Fixed
+- A MetaTrader copy started by the program no longer opens as a black window with a white corner. Under Wine the terminal was created minimized, which Wine shows on the Mac screen while Windows keeps it iconic, so MetaTrader never laid its window out. The copy is now started with a normal, non-activating window, and a copy whose saved window state is minimized gets a normal placement on the primary work area before the start. A placement the user set is not touched.
 
 ## [v0.26.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.26.0-alpha) — 2026-12-09
 
