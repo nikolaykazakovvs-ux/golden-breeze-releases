@@ -1,8 +1,48 @@
 # Changelog
 
-User-facing release history for published Golden Breeze releases from `v0.16.0-alpha` through `v0.26.1-alpha` (`stable` channel). Dates reflect public GitHub Releases publication dates.
+User-facing release history for published Golden Breeze releases from `v0.16.0-alpha` through `v0.27.0-alpha` (`stable` channel). Dates reflect public GitHub Releases publication dates.
 
 Full release packages and checksums are available on [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).
+
+## [v0.27.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha) — 2026-12-11
+
+*Platforms: Windows x64 and macOS (Apple Silicon, Intel).*
+
+> **Before starting an agent after updating.** When you click **Start**, the agent trades through its linked account, even if it was previously saved in **Monitoring and analysis · no orders** or **Execution off**. It can submit orders on that account. The agent remains stopped after updating until you start it manually. Account checks and risk limits still apply.
+
+### Added
+
+- Studio has a **Create a strategy** card above the strategy list. It opens the selected agent’s conversation and fills in the instrument and timeframe. You can edit the request before sending it. For an agent with an older identifier, the card explains why a separate conversation is unavailable.
+- Regular broker accounts can use the built-in **Standard account (5% daily / 10% total)** risk profile. It limits risk to 0.25% per trade and one open position, with martingale and pyramiding disabled. The daily limit uses the account balance at 00:00 UTC. When the broker data needed to establish that balance is unavailable, the Control Desk names the reason and blocks new entries. Protection of open positions continues.
+
+### Changed
+
+- The Control Desk list puts running agents first, including agents that are protecting positions. Its chart now has **Wide** and **Chart only** modes. Press Esc to return from Chart only.
+- Studio’s Passport tab groups the instrument, timeframe and broker symbol. Studio shows the instrument catalog’s status next to **Apply**. The server verifies the instrument for the configuration’s account before making the configuration active. **Save draft** keeps the draft and shows the check result. You can publish a version without applying it from **Versions**.
+- Agents trade through the linked account shown in Studio’s Passport. The public agent and account responses omit the retired `execution_mode` field. Older clients can still send it in requests.
+- Model pickers in Studio and Settings put recommendations first for the trading agent and the main agent, respectively. Timing estimates are marked separately. The app keeps the model you selected. In Agent Chat, the reasoning control explains whether the provider reports selectable levels or the connection does not support manual selection.
+
+### Fixed
+
+- The Control Desk and Settings distinguish an MT5 connection from permission to trade. An expired account, denied trading permissions or a missing broker confirmation blocks new trades and shows the reason.
+- When MT5 finishes connecting after the first request times out, the Control Desk and Settings recognise the result for that account. You can cancel a pending connection. A confirmed session can be reused, and a refusal retains its reason.
+- When an agent stops on its own, the Control Desk records the time and reason. A session loss on one account leaves agents on other accounts running.
+- **Emergency Core Stop** cancels pending starts and blocks new entries in its scope. When the Control Desk confirms the core stopped, active management, including trailing stops, ends. Open positions and existing broker-side stop-loss and take-profit orders remain in place. If the selected agent cannot be identified, the Control Desk reports an unconfirmed stop. The fallback revokes entry permission for known agents and keeps their position protection running.
+- After you click **Stop**, the agent checks its positions with the broker again. Protection ends when that check confirms that no positions remain.
+- If a broker response is lost, Golden Breeze checks the broker’s order marker and trade history to identify positions that belong to that send.
+- The Control Desk refreshes its agent list automatically. Its decision history shows decisions from earlier versions of the selected agent on the selected account. The latest decision in the summary belongs to the current configuration.
+- Agent Chat accounts for other running agents when it reports whether the local session is busy.
+- The risk card and program details show the same figures and observation time. Stale readings are labelled. After reconnecting, the Control Desk waits for a reading from the current connection before showing current risk figures.
+- Studio and Agent Chat automatically confirm an exact broker-symbol match when there is only one. When the connection is unavailable, they explain why the saved binding cannot be checked.
+- Replay keeps the strategy draft’s account and instrument and shows the result or error next to the Start button. Select **Read available broker range** to use a range based on the broker’s history. A strategy created in Agent Chat can be checked and applied when other agents already exist.
+- Reapplying the same published Studio version across a daylight saving time change preserves the agent’s existing decision history and position tracking.
+- The sidebar’s **Add agent** button opens creation from Studio and other sections. The chat shortcut returns to the main conversation. Fast switches keep the latest selection, and a failed history load can be retried without losing the draft.
+- The Control Desk event log now names a timeout when the agent’s model takes too long to reply. Navigating from Prop Firms to Settings asks once before discarding unsaved changes.
+- Settings lists unconfirmed daily risk calculations among the data removed when you delete a broker account.
+
+### Updating an existing installation
+
+- The update adds the standard risk profile. Older manually linked prop accounts whose login and server were never recorded can be confirmed in Prop Firms. The previous app version cannot open the migrated data. If you roll back, restore the backup made before the update.
 
 ## [v0.26.1-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.26.1-alpha) — 2026-12-09
 

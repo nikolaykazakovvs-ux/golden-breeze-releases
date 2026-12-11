@@ -25,7 +25,7 @@
         Мультиагентная торговая платформа · Windows x64 · macOS · Срез на 9 декабря 2026
       </span>
       <span>
-        <strong>v0.26.1-alpha</strong> · Windows x64 · macOS · Pre-release, FirstInstall · <a href="#download">Скачать и проверить SHA-256</a>
+        <strong>v0.27.0-alpha</strong> · Windows x64 · macOS · Pre-release, FirstInstall · <a href="#download">Скачать и проверить SHA-256</a>
       </span>
     </div>
   </div>
@@ -84,11 +84,11 @@
 
         <a
           class="btn btn--primary btn--sm header-release-btn"
-          href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.26.1-alpha"
-          aria-label="Golden Breeze v0.26.1-alpha · Windows x64 · macOS"
+          href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha"
+          aria-label="Golden Breeze v0.27.0-alpha · Windows x64 · macOS"
         >
-          <span class="header-release-btn__full">v0.26.1-alpha</span>
-          <span class="header-release-btn__short" aria-hidden="true">v0.26-alpha</span>
+          <span class="header-release-btn__full">v0.27.0-alpha</span>
+          <span class="header-release-btn__short" aria-hidden="true">v0.27-alpha</span>
         </a>
 
         <button
@@ -121,19 +121,19 @@
           <div class="hero__actions">
             <a
               class="btn btn--primary"
-              href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/GoldenBreeze-FirstInstall-0.26.1-alpha.exe"
+              href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha.exe"
             >
               Скачать для Windows x64
             </a>
             <a
               class="btn btn--secondary"
-              href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-arm64.dmg"
+              href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg"
             >
               <span>Скачать для macOS (Apple Silicon)<small class="btn__note">macOS 14.0 (Sonoma) или новее</small></span>
             </a>
             <a
               class="btn btn--secondary"
-              href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg"
+              href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg"
             >
               <span>Скачать для macOS (Intel)<small class="btn__note">macOS 14.0 (Sonoma) или новее</small></span>
             </a>
@@ -945,12 +945,16 @@
           <div class="release-card__header">
             <div>
               <p class="release-card__meta">Опубликованный выпуск · Канал stable</p>
-              <h2 id="release-card-heading" class="release-card__title">Golden Breeze · v0.26.1-alpha · Windows x64 · macOS</h2>
+              <h2 id="release-card-heading" class="release-card__title">Golden Breeze · v0.27.0-alpha · Windows x64 · macOS</h2>
             </div>
             <span class="badge badge--released">Alpha</span>
           </div>
 
-          <p>Карточки Пульта можно перетаскивать. Выберите агента, чтобы увидеть его решения и причины каждого из них. Если на графике нет данных, он показывает причину и подсказывает, что делать дальше. В настройках у каждого ИИ-провайдера виден статус подключения и причина, если связь отсутствует.</p>
+          <p><strong>Перед запуском агента после обновления.</strong> Когда вы нажимаете «Запустить», агент начинает торговлю через привязанный счёт, даже если он был сохранён в режиме «Мониторинг и анализ · без сделок» или «Исполнение выключено». Агент может отправлять ордера на этот счёт. После обновления агент остаётся остановленным до ручного запуска. Проверки счёта и лимиты риска продолжают действовать.</p>
+
+          <p>В Пульте режимы «Широкий» и «Только график» дают графику больше места. В Студии карточка «Создать стратегию» открывает диалог выбранного агента с его инструментом и таймфреймом. Replay сохраняет привязанный счёт. Чтобы выбрать период по истории брокера, нажмите «Прочитать доступный диапазон брокера». Для обычных брокерских счетов доступен встроенный риск‑профиль «Стандартный счёт (5% в день / 10% всего)». Пульт и Настройки отдельно показывают состояние подключения MT5 и разрешение на торговлю. Если агент остановился сам, Пульт показывает время и причину остановки.</p>
+
+          <p>Пульт обновляет список агентов автоматически. В журнале видны решения выбранного агента на его счёте, включая решения прежних версий конфигурации. Сводка показывает последнее решение рабочей конфигурации. Карточка риска и подробности используют один снимок с отметкой времени и показывают, если сведения устарели. После нажатия «Остановить» агент повторно проверяет позиции у брокера и завершает сопровождение, когда эта проверка подтверждает отсутствие позиций.</p>
 
           <div class="release-card__specs">
             <div class="spec-box">
@@ -959,53 +963,53 @@
             </div>
             <div class="spec-box">
               <span class="spec-box__label">Размер установщика Windows</span>
-              <span class="spec-box__value">390,0 МиБ (408 945 647 Б)</span>
+              <span class="spec-box__value">390,4 МиБ (409 386 264 Б)</span>
             </div>
           </div>
 
           <div class="hash-box">
             <div class="hash-box__header">
-              <span class="hash-box__label">SHA-256 файла GoldenBreeze-FirstInstall-0.26.1-alpha.exe</span>
+              <span class="hash-box__label">SHA-256 файла GoldenBreeze-FirstInstall-0.27.0-alpha.exe</span>
               <button class="copy-btn" type="button" data-copy-target="hero-sha256">
                 Копировать SHA-256
               </button>
             </div>
-            <code id="hero-sha256" class="hash-box__code">d326a11aa557a63155936a98d80b4a0727ad1dec4124c28bca2f69ab94e22b8c</code>
+            <code id="hero-sha256" class="hash-box__code">6e8d59728fbf554e0239055218db417576aa10dbc59c05506486277af8865cf0</code>
           </div>
 
           <p class="release-card__meta">
             Сверка SHA-256 подтверждает точное совпадение скачанных байтов с опубликованным файлом выпуска.
           </p>
 
-          <p class="release-card__meta">macOS · v0.26.1-alpha · 09.12.2026</p>
+          <p class="release-card__meta">macOS · v0.27.0-alpha · 11.12.2026</p>
 
           <div class="hash-box">
             <div class="hash-box__header">
-              <span class="hash-box__label">SHA-256 файла GoldenBreeze-FirstInstall-0.26.1-alpha-mac-arm64.dmg (586,4 МиБ (614 835 011 Б))</span>
+              <span class="hash-box__label">SHA-256 файла GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg (587,1 МиБ (615 609 561 Б))</span>
               <button class="copy-btn" type="button" data-copy-target="hero-sha256-mac-arm64">
                 Копировать SHA-256
               </button>
             </div>
-            <code id="hero-sha256-mac-arm64" class="hash-box__code">115b7ef8949d05e93fb4fc07289bf22df7cf9b775ad81a01c8681be2fd4c7b94</code>
+            <code id="hero-sha256-mac-arm64" class="hash-box__code">e9bfa2a1d7343e3ae744817b3f81a0778e15ab3cc9c0dbaa4f1df3f12109843a</code>
           </div>
 
           <div class="hash-box">
             <div class="hash-box__header">
-              <span class="hash-box__label">SHA-256 файла GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg (624,7 МиБ (655 006 125 Б))</span>
+              <span class="hash-box__label">SHA-256 файла GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg (625,3 МиБ (655 646 701 Б))</span>
               <button class="copy-btn" type="button" data-copy-target="hero-sha256-mac-x64">
                 Копировать SHA-256
               </button>
             </div>
-            <code id="hero-sha256-mac-x64" class="hash-box__code">6d40e6a79b46431979d6fd583437ed33cfd763347e869c1fa2752c24657a8f09</code>
+            <code id="hero-sha256-mac-x64" class="hash-box__code">a3da159a1a50f60d0da4b56ba15c5a6a0c7f945fbba1d09bff9c8231ccc9ea70</code>
           </div>
 
           <div class="release-card__links">
-            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/GoldenBreeze-FirstInstall-0.26.1-alpha.exe.sha256">Файл .sha256</a>
-            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/build-manifest.json">build-manifest.json</a>
-            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/first-install.json">first-install.json</a>
-            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/first-install.json.sig">Подпись манифеста .sig</a>
-            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-arm64.dmg.sha256">.sha256 · mac-arm64</a>
-            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg.sha256">.sha256 · mac-x64</a>
+            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha.exe.sha256">Файл .sha256</a>
+            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/build-manifest.json">build-manifest.json</a>
+            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/first-install.json">first-install.json</a>
+            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/first-install.json.sig">Подпись манифеста .sig</a>
+            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg.sha256">.sha256 · mac-arm64</a>
+            <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg.sha256">.sha256 · mac-x64</a>
             <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases">Все выпуски</a>
           </div>
         </aside>
@@ -1017,10 +1021,10 @@
             <ul class="checklist">
               <li>
                 <strong>Скачайте установщик FirstInstall:</strong><br>
-                <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/GoldenBreeze-FirstInstall-0.26.1-alpha.exe">
-                  GoldenBreeze-FirstInstall-0.26.1-alpha.exe
-                </a> (390,0 МиБ) и файл контрольной суммы
-                <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/GoldenBreeze-FirstInstall-0.26.1-alpha.exe.sha256">
+                <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha.exe">
+                  GoldenBreeze-FirstInstall-0.27.0-alpha.exe
+                </a> (390,4 МиБ) и файл контрольной суммы
+                <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha.exe.sha256">
                   .sha256
                 </a>.
               </li>
@@ -1036,14 +1040,14 @@
                   Копировать команду
                 </button>
               </div>
-              <pre id="ps-verify-cmd">Get-FileHash .\GoldenBreeze-FirstInstall-0.26.1-alpha.exe -Algorithm SHA256</pre>
+              <pre id="ps-verify-cmd">Get-FileHash .\GoldenBreeze-FirstInstall-0.27.0-alpha.exe -Algorithm SHA256</pre>
             </div>
 
             <ul class="checklist" style="margin-bottom: 0;">
               <li>Когда Golden Breeze скачает обновление для Windows, нажмите «Обновить», чтобы установить его.</li>
               <li>
-                Эталонный SHA-256 для <code>v0.26.1-alpha</code>:<br>
-                <code>d326a11aa557a63155936a98d80b4a0727ad1dec4124c28bca2f69ab94e22b8c</code>
+                Эталонный SHA-256 для <code>v0.27.0-alpha</code>:<br>
+                <code>6e8d59728fbf554e0239055218db417576aa10dbc59c05506486277af8865cf0</code>
               </li>
               <li>
                 <strong>Предупреждение Windows SmartScreen при первом запуске:</strong> файл <code>.exe</code> не подписан платным сертификатом издателя Windows Authenticode. При совпадении SHA-256 подтвердите запуск вручную: <em>«Подробнее» → «Выполнить в любом случае»</em> (подробнее — в <a href="#faq">справке ниже</a>).
@@ -1078,19 +1082,19 @@
         <div class="two-col-grid" id="download-macos">
           <div class="panel-card panel-card--highlight">
             <h3 class="panel-card__title">3. Скачать для macOS и сверить SHA-256</h3>
-            <p>Выпуск <strong><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.26.1-alpha">Golden Breeze v0.26.1-alpha</a></strong> несёт пакеты macOS (канал <code>stable</code>, предварительный alpha-выпуск). Требуется macOS 14.0 (Sonoma) или новее; приложение называется <code>Golden Breeze.app</code>. На macOS терминал MT5 запускается из Golden Breeze и не перехватывает фокус. Если окно было сохранено свёрнутым, оно открывается в обычном виде. Исправлена ошибка, при которой появлялось чёрное окно с белым углом.</p>
+            <p>Выпуск <strong><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha">Golden Breeze v0.27.0-alpha</a></strong> несёт пакеты macOS (канал <code>stable</code>, предварительный alpha-выпуск). Требуется macOS 14.0 (Sonoma) или новее; приложение называется <code>Golden Breeze.app</code>. На macOS терминал MT5 запускается из Golden Breeze и не перехватывает фокус. Если окно было сохранено свёрнутым, оно открывается в обычном виде.</p>
             <p><strong>Какой у вас процессор:</strong> меню Apple → «Об этом Mac» — если указан чип Apple (M1 и новее), вам нужен Apple Silicon, если указан процессор Intel — Intel.</p>
             <p><strong>Минимальная версия macOS:</strong> macOS 14.0 (Sonoma) или новее — проверьте её до загрузки <code>.dmg</code>. На более старых версиях macOS программа не запустится.</p>
             <ul class="checklist">
               <li>
                 <strong>Apple Silicon (<code>mac-arm64</code>):</strong><br>
-                <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-arm64.dmg">GoldenBreeze-FirstInstall-0.26.1-alpha-mac-arm64.dmg · macOS 14.0 (Sonoma) или новее</a> (<code>614 835 011</code> байт / <code>586,4 МиБ</code>) · <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-arm64.dmg.sha256">.sha256</a><br>
-                SHA-256: <code>115b7ef8949d05e93fb4fc07289bf22df7cf9b775ad81a01c8681be2fd4c7b94</code>
+                <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg">GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg · macOS 14.0 (Sonoma) или новее</a> (<code>615 609 561</code> байт / <code>587,1 МиБ</code>) · <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg.sha256">.sha256</a><br>
+                SHA-256: <code>e9bfa2a1d7343e3ae744817b3f81a0778e15ab3cc9c0dbaa4f1df3f12109843a</code>
               </li>
               <li>
                 <strong>Intel (<code>mac-x64</code>):</strong><br>
-                <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg">GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg · macOS 14.0 (Sonoma) или новее</a> (<code>655 006 125</code> байт / <code>624,7 МиБ</code>) · <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg.sha256">.sha256</a><br>
-                SHA-256: <code>6d40e6a79b46431979d6fd583437ed33cfd763347e869c1fa2752c24657a8f09</code>
+                <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg">GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg · macOS 14.0 (Sonoma) или новее</a> (<code>655 646 701</code> байт / <code>625,3 МиБ</code>) · <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg.sha256">.sha256</a><br>
+                SHA-256: <code>a3da159a1a50f60d0da4b56ba15c5a6a0c7f945fbba1d09bff9c8231ccc9ea70</code>
               </li>
             </ul>
             <p>Сверка <code>SHA-256</code> в Терминале macOS перед открытием образа (подставьте имя скачанного файла; значение должно совпасть с указанным выше):</p>
@@ -1101,8 +1105,8 @@
                   Копировать команду
                 </button>
               </div>
-              <pre id="mac-verify-cmd">shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-arm64.dmg
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg</pre>
+              <pre id="mac-verify-cmd">shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg</pre>
             </div>
           </div>
 
@@ -1215,7 +1219,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg</pr
             <summary>Чем отличаются сверка SHA-256, подпись манифеста Ed25519 и сертификат Windows Authenticode?</summary>
             <div class="details-item__body">
               Эти три механизма решают разные задачи:<br>
-              1) <strong>SHA-256 установщика</strong> позволяет проверить, что скачанный файл <code>GoldenBreeze-FirstInstall-0.26.1-alpha.exe</code> побайтово совпадает с доверенным файлом, опубликованным в официальном выпуске.<br>
+              1) <strong>SHA-256 установщика</strong> позволяет проверить, что скачанный файл <code>GoldenBreeze-FirstInstall-0.27.0-alpha.exe</code> побайтово совпадает с доверенным файлом, опубликованным в официальном выпуске.<br>
               2) <strong>Криптографическая подпись Ed25519</strong> (<code>first-install.json.sig</code>) и <strong>HTTPS (TLS)</strong> используются самой программой для проверки подлинности манифеста и пакетов при автоматическом обновлении с сервера обновлений.<br>
               3) <strong>Сертификат Windows Authenticode</strong> — платный сертификат издателя для исполняемых файлов <code>.exe</code>, который проверяет защитник Windows SmartScreen. Сам <code>.exe</code> сейчас не подписан сертификатом Authenticode (покупка отложена до выхода проекта на прибыль), поэтому при первой установке Windows запрашивает ручное подтверждение запуска.
             </div>
@@ -1245,7 +1249,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg</pr
             Самостоятельное приложение для Windows x64 и macOS (Apple Silicon и Intel): совместная работа специализированных ИИ-агентов в торговом процессе, анализ рынка, исполнение и сопровождение позиций, управление счетами и контроль риска, а также исследование и версионирование стратегий.
           </p>
           <p style="margin: 0; font-size: 0.82rem; color: var(--text-muted);">
-            <code>v0.26.1-alpha</code> · Windows x64 · macOS
+            <code>v0.27.0-alpha</code> · Windows x64 · macOS
           </p>
         </div>
 
@@ -1263,7 +1267,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg</pr
         <div>
           <div class="site-footer__title">Выпуски и обратная связь</div>
           <ul class="site-footer__links">
-            <li><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.26.1-alpha">Выпуск v0.26.1-alpha (Windows x64, macOS, FirstInstall)</a></li>
+            <li><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha">Выпуск v0.27.0-alpha (Windows x64, macOS, FirstInstall)</a></li>
             <li><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases">Все выпуски (Releases)</a></li>
             <li><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues">Вопросы, баг-репорты и партнёрство (Issues)</a></li>
           </ul>
