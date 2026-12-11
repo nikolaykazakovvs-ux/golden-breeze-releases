@@ -10,21 +10,21 @@
 
 为 MetaTrader 5 账户配置智能体和策略。在控制台中，您可以启动或停止交易会话，查看智能体决策、持仓和账户状态。
 
-[网页展台（英文）](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [网页展台（乌克兰文）](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [网页展台（俄文）](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [版本 v0.25.2-alpha · Windows x64](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.25.2-alpha) · [版本 v0.26.1-alpha · macOS](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.26.1-alpha) · [更新日志（EN）](CHANGELOG.md) · [快速上手指南（英文）](docs/en/first-start.md) · [状态与路线图（英文）](docs/en/roadmap.md) · [反馈与合作](#反馈与合作)
+[网页展台（英文）](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [网页展台（乌克兰文）](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [网页展台（俄文）](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [版本 v0.26.1-alpha · Windows x64 · macOS](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.26.1-alpha) · [更新日志（EN）](CHANGELOG.md) · [快速上手指南（英文）](docs/en/first-start.md) · [状态与路线图（英文）](docs/en/roadmap.md) · [反馈与合作](#反馈与合作)
 
 ## 下载
 
-当前预览版已在 `stable` 通道发布：Windows x64 为 **[v0.25.2-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.25.2-alpha)**，macOS（Apple Silicon 和 Intel）为 **[v0.26.1-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.26.1-alpha)**。
+Golden Breeze **[v0.26.1-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.26.1-alpha)** 已在 `stable` 通道发布，支持 Windows x64 和 macOS（Apple Silicon 和 Intel）。
 
 | 平台 | 安装包 | 大小 |
 |---|---|---|
-| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.25.2-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.25.2-alpha/GoldenBreeze-FirstInstall-0.25.2-alpha.exe) | 389.9 MiB（408,837,340 字节） |
+| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.26.1-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/GoldenBreeze-FirstInstall-0.26.1-alpha.exe) | 390.0 MiB（408,945,647 字节） |
 | macOS — Apple Silicon (M1+)，macOS 14.0（Sonoma）或更高版本 | [`GoldenBreeze-FirstInstall-0.26.1-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-arm64.dmg) | 586.4 MiB（614,835,011 字节） |
 | macOS — Intel，macOS 14.0（Sonoma）或更高版本 | [`GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg) | 624.7 MiB（655,006,125 字节） |
 
 ```text
-GoldenBreeze-FirstInstall-0.25.2-alpha.exe
-48cfcb8abc20377abb9ced7a6e78992f6a023ca95e8b60d8ed081d729970fd48
+GoldenBreeze-FirstInstall-0.26.1-alpha.exe
+d326a11aa557a63155936a98d80b4a0727ad1dec4124c28bca2f69ab94e22b8c
 
 GoldenBreeze-FirstInstall-0.26.1-alpha-mac-arm64.dmg
 115b7ef8949d05e93fb4fc07289bf22df7cf9b775ad81a01c8681be2fd4c7b94
@@ -44,7 +44,7 @@ GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg
 Windows（PowerShell）：
 
 ```powershell
-Get-FileHash .\GoldenBreeze-FirstInstall-0.25.2-alpha.exe -Algorithm SHA256
+Get-FileHash .\GoldenBreeze-FirstInstall-0.26.1-alpha.exe -Algorithm SHA256
 ```
 
 macOS（终端）：
@@ -86,56 +86,11 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg
 
 ## 当前版本更新
 
-**v0.26.1-alpha · macOS（Apple Silicon 和 Intel）**
+**v0.26.1-alpha · Windows x64 · macOS（Apple Silicon 和 Intel）**
 
-- macOS：程序启动的 MetaTrader 5 终端副本不再显示为带白角的黑色窗口。终端现在以普通的非激活窗口启动；已保存窗口状态为最小化的副本，会在启动前被放到主工作区的正常位置。用户自己设置的窗口位置不会被改动。
-
-**v0.26.0-alpha · macOS（Apple Silicon 和 Intel）**
-
-- 控制台重构为两列可拖动卡片（账户与控制、实时报价、市场与交易时段背景、持仓与委托、智能体工作与决策、事件日志）；交易智能体移至左侧菜单的第二级。
-- 记忆按所选智能体显示（智能体记忆、总览、未绑定归档），包含日期、时区、交易编号和每项决策的原因；与智能体的对话只读取该智能体的决策，直到明确指定其他智能体。
-- 图表卡片在没有数据时会给出准确原因并提供操作；LLM 提供商卡片显示“已连接”（绿色）或“未连接”及原因（红色）。
-- 修复：“启动”不再重置已确认的就绪状态；状态未知的智能体显示“无数据”而非“就绪”；MT5 终端更新后的重新绑定校验更严格；记忆中的经纪商错误文本会隐藏账号和路径。
-- macOS 还可识别 Wine 11.7 下运行中的 MetaTrader 5 终端以及更新后的官方 MetaTrader 5 软件包。
-
-**v0.25.2-alpha · Windows x64**
-
-- 设置与 Studio → 内核根据实测结果（质量、是否符合周期预算、配额状态）显示 CLI 模型推荐，并提供明确的“测量”按钮；不会自动替换您选择的模型。
-- 启动持续观察时会使用所选智能体，即使此前选中的智能体已被删除；未选择智能体时请求会被拒绝，观察不等于授权交易。
-
-**v0.24.0-alpha · Windows x64 · macOS（Apple Silicon 和 Intel）**
-
-- 设置 → 核心 → OpenRouter API 新增 `openrouter/free` 免费起步选项（需要 API 密钥，不会暗中替换为付费模型）。
-- FTMO MT5 账户在已确认的休市时段和计划维护窗口期间保留已收盘 K 线，同时拒绝交易时段内的异常缺口。
-- 安全停止会在执行更新前检查所有已连接账户的受管持仓。
-- Windows 更新与版本回退窗口采用无边框应用卡片样式，macOS 和 Windows 的回退校验与可靠性进一步增强。
-
-**v0.23.0-alpha · Windows x64 与 macOS**
-
-- 控制台的实时图表支持从 M1 到 D1 的周期、八种图表类型、技术指标和全屏模式。每个智能体的图表设置都会保存在本机。切换图表周期后，策略仍按原有周期运行。
-- 在聊天中编写的新策略会根据自身规则在图表上绘图。策略图层开关可以显示或隐藏这些图形，交易标记始终可见。
-
-- Windows 用户从 0.22.6 更新后，也能使用先前版本中的改进。代理运行期间可以添加其他账户。回退时，窗口会持续显示哪个程序正在占用安装目录。
-
-**v0.22.9-alpha（2026 年 12 月 4 日，macOS）：**
-
-- **运行中的智能体不再阻塞其他账户和智能体：** 智能体交易期间，可以添加并连接其他交易账户、编辑没有智能体运行的账户、在设置中创建新智能体，并为所选智能体开启新的验收活动。运行中智能体的工作、密码和权限不受影响。运行中智能体所用的账户仍受保护，为同一券商账户再添加一行仍会被拒绝。任何智能体运行期间，模型提供方的通用设置暂时仍处于锁定状态。
-- **聊天时限随思考等级变化：** Antigravity CLI 内核上的聊天回合现在按模型名称中的思考等级设定时限；`…-xhigh` 模型每次调用为 420 秒，而不是 180 秒。此前，智能体撰写策略的调用可能因超时被中断。
-- **回退窗口不再变空白：** “正在恢复旧版本”窗口在应用关闭前不再变空；关于数据无法读取的提示会显示在已打开的页面上，无需重新加载页面。
-
-**v0.22.8-alpha（2026 年 12 月 3 日，macOS）：**
-
-- **回退页面可见：** “正在恢复旧版本”页面现在至少会在屏幕上停留 1.5 秒，快速回退时不再来不及看清就关闭。
-- **恢复窗口提示更准确：** 更新后，若仅失败一次，不再提示“连续三次启动失败”。启动早期中止时建议恢复上一版本；回退未完成时显示“请重试回退”；若电脑上没有旧版本，则如实说明且不再建议回退。
-- **包含 v0.22.7-alpha 变更：** 该版本未单独发布。应用内会显示“正在恢复旧版本”，回退成功后自动打开旧版本。订单备注不再显示账户类型。若应用关闭后回退失败，重新打开 Golden Breeze，再在恢复窗口中重试。
-
-**v0.22.6-alpha（2026 年 12 月 2 日，Windows x64 与 macOS）：**
-
-- **通过 MT5 执行订单：** 点击**“启动”**开启智能体会话。策略生成订单后，订单通过绑定的 Demo 或 Real 账户发送。账户类型会显示在智能体旁边。原先以“MT5 Demo”模式保存的智能体可继续运行。
-- **清晰的经纪商拒单信息：** 当经纪商拒绝订单时，控制台日志会显示具体原因与拒绝代码。
-- **终端会话快速恢复：** 终端失去响应后，程序会在数秒内停止该账户交易并自动重建会话，且不会自行恢复交易；关闭空闲终端窗口后会立即显示“终端已关闭”。
-- **macOS 更新与回滚修复：** 改进了经符号链接路径识别运行中应用的能力，并支持可重复执行带数据恢复的回滚。
-- **Windows 用户说明：** 由于 `v0.22.4-alpha` 和 `v0.22.5-alpha` 仅面向 macOS 发布，其改进（终端会话监控、MT5 登录失败原因、Microsoft Store 版 Codex CLI、工作室“风险”标签页及更新等待状态）随 `v0.22.6-alpha` 一并到达 Windows。
+- 可以拖动控制台卡片调整布局。选择一个智能体即可查看它的决策及每项决策的原因。
+- 图表没有数据时会显示原因并提示下一步操作。在设置中可以查看每个 AI 服务的连接状态和未连接的原因。
+- 在 macOS 上，Golden Breeze 启动 MT5 时会保留当前窗口的焦点。此前保存为最小化状态的终端现在会正常打开，修复了窗口变黑、只剩一个白色边角的问题。
 
 自 `v0.16.0-alpha` 起的完整版本记录请见 [CHANGELOG.md（EN）](CHANGELOG.md) 与 [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases)。
 
@@ -161,7 +116,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg
 
 ## 反馈与合作
 
-遇到问题、有疑问或改进建议？请在 [GitHub Issues](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues) 提交。请注明准确版本（Windows 为 `0.25.2-alpha`，macOS 为 `0.26.1-alpha`）、操作系统、预期行为与实际表现，截图中请勿包含密码、API 密钥或账户号码。
+遇到问题、有疑问或改进建议？请在 [GitHub Issues](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues) 提交。请注明准确版本、操作系统、预期行为与实际表现，截图中请勿包含密码、API 密钥或账户号码。
 
 我们欢迎围绕具体产品里程碑开展合作：
 - **交易接入与行情数据：** 交易平台、经纪商、自营交易公司连接器以及市场数据源。
