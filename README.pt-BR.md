@@ -74,7 +74,7 @@ O Painel de Controle separa a parada normal, a gestão de posições e o desliga
 
 - **«Parar»** interrompe novas entradas, mas mantém a proteção e o `trailing-stop` nas posições abertas até a corretora confirmar zero posições abertas.
 - **Revogar permissão de ordens** e **fechar posições** são ações separadas e explícitas.
-- **Parada de emergência do núcleo** (com confirmação em duas etapas) encerra o núcleo imediatamente, incluindo o acompanhamento do `trailing-stop`. As posições não são fechadas, e o stop-loss e o take-profit já registrados na corretora permanecem ativos.
+- **Parada de emergência do núcleo** exige duas confirmações. Quando o Painel de Controle confirma a parada, o núcleo encerra o acompanhamento ativo das posições, incluindo o `trailing-stop`. As posições abertas e as ordens de stop-loss e take-profit já registradas na corretora permanecem.
 
 ## O que ele faz
 
@@ -90,7 +90,7 @@ O Painel de Controle separa a parada normal, a gestão de posições e o desliga
 
 > **Antes de iniciar um agente após a atualização.** Ao clicar em **Start** (Iniciar), o agente opera pela conta vinculada, mesmo que tenha sido salvo em modo de monitoramento e análise ou com a execução desativada. Ele pode enviar ordens para essa conta. Após a atualização, o agente permanece parado até receber um comando manual de início. As verificações da conta e os limites de risco continuam valendo.
 
-- Os modos de tela larga e somente gráfico do Painel de Controle dão mais espaço ao gráfico. O cartão **Criar uma estratégia** do Agent Studio abre a conversa do agente selecionado com o instrumento e o período gráfico correspondentes. O Replay mantém a conta vinculada e sugere um intervalo do histórico disponível na corretora. Contas comuns de corretora podem usar o perfil **Conta padrão (5% ao dia / 10% no total)**. O Painel de Controle e as Configurações mostram separadamente a conexão do MT5 e a permissão para operar. Quando um agente para por conta própria, o Painel de Controle mostra o horário e o motivo.
+- Os modos de tela larga e somente gráfico do Painel de Controle dão mais espaço ao gráfico. O cartão **Criar uma estratégia** do Agent Studio abre a conversa do agente selecionado com o instrumento e o período gráfico correspondentes. O Replay mantém a conta vinculada. Selecione **Read available broker range** (Consultar o intervalo disponível na corretora) para escolher um período com base no histórico da corretora. Contas comuns de corretora podem usar o perfil **Conta padrão (5% ao dia / 10% no total)**. O Painel de Controle e as Configurações mostram separadamente a conexão do MT5 e a permissão para operar. Quando um agente para por conta própria, o Painel de Controle mostra o horário e o motivo.
 - O Painel de Controle atualiza a lista de agentes automaticamente. O histórico mostra as decisões do agente selecionado na conta correspondente, inclusive as tomadas em configurações anteriores. O resumo mostra a última decisão da configuração ativa. O cartão de risco e os detalhes exibem os mesmos valores e horário, com um aviso quando os dados estão desatualizados. Ao clicar em **Stop** (Parar), o agente consulta novamente suas posições na corretora. A proteção termina quando essa consulta confirma que nenhuma posição permanece aberta.
 
 O histórico completo desde `v0.16.0-alpha` está em [CHANGELOG.md (EN)](CHANGELOG.md) e no [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).

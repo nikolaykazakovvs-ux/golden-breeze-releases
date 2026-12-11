@@ -74,7 +74,7 @@ El Panel de Control separa la parada normal, la gestión de posiciones y el apag
 
 - **«Detener»** detiene nuevas entradas, pero mantiene la protección y el `trailing-stop` en las posiciones abiertas hasta que el bróker confirme cero posiciones abiertas.
 - **Revocar el permiso de órdenes** y **cerrar posiciones** son acciones separadas y explícitas.
-- **Parada de emergencia del núcleo** (con confirmación en dos pasos) detiene el núcleo de inmediato, incluido el seguimiento del `trailing-stop`. No cierra las posiciones abiertas y conserva el stop-loss y take-profit ya colocados en el bróker.
+- **Parada de emergencia del núcleo** requiere dos confirmaciones. Cuando el Panel de Control confirma la parada, el núcleo deja de gestionar las posiciones, incluido el seguimiento del `trailing-stop`. Las posiciones abiertas y las órdenes stop-loss y take-profit ya colocadas en el bróker se mantienen.
 
 ## Qué puede hacer
 
@@ -90,7 +90,7 @@ El Panel de Control separa la parada normal, la gestión de posiciones y el apag
 
 > **Antes de iniciar un agente después de actualizar.** Al pulsar **Start** (Iniciar), el agente opera mediante la cuenta vinculada, aunque se hubiera guardado en modo de seguimiento y análisis o con la ejecución desactivada. Puede enviar órdenes a esa cuenta. Tras actualizar, el agente permanece detenido hasta que lo inicie manualmente. Las comprobaciones de la cuenta y los límites de riesgo siguen aplicándose.
 
-- Los modos de pantalla ancha y solo gráfico del Panel de Control dan más espacio al gráfico. La tarjeta **Crear una estrategia** de Agent Studio abre la conversación del agente seleccionado con su instrumento e intervalo de tiempo. Replay mantiene la cuenta vinculada y propone un período del historial disponible del bróker. Las cuentas de bróker convencionales pueden usar el perfil **Cuenta estándar (5 % diario / 10 % total)**. El Panel de Control y Ajustes muestran por separado la conexión de MT5 y el permiso para operar. Si un agente se detiene por sí solo, el Panel de Control muestra cuándo y por qué.
+- Los modos de pantalla ancha y solo gráfico del Panel de Control dan más espacio al gráfico. La tarjeta **Crear una estrategia** de Agent Studio abre la conversación del agente seleccionado con su instrumento e intervalo de tiempo. Replay mantiene la cuenta vinculada. Seleccione **Read available broker range** (Consultar el intervalo disponible del bróker) para elegir un período basado en el historial del bróker. Las cuentas de bróker convencionales pueden usar el perfil **Cuenta estándar (5 % diario / 10 % total)**. El Panel de Control y Ajustes muestran por separado la conexión de MT5 y el permiso para operar. Si un agente se detiene por sí solo, el Panel de Control muestra cuándo y por qué.
 - El Panel de Control actualiza la lista de agentes automáticamente. El historial muestra las decisiones del agente seleccionado en su cuenta, incluidas las de configuraciones anteriores. El resumen muestra la última decisión de la configuración activa. La tarjeta de riesgo y sus detalles muestran los mismos importes y la misma hora, con un aviso cuando los datos están desactualizados. Al pulsar **Stop** (Detener), el agente vuelve a consultar sus posiciones con el bróker. La protección termina cuando esa consulta confirma que no quedan posiciones.
 
 El historial completo desde `v0.16.0-alpha` está en [CHANGELOG.md (EN)](CHANGELOG.md) y en [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).

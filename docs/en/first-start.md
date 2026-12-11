@@ -71,7 +71,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg
 
 Select **Stop** to end new entries. Open positions retain their protection, including trailing stops, until a new check with the broker after Stop confirms that no positions remain. Use the separate close action to close a position.
 
-The **emergency core stop** takes two confirmations and stops the core immediately, including trailing-stop management. Stop-loss and take-profit orders already placed with the broker stay in place. Positions stay open.
+**Emergency Core Stop** takes two confirmations. Once the Control Desk confirms the core stopped, active position management, including trailing stops, ends. Open positions and existing broker-side stop-loss and take-profit orders remain in place.
 
 ## 3. How to update
 

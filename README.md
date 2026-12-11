@@ -74,7 +74,7 @@ The Control Desk separates normal stopping, position management, and emergency s
 
 - **“Stop”** halts new entries while keeping protection and `trailing-stop` active on open positions until the broker confirms zero open positions.
 - **Revoking order permission** and **closing positions** are separate explicit actions.
-- **Emergency Core Stop** (with two-step confirmation) stops the core immediately, including `trailing-stop` monitoring. It does not close open positions, and broker-side stop-loss and take-profit orders remain in place.
+- **Emergency Core Stop** takes two confirmations. Once the Control Desk confirms the core stopped, active position management, including trailing stops, ends. Open positions and existing broker-side stop-loss and take-profit orders remain in place.
 
 ## What It Can Do
 
@@ -90,7 +90,7 @@ The Control Desk separates normal stopping, position management, and emergency s
 
 > **Before starting an agent after updating.** When you click **Start**, the agent trades through its linked account, even if it was previously saved in **Monitoring and analysis · no orders** or **Execution off**. It can submit orders on that account. The agent remains stopped after updating until you start it manually. Account checks and risk limits still apply.
 
-- The Control Desk’s **Wide** and **Chart only** modes give the chart more room. Studio’s **Create a strategy** card opens the selected agent’s conversation with its instrument and timeframe. Replay keeps the linked account and suggests a range from the broker’s available history. Regular broker accounts can use the built-in **Standard account (5% daily / 10% total)** risk profile. The Control Desk and Settings show the MT5 connection and trading permissions separately. When an agent stops on its own, the Control Desk shows when and why.
+- The Control Desk’s **Wide** and **Chart only** modes give the chart more room. Studio’s **Create a strategy** card opens the selected agent’s conversation with its instrument and timeframe. Replay keeps the linked account. Select **Read available broker range** to use a range based on the broker’s history. Regular broker accounts can use the built-in **Standard account (5% daily / 10% total)** risk profile. The Control Desk and Settings show the MT5 connection and trading permissions separately. When an agent stops on its own, the Control Desk shows when and why.
 - The Control Desk refreshes its agent list automatically. The history shows decisions from the selected agent on its account, including decisions made under older configurations. The summary shows the latest decision for the active configuration. The risk card and details display the same figures and timestamp, with a label when the data is stale. After you click **Stop**, the agent checks its positions with the broker again. Protection ends when that check confirms that no positions remain.
 
 Full release history since `v0.16.0-alpha` is available in [CHANGELOG.md (EN)](CHANGELOG.md) and on [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).
