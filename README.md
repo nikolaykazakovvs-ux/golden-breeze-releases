@@ -10,27 +10,27 @@
 
 Set up agents and strategies for MetaTrader 5 accounts. In the Control Desk, you can start and stop trading sessions and see agent decisions, positions, and account status.
 
-[Web Showcase (EN)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [Вебвітрина (UA)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [Веб-витрина (RU)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [Release v0.26.1-alpha · Windows x64 · macOS](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.26.1-alpha) · [Changelog (EN)](CHANGELOG.md) · [First Start Guide](docs/en/first-start.md) · [Status & Roadmap](docs/en/roadmap.md) · [Feedback & Partnership](#feedback-and-partnership)
+[Web Showcase (EN)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [Вебвітрина (UA)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [Веб-витрина (RU)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [Release v0.27.0-alpha · Windows x64 · macOS](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha) · [Changelog (EN)](CHANGELOG.md) · [First Start Guide](docs/en/first-start.md) · [Status & Roadmap](docs/en/roadmap.md) · [Feedback & Partnership](#feedback-and-partnership)
 
 ## Download
 
-Golden Breeze **[v0.26.1-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.26.1-alpha)** is available on the `stable` channel for Windows x64 and macOS (Apple Silicon and Intel).
+Golden Breeze **[v0.27.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha)** is available on the `stable` channel for Windows x64 and macOS (Apple Silicon and Intel).
 
 | Platform | Installer | Size |
 |---|---|---|
-| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.26.1-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/GoldenBreeze-FirstInstall-0.26.1-alpha.exe) | 390.0 MiB (408,945,647 bytes) |
-| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) or later | [`GoldenBreeze-FirstInstall-0.26.1-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-arm64.dmg) | 586.4 MiB (614,835,011 bytes) |
-| macOS — Intel, macOS 14.0 (Sonoma) or later | [`GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg) | 624.7 MiB (655,006,125 bytes) |
+| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.27.0-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha.exe) | 390.4 MiB (409,386,264 bytes) |
+| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) or later | [`GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg) | 587.1 MiB (615,609,561 bytes) |
+| macOS — Intel, macOS 14.0 (Sonoma) or later | [`GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg) | 625.3 MiB (655,646,701 bytes) |
 
 ```text
-GoldenBreeze-FirstInstall-0.26.1-alpha.exe
-d326a11aa557a63155936a98d80b4a0727ad1dec4124c28bca2f69ab94e22b8c
+GoldenBreeze-FirstInstall-0.27.0-alpha.exe
+6e8d59728fbf554e0239055218db417576aa10dbc59c05506486277af8865cf0
 
-GoldenBreeze-FirstInstall-0.26.1-alpha-mac-arm64.dmg
-115b7ef8949d05e93fb4fc07289bf22df7cf9b775ad81a01c8681be2fd4c7b94
+GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg
+e9bfa2a1d7343e3ae744817b3f81a0778e15ab3cc9c0dbaa4f1df3f12109843a
 
-GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg
-6d40e6a79b46431979d6fd583437ed33cfd763347e869c1fa2752c24657a8f09
+GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg
+a3da159a1a50f60d0da4b56ba15c5a6a0c7f945fbba1d09bff9c8231ccc9ea70
 ```
 
 Not sure which Mac you have? Open Apple menu → About This Mac: an Apple chip (M1 or newer) needs Apple Silicon; an Intel processor needs Intel. The **Source code** archives generated automatically by GitHub are not application installers.
@@ -44,14 +44,14 @@ Before running the installer, verify its `SHA-256` checksum against the checksum
 Windows (PowerShell):
 
 ```powershell
-Get-FileHash .\GoldenBreeze-FirstInstall-0.26.1-alpha.exe -Algorithm SHA256
+Get-FileHash .\GoldenBreeze-FirstInstall-0.27.0-alpha.exe -Algorithm SHA256
 ```
 
 macOS (Terminal):
 
 ```bash
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-arm64.dmg
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg
 ```
 
 **Windows:** the `.exe` installer is not signed with a paid Authenticode certificate, so Windows SmartScreen may show a warning. Once `SHA-256` matches, choose *“More info” → “Run anyway”*. On Windows 11 with *Smart App Control* enabled, unsigned executables are blocked by the OS.
@@ -86,11 +86,12 @@ The Control Desk separates normal stopping, position management, and emergency s
 
 ## What's New in This Release
 
-**v0.26.1-alpha · Windows x64 · macOS (Apple Silicon and Intel)**
+**v0.27.0-alpha · Windows x64 · macOS (Apple Silicon and Intel)**
 
-- Arrange the cards on the Control Desk and select an agent to see its decisions and the reasons behind them.
-- When the chart has no data, it explains why and suggests a next step. In Settings, each AI provider shows its connection status and, if disconnected, the reason.
-- On macOS, MT5 terminals launched by Golden Breeze open without taking focus. A terminal previously saved as minimized now opens normally, fixing the black window with a white corner.
+> **Before starting an agent after updating.** When you click **Start**, the agent trades through its linked account, even if it was previously saved in **Monitoring and analysis · no orders** or **Execution off**. It can submit orders on that account. The agent remains stopped after updating until you start it manually. Account checks and risk limits still apply.
+
+- The Control Desk’s **Wide** and **Chart only** modes give the chart more room. Studio’s **Create a strategy** card opens the selected agent’s conversation with its instrument and timeframe. Replay keeps the linked account and suggests a range from the broker’s available history. Regular broker accounts can use the built-in **Standard account (5% daily / 10% total)** risk profile. The Control Desk and Settings show the MT5 connection and trading permissions separately. When an agent stops on its own, the Control Desk shows when and why.
+- The Control Desk refreshes its agent list automatically. The history shows decisions from the selected agent on its account, including decisions made under older configurations. The summary shows the latest decision for the active configuration. The risk card and details display the same figures and timestamp, with a label when the data is stale. After you click **Stop**, the agent checks its positions with the broker again. Protection ends when that check confirms that no positions remain.
 
 Full release history since `v0.16.0-alpha` is available in [CHANGELOG.md (EN)](CHANGELOG.md) and on [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).
 

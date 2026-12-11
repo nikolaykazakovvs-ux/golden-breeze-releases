@@ -10,27 +10,27 @@
 
 Configure agentes y estrategias para cuentas de MetaTrader 5. En el Panel de control puede iniciar y detener sesiones de trading y consultar las decisiones, las posiciones y el estado de la cuenta.
 
-[Escaparate web (EN)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [Escaparate web (UA)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [Escaparate web (RU)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [Lanzamiento v0.26.1-alpha · Windows x64 · macOS](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.26.1-alpha) · [Historial de cambios (EN)](CHANGELOG.md) · [Primer inicio (en inglés)](docs/en/first-start.md) · [Estado y hoja de ruta (en inglés)](docs/en/roadmap.md) · [Contacto y colaboración](#contacto-y-colaboración)
+[Escaparate web (EN)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [Escaparate web (UA)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [Escaparate web (RU)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [Lanzamiento v0.27.0-alpha · Windows x64 · macOS](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha) · [Historial de cambios (EN)](CHANGELOG.md) · [Primer inicio (en inglés)](docs/en/first-start.md) · [Estado y hoja de ruta (en inglés)](docs/en/roadmap.md) · [Contacto y colaboración](#contacto-y-colaboración)
 
 ## Descargar
 
-Golden Breeze **[v0.26.1-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.26.1-alpha)** está disponible en el canal `stable` para Windows x64 y macOS (Apple Silicon e Intel).
+Golden Breeze **[v0.27.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha)** está disponible en el canal `stable` para Windows x64 y macOS (Apple Silicon e Intel).
 
 | Plataforma | Instalador | Tamaño |
 |---|---|---|
-| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.26.1-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/GoldenBreeze-FirstInstall-0.26.1-alpha.exe) | 390,0 MiB (408 945 647 bytes) |
-| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) o posterior | [`GoldenBreeze-FirstInstall-0.26.1-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-arm64.dmg) | 586,4 MiB (614 835 011 bytes) |
-| macOS — Intel, macOS 14.0 (Sonoma) o posterior | [`GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg) | 624,7 MiB (655 006 125 bytes) |
+| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.27.0-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha.exe) | 390,4 MiB (409 386 264 bytes) |
+| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) o posterior | [`GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg) | 587,1 MiB (615 609 561 bytes) |
+| macOS — Intel, macOS 14.0 (Sonoma) o posterior | [`GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg) | 625,3 MiB (655 646 701 bytes) |
 
 ```text
-GoldenBreeze-FirstInstall-0.26.1-alpha.exe
-d326a11aa557a63155936a98d80b4a0727ad1dec4124c28bca2f69ab94e22b8c
+GoldenBreeze-FirstInstall-0.27.0-alpha.exe
+6e8d59728fbf554e0239055218db417576aa10dbc59c05506486277af8865cf0
 
-GoldenBreeze-FirstInstall-0.26.1-alpha-mac-arm64.dmg
-115b7ef8949d05e93fb4fc07289bf22df7cf9b775ad81a01c8681be2fd4c7b94
+GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg
+e9bfa2a1d7343e3ae744817b3f81a0778e15ab3cc9c0dbaa4f1df3f12109843a
 
-GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg
-6d40e6a79b46431979d6fd583437ed33cfd763347e869c1fa2752c24657a8f09
+GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg
+a3da159a1a50f60d0da4b56ba15c5a6a0c7f945fbba1d09bff9c8231ccc9ea70
 ```
 
 ¿No sabe qué Mac tiene? Abra el menú Apple → «Acerca de este Mac»: un chip Apple (M1 o superior) usa Apple Silicon; un procesador Intel usa Intel. Los archivos **Source code** que crea GitHub automáticamente no son instaladores de la aplicación.
@@ -44,14 +44,14 @@ Antes de ejecutar el instalador, compruebe su suma `SHA-256` con el bloque de su
 Windows (PowerShell):
 
 ```powershell
-Get-FileHash .\GoldenBreeze-FirstInstall-0.26.1-alpha.exe -Algorithm SHA256
+Get-FileHash .\GoldenBreeze-FirstInstall-0.27.0-alpha.exe -Algorithm SHA256
 ```
 
 macOS (Terminal):
 
 ```bash
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-arm64.dmg
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg
 ```
 
 **Windows:** el instalador `.exe` no tiene certificado comercial Authenticode, por lo que Windows SmartScreen puede mostrar un aviso. Si el `SHA-256` coincide, pulse *«Más información» → «Ejecutar de todas formas»*. En Windows 11 con *Smart App Control* activo, el sistema bloquea archivos sin firmar.
@@ -86,11 +86,12 @@ El Panel de Control separa la parada normal, la gestión de posiciones y el apag
 
 ## Novedades de esta versión
 
-**v0.26.1-alpha · Windows x64 · macOS (Apple Silicon e Intel)**
+**v0.27.0-alpha · Windows x64 · macOS (Apple Silicon e Intel)**
 
-- Puede reorganizar las tarjetas del panel de control y seleccionar un agente para ver sus decisiones y los motivos de cada una.
-- Cuando faltan datos en el gráfico, se indica el motivo y se sugiere el siguiente paso. En Configuración puede ver el estado de conexión de cada proveedor de IA y el motivo de una desconexión.
-- En macOS, Golden Breeze abre MT5 sin quitar el foco a la ventana activa. Si el terminal se cerró minimizado, ahora se abre con normalidad. Se ha corregido el fallo que mostraba una ventana negra con una esquina blanca.
+> **Antes de iniciar un agente después de actualizar.** Al pulsar **Start** (Iniciar), el agente opera mediante la cuenta vinculada, aunque se hubiera guardado en modo de seguimiento y análisis o con la ejecución desactivada. Puede enviar órdenes a esa cuenta. Tras actualizar, el agente permanece detenido hasta que lo inicie manualmente. Las comprobaciones de la cuenta y los límites de riesgo siguen aplicándose.
+
+- Los modos de pantalla ancha y solo gráfico del Panel de Control dan más espacio al gráfico. La tarjeta **Crear una estrategia** de Agent Studio abre la conversación del agente seleccionado con su instrumento e intervalo de tiempo. Replay mantiene la cuenta vinculada y propone un período del historial disponible del bróker. Las cuentas de bróker convencionales pueden usar el perfil **Cuenta estándar (5 % diario / 10 % total)**. El Panel de Control y Ajustes muestran por separado la conexión de MT5 y el permiso para operar. Si un agente se detiene por sí solo, el Panel de Control muestra cuándo y por qué.
+- El Panel de Control actualiza la lista de agentes automáticamente. El historial muestra las decisiones del agente seleccionado en su cuenta, incluidas las de configuraciones anteriores. El resumen muestra la última decisión de la configuración activa. La tarjeta de riesgo y sus detalles muestran los mismos importes y la misma hora, con un aviso cuando los datos están desactualizados. Al pulsar **Stop** (Detener), el agente vuelve a consultar sus posiciones con el bróker. La protección termina cuando esa consulta confirma que no quedan posiciones.
 
 El historial completo desde `v0.16.0-alpha` está en [CHANGELOG.md (EN)](CHANGELOG.md) y en [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).
 

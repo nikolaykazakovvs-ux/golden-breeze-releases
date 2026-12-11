@@ -2,25 +2,25 @@
 
 **Язык / Мова / Language:** **Русский** · [Українська (docs/uk/first-start.md)](./uk/first-start.md) · [English (docs/en/first-start.md)](./en/first-start.md)
 
-В канале `stable` доступен выпуск Golden Breeze **[v0.26.1-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.26.1-alpha)** для Windows 10/11 x64 и macOS (Apple Silicon и Intel). Для первой установки скачайте пакет `FirstInstall` для своего компьютера.
+В канале `stable` доступен выпуск Golden Breeze **[v0.27.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha)** для Windows 10/11 x64 и macOS (Apple Silicon и Intel). Для первой установки скачайте пакет `FirstInstall` для своего компьютера.
 
 [Витрина](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [Возможности и дорожная карта](./roadmap.md) · [История изменений (EN)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/CHANGELOG.md)
 
 ## 1. Установка на Windows
 
-1. Откройте [выпуск v0.26.1-alpha в разделе Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.26.1-alpha) и ознакомьтесь с заметками к выпуску.
-2. Скачайте автономный установщик **[GoldenBreeze-FirstInstall-0.26.1-alpha.exe](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/GoldenBreeze-FirstInstall-0.26.1-alpha.exe)** (`408 945 647` байт / `390,0 МиБ`) и файл контрольной суммы **[GoldenBreeze-FirstInstall-0.26.1-alpha.exe.sha256](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/GoldenBreeze-FirstInstall-0.26.1-alpha.exe.sha256)**.
+1. Откройте [выпуск v0.27.0-alpha в разделе Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha) и ознакомьтесь с заметками к выпуску.
+2. Скачайте автономный установщик **[GoldenBreeze-FirstInstall-0.27.0-alpha.exe](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha.exe)** (`409 386 264` байт / `390,4 МиБ`) и файл контрольной суммы **[GoldenBreeze-FirstInstall-0.27.0-alpha.exe.sha256](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha.exe.sha256)**.
    - *Примечание:* архивы `Source code (zip / tar.gz)`, автоматически создаваемые GitHub, содержат только файлы информационной витрины и не являются установщиком программы.
 3. Перед запуском проверьте контрольную сумму `SHA-256` в Windows PowerShell (она подтверждает побайтовое совпадение скачанного файла с доверенным артефактом выпуска):
 
 ```powershell
-Get-FileHash .\GoldenBreeze-FirstInstall-0.26.1-alpha.exe -Algorithm SHA256
+Get-FileHash .\GoldenBreeze-FirstInstall-0.27.0-alpha.exe -Algorithm SHA256
 ```
 
 Сверьте результат с контрольной суммой ниже. Если значения расходятся, скачайте файл заново.
 
-Эталонное значение `SHA-256` для `v0.26.1-alpha` (Windows):
-`d326a11aa557a63155936a98d80b4a0727ad1dec4124c28bca2f69ab94e22b8c`
+Эталонное значение `SHA-256` для `v0.27.0-alpha` (Windows):
+`6e8d59728fbf554e0239055218db417576aa10dbc59c05506486277af8865cf0`
 
 4. **Подпись исполняемого файла и защитник Windows:**
    - Исполняемый файл `.exe` сейчас не подписан платным сертификатом издателя Windows **Authenticode** (его покупка отложена до выхода продукта на прибыль).
@@ -31,23 +31,23 @@ Get-FileHash .\GoldenBreeze-FirstInstall-0.26.1-alpha.exe -Algorithm SHA256
 
 ### Установка на macOS
 
-Пакеты macOS берутся из [выпуска v0.26.1-alpha в разделе Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.26.1-alpha).
+Пакеты macOS берутся из [выпуска v0.27.0-alpha в разделе Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha).
 
 Требуется macOS 14.0 (Sonoma) или новее. Откройте меню Apple → «Об этом Mac»: чип Apple (M1 или новее) означает Apple Silicon, процессор Intel — Intel.
 
-- **Apple Silicon (`mac-arm64`):** macOS 14.0 (Sonoma) или новее — [`GoldenBreeze-FirstInstall-0.26.1-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-arm64.dmg) (`614 835 011` байт / `586,4 МиБ`)
-- **SHA-256 (`mac-arm64`):** `115b7ef8949d05e93fb4fc07289bf22df7cf9b775ad81a01c8681be2fd4c7b94`
-- **Файл контрольной суммы:** [`GoldenBreeze-FirstInstall-0.26.1-alpha-mac-arm64.dmg.sha256`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-arm64.dmg.sha256)
+- **Apple Silicon (`mac-arm64`):** macOS 14.0 (Sonoma) или новее — [`GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg) (`615 609 561` байт / `587,1 МиБ`)
+- **SHA-256 (`mac-arm64`):** `e9bfa2a1d7343e3ae744817b3f81a0778e15ab3cc9c0dbaa4f1df3f12109843a`
+- **Файл контрольной суммы:** [`GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg.sha256`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg.sha256)
 
-- **Intel (`mac-x64`):** macOS 14.0 (Sonoma) или новее — [`GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg) (`655 006 125` байт / `624,7 МиБ`)
-- **SHA-256 (`mac-x64`):** `6d40e6a79b46431979d6fd583437ed33cfd763347e869c1fa2752c24657a8f09`
-- **Файл контрольной суммы:** [`GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg.sha256`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.26.1-alpha/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg.sha256)
+- **Intel (`mac-x64`):** macOS 14.0 (Sonoma) или новее — [`GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg) (`655 646 701` байт / `625,3 МиБ`)
+- **SHA-256 (`mac-x64`):** `a3da159a1a50f60d0da4b56ba15c5a6a0c7f945fbba1d09bff9c8231ccc9ea70`
+- **Файл контрольной суммы:** [`GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg.sha256`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg.sha256)
 
 Сверка `SHA-256` в Терминале macOS перед открытием образа (подставьте имя скачанного файла; значение должно совпасть с указанным выше):
 
 ```bash
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-arm64.dmg
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg
 ```
 
 **Порядок установки на macOS**
@@ -69,15 +69,19 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.26.1-alpha-mac-x64.dmg
 
 ### Как остановить
 
-Нажмите **«Остановить»**, чтобы прекратить открытие новых позиций. Открытые позиции остаются под защитой, включая следящий стоп, пока брокер не подтвердит, что позиций больше нет. Для закрытия позиции используйте отдельное действие.
+Нажмите **«Остановить»**, чтобы прекратить открытие новых позиций. Открытые позиции остаются под защитой, включая следящий стоп, до свежей проверки у брокера после остановки, подтверждающей отсутствие открытых позиций. Для закрытия позиции используйте отдельное действие.
 
 **Аварийная остановка ядра** требует двух подтверждений и сразу прекращает работу ядра, включая сопровождение следящим стопом. Уже выставленные у брокера стоп-лосс и тейк-профит сохраняются. Позиции остаются открытыми.
 
 ## 3. Как обновить
 
+> **Перед запуском агента после обновления.** Когда вы нажимаете «Запустить», агент начинает торговлю через привязанный счёт, даже если он был сохранён в режиме «Мониторинг и анализ · без сделок» или «Исполнение выключено». Агент может отправлять ордера на этот счёт. После обновления агент остаётся остановленным до ручного запуска. Проверки счёта и лимиты риска продолжают действовать.
+
 Программа загружает обновление в фоне. Когда оно готово, нажмите **«Обновить»** в уведомлении или в окне **«О программе»**. Приложение дождётся безопасного момента и перезапустится. Профили агентов, подключённые счета и история чата сохраняются. Программа проверяет подпись манифеста и целостность пакета перед установкой.
 
 Если обновление завершится ошибкой, программа вернётся к предыдущей версии. Если обновление не предлагается, откройте [список выпусков](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases). При возврате к 0.17.3-alpha или более ранней версии восстановите резервную копию, сделанную перед обновлением.
+
+При откате с `v0.27.0-alpha` на `v0.26.1-alpha` восстановите резервную копию данных, сделанную перед обновлением.
 
 ## 4. Обратная связь
 
