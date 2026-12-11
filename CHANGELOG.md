@@ -6,10 +6,12 @@ Full release packages and checksums are available on [GitHub Releases](https://g
 
 ## [v0.26.1-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.26.1-alpha) — 2026-12-09
 
-*Platforms: macOS (Apple Silicon, Intel).*
+*Platforms: Windows x64 and macOS (Apple Silicon, Intel).*
+
+Windows users upgrading from `v0.25.2-alpha` also receive the Control Desk and agent memory changes described under `v0.26.0-alpha` below.
 
 ### Fixed
-- A MetaTrader copy started by the program no longer opens as a black window with a white corner. Under Wine the terminal was created minimized, which Wine shows on the Mac screen while Windows keeps it iconic, so MetaTrader never laid its window out. The copy is now started with a normal, non-activating window, and a copy whose saved window state is minimized gets a normal placement on the primary work area before the start. A placement the user set is not touched.
+- On macOS, Golden Breeze restores a minimized MT5 window before launching the terminal under Wine. The terminal opens without taking focus and no longer shows a black window with a white corner. Other saved window positions are preserved.
 
 ## [v0.26.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.26.0-alpha) — 2026-12-09
 
