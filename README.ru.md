@@ -17,7 +17,7 @@
 <!-- showcase:installers -->
 Установщики FirstInstall в канале `stable` — [v0.27.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha)
 
-| Платформа | Установщик | Размер | Опубликован |
+| Платформа | Установщик | Размер | Дата выпуска |
 |---|---|---|---|
 | Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.27.0-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha.exe) | 390,4 МиБ (409 386 264 байт) | 11.12.2026 |
 | macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) или новее | [`GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg) | 587,1 МиБ (615 609 561 байт) | 11.12.2026 |
