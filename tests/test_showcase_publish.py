@@ -152,6 +152,9 @@ class FakeGitHubAndPagesState:
         ]
         self.merge_reject_status: int | None = None
         self.drop_response_once: set[str] = set()
+        self.simulate_ref_lag = False
+        self.hide_post_sign_head = False
+        self.delayed_states = set()
         self.pages_lag_polls: int = 0
         self.pages_stale_paths: set[str] = set()
         self.pages_blobs: dict[str, bytes] = dict(base_showcase_blobs)
@@ -265,6 +268,15 @@ class FakeGitHubAndPagesState:
             branch_ref = str(variables.get("branchRef") or "")
             bname = branch_ref.removeprefix("refs/heads/")
             branch_oid = self.branches.get(bname)
+            if self.hide_post_sign_head and self.create_commit_calls:
+                branch_oid = self.main_oid
+            if self.simulate_ref_lag and branch_oid is not None:
+                if not self.create_commit_calls and "create" not in self.delayed_states:
+                    self.delayed_states.add("create")
+                    branch_oid = None
+                elif self.create_commit_calls and "sign" not in self.delayed_states:
+                    self.delayed_states.add("sign")
+                    branch_oid = self.main_oid
             branch_target = (
                 self.commits[branch_oid] if branch_oid in self.commits else None
             )
@@ -1077,6 +1089,29 @@ class TestPublishStateMachine(unittest.TestCase):
         first = sp._branch_options(prefix + "c" * 28, base)
         second = sp._branch_options(prefix + "d" * 28, base)
         self.assertTrue(set(first).isdisjoint(second))
+
+    def test_lost_commit_response_and_stale_reads_do_not_repeat_the_mutation(self):
+        with tempfile.TemporaryDirectory(prefix="pub-stale-head-") as td:
+            wc = self._make_delta_worktree(pathlib.Path(td))
+            state = self._new_mock_state()
+            state.hide_post_sign_head = True
+            state.drop_response_once.add("createCommitOnBranch")
+            with self.assertRaises(sp.TransientTransportError):
+                self._publish(wc, state)
+            self.assertEqual((state.create_commit_calls, state.create_pr_calls), (1, 0))
+            state.hide_post_sign_head = False
+            self.assertEqual(self._publish(wc, state).status, "published_and_verified")
+            self.assertEqual((state.create_commit_calls, state.create_pr_calls), (1, 1))
+
+    def test_replicas_lag_after_branch_creation_and_commit(self):
+        with tempfile.TemporaryDirectory(prefix="pub-replica-") as td:
+            wc = self._make_delta_worktree(pathlib.Path(td))
+            state = self._new_mock_state()
+            state.simulate_ref_lag = True
+            result = self._publish(wc, state)
+            self.assertEqual(result.status, "published_and_verified")
+            self.assertEqual(state.delayed_states, {"create", "sign"})
+            self.assertEqual((state.create_ref_calls, state.create_commit_calls, state.create_pr_calls), (1, 1, 1))
 
     def test_creation_interrupted_with_two_reserved_names(self):
         with tempfile.TemporaryDirectory(prefix="pub-empty-refs-") as td:

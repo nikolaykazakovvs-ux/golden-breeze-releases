@@ -2345,6 +2345,34 @@ def _verify_pr_before_merge(
     )
 
 
+def _read_after_write(
+    client: GitHubAppClient,
+    branch_name: str,
+    base_oid: str,
+    sleeper: Callable[[float], None],
+    *,
+    signing: bool = False,
+    merged: bool = False,
+) -> RemoteRepoSnapshot:
+    """After a GitHub mutation, a replica may briefly report the previous ref.
+
+    Retry only reads of the known pre-write state. Any other head or base is
+    returned immediately for the caller's exact identity and tree checks.
+    """
+    for delay in (0, 1, 2, 4, 8):
+        if delay:
+            sleeper(delay)
+        snapshot = client.inspect_repo_state(branch_name)
+        if snapshot.main_oid != base_oid:
+            return snapshot
+        if merged:
+            continue
+        oid = (snapshot.branch_commit or {}).get("oid")
+        if oid is not None and (not signing or oid != base_oid):
+            return snapshot
+    return snapshot
+
+
 def publish_showcase(
     repo_root: pathlib.Path,
     *,
@@ -2520,7 +2548,7 @@ def publish_showcase(
                 oid=verification.base_oid,
             )
         except TransientTransportError as exc:
-            recovered = client.inspect_repo_state(branch_name)
+            recovered = _read_after_write(client, branch_name, verification.base_oid, sleeper)
             if (
                 recovered.branch_commit is None
                 or recovered.branch_commit.get("oid") != verification.base_oid
@@ -2529,7 +2557,9 @@ def publish_showcase(
                     "CREATE_BRANCH_FAILED",
                     f"Failed to create '{branch_name}' at '{verification.base_oid}': {exc.detail}",
                 ) from None
-        snapshot = client.inspect_repo_state(branch_name)
+        snapshot = _read_after_write(client, branch_name, verification.base_oid, sleeper)
+        if snapshot.branch_commit is not None and snapshot.branch_commit.get("oid") != verification.base_oid:
+            raise ShowcasePublishError("UNEXPECTED_BRANCH_HEAD", "New branch moved before signing")
 
     elif snapshot.branch_commit.get("oid") == verification.base_oid:
         raise ShowcasePublishError("UNOWNED_BRANCH_AT_BASE", f"Cannot establish ownership of existing branch '{branch_name}'")
@@ -2560,18 +2590,12 @@ def publish_showcase(
                 changed_contents=verification.changed_contents,
             )
         except TransientTransportError:
-            recovered = client.inspect_repo_state(branch_name)
+            recovered = _read_after_write(client, branch_name, verification.base_oid, sleeper, signing=True)
+            if recovered.main_oid != verification.base_oid:
+                raise ShowcasePublishError("REMOTE_MAIN_MOVED", "Main changed during commit recovery")
             rec_commit = recovered.branch_commit
             if rec_commit is not None and rec_commit.get("oid") != verification.base_oid:
                 commit_obj = rec_commit
-            elif rec_commit is not None and rec_commit.get("oid") == verification.base_oid:
-                commit_obj = client.create_commit_on_branch(
-                    branch_name=branch_name,
-                    expected_head_oid=verification.base_oid,
-                    headline=SHOWCASE_PR_TITLE,
-                    body=commit_body,
-                    changed_contents=verification.changed_contents,
-                )
             else:
                 raise
         commit_oid = assert_valid_github_signed_commit(
@@ -2600,7 +2624,7 @@ def publish_showcase(
             )
 
     if existing_pr is None:
-        current = client.inspect_repo_state(branch_name)
+        current = _read_after_write(client, branch_name, verification.base_oid, sleeper, signing=True)
         if current.main_oid != verification.base_oid:
             raise ShowcasePublishError("REMOTE_MAIN_MOVED", "Remote main moved before PR creation")
         if (current.branch_commit or {}).get("oid") != commit_oid:
@@ -2690,7 +2714,7 @@ def publish_showcase(
             merge_commit_oid = raw_merge_sha
     except TransientTransportError:
         post_pr = client.get_pull_request(pr_number)
-        post_snap = client.inspect_repo_state(branch_name)
+        post_snap = _read_after_write(client, branch_name, verification.base_oid, sleeper, merged=True)
         if (
             post_pr.get("merged") is True
             and _is_showcase_bot(post_pr)
@@ -2708,7 +2732,7 @@ def publish_showcase(
             ) from None
         raise
 
-    final_snap = client.inspect_repo_state(branch_name)
+    final_snap = _read_after_write(client, branch_name, verification.base_oid, sleeper, merged=True)
     if final_snap.main_tree_oid != verification.expected_tree_oid:
         raise ShowcasePublishError(
             "POST_MERGE_MAIN_TREE_MISMATCH",
