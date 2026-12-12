@@ -17,7 +17,7 @@ Configure agentes e estratégias para contas do MetaTrader 5. No Painel de contr
 <!-- showcase:installers -->
 Pacotes FirstInstall no canal `stable` — [v0.27.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha)
 
-| Plataforma | Instalador | Tamanho | Publicação |
+| Plataforma | Instalador | Tamanho | Data de lançamento |
 |---|---|---|---|
 | Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.27.0-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha.exe) | 390,4 MiB (409.386.264 bytes) | 11.12.2026 |
 | macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) ou posterior | [`GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg) | 587,1 MiB (615.609.561 bytes) | 11.12.2026 |
