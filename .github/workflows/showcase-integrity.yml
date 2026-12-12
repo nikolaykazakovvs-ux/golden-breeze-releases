@@ -1,0 +1,55 @@
+name: Showcase integrity
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review, edited]
+
+permissions:
+  contents: read
+
+jobs:
+  integrity:
+    name: Showcase integrity
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Get the trusted verifier at the PR base
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: verifier
+          persist-credentials: false
+
+      - name: Get the proposed merge tree as data only
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          path: candidate
+          persist-credentials: false
+
+      - name: Check language parity, links and script syntax
+        run: |
+          python3 -I -B verifier/tools/check_bilingual.py candidate
+          node --check candidate/docs/app.js
+
+      - name: Set up Python for the independent reproduction
+        if: github.event.pull_request.user.id == 368104345
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12'
+
+      - name: Reproduce the bot's entire change using only trusted base code
+        if: github.event.pull_request.user.id == 368104345
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          set -euo pipefail
+          python -m pip install --disable-pip-version-check --no-input --only-binary=:all: cryptography==50.0.1
+          cd verifier
+          python tools/showcase_release.py --output "$RUNNER_TEMP/review.json"
+          python tools/showcase_render.py --input "$RUNNER_TEMP/review.json"
+          git add --update -- README*.md CHANGELOG.md docs/
+          expected=$(git write-tree)
+          actual=$(git -C ../candidate rev-parse 'HEAD^{tree}')
+          test "$expected" = "$actual"

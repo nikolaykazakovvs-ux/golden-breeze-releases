@@ -1,6 +1,6 @@
 # Changelog
 
-User-facing release history for published Golden Breeze releases from `v0.16.0-alpha` through `v0.27.0-alpha` (`stable` channel). Dates reflect public GitHub Releases publication dates.
+User-facing release history for published Golden Breeze releases since `v0.16.0-alpha` (`stable` channel). Dates reflect public GitHub Releases publication dates.
 
 Full release packages and checksums are available on [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).
 

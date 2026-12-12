@@ -1,0 +1,55 @@
+{
+  "v0.27.0-alpha": {
+    "platforms": [
+      "win-x64",
+      "mac-arm64",
+      "mac-x64"
+    ],
+    "warning": {
+      "en": [
+        "**Before starting an agent after updating.** When you click **Start**, the agent trades through its linked account, even if it was previously saved in **Monitoring and analysis · no orders** or **Execution off**. It can submit orders on that account. The agent remains stopped after updating until you start it manually. Account checks and risk limits still apply."
+      ],
+      "ru": [
+        "**Перед запуском агента после обновления.** Когда вы нажимаете «Запустить», агент начинает торговлю через привязанный счёт, даже если он был сохранён в режиме «Мониторинг и анализ · без сделок» или «Исполнение выключено». Агент может отправлять ордера на этот счёт. После обновления агент остаётся остановленным до ручного запуска. Проверки счёта и лимиты риска продолжают действовать."
+      ],
+      "uk": [
+        "**Перед запуском агента після оновлення.** Коли ви натискаєте «Запустити», агент починає торгівлю через прив’язаний рахунок, навіть якщо його було збережено в режимі «Моніторинг і аналіз · без угод» або «Виконання вимкнено». Агент може надсилати ордери на цей рахунок. Після оновлення агент залишається зупиненим до ручного запуску. Перевірки рахунку й ліміти ризику надалі діють."
+      ],
+      "es": [
+        "**Antes de iniciar un agente después de actualizar.** Al pulsar **Start** (Iniciar), el agente opera mediante la cuenta vinculada, aunque se hubiera guardado en modo de seguimiento y análisis o con la ejecución desactivada. Puede enviar órdenes a esa cuenta. Tras actualizar, el agente permanece detenido hasta que lo inicie manualmente. Las comprobaciones de la cuenta y los límites de riesgo siguen aplicándose."
+      ],
+      "pt-BR": [
+        "**Antes de iniciar um agente após a atualização.** Ao clicar em **Start** (Iniciar), o agente opera pela conta vinculada, mesmo que tenha sido salvo em modo de monitoramento e análise ou com a execução desativada. Ele pode enviar ordens para essa conta. Após a atualização, o agente permanece parado até receber um comando manual de início. As verificações da conta e os limites de risco continuam valendo."
+      ],
+      "zh-CN": [
+        "**更新后启动智能体之前。** 点击 **Start**（启动）后，智能体将通过绑定账户交易，即使之前保存的是监控分析模式或停用状态。智能体可以向该账户提交订单。更新后，智能体会保持停止，直到您手动启动。账户检查与风险限额仍然适用。"
+      ]
+    },
+    "highlights": {
+      "en": [
+        "The Control Desk’s **Wide** and **Chart only** modes give the chart more room. Studio’s **Create a strategy** card opens the selected agent’s conversation with its instrument and timeframe. Replay keeps the linked account. Select **Read available broker range** to use a range based on the broker’s history. Regular broker accounts can use the built-in **Standard account (5% daily / 10% total)** risk profile. The Control Desk and Settings show the MT5 connection and trading permissions separately. When an agent stops on its own, the Control Desk shows when and why.",
+        "The Control Desk refreshes its agent list automatically. The history shows decisions from the selected agent on its account, including decisions made under older configurations. The summary shows the latest decision for the active configuration. The risk card and details display the same figures and timestamp, with a label when the data is stale. After you click **Stop**, the agent checks its positions with the broker again. Protection ends when that check confirms that no positions remain."
+      ],
+      "ru": [
+        "В Пульте режимы «Широкий» и «Только график» дают графику больше места. В Студии карточка «Создать стратегию» открывает диалог выбранного агента с его инструментом и таймфреймом. Replay сохраняет привязанный счёт. Чтобы выбрать период по истории брокера, нажмите «Прочитать доступный диапазон брокера». Для обычных брокерских счетов доступен встроенный риск‑профиль «Стандартный счёт (5% в день / 10% всего)». Пульт и Настройки отдельно показывают состояние подключения MT5 и разрешение на торговлю. Если агент остановился сам, Пульт показывает время и причину остановки.",
+        "Пульт обновляет список агентов автоматически. В журнале видны решения выбранного агента на его счёте, включая решения прежних версий конфигурации. Сводка показывает последнее решение рабочей конфигурации. Карточка риска и подробности используют один снимок с отметкой времени и показывают, если сведения устарели. После нажатия «Остановить» агент повторно проверяет позиции у брокера и завершает сопровождение, когда эта проверка подтверждает отсутствие позиций."
+      ],
+      "uk": [
+        "На Пульті режими «Широкий» і «Лише графік» дають більше місця графіку. У Студії картка «Створити стратегію» відкриває діалог вибраного агента з його інструментом і таймфреймом. Replay зберігає прив’язаний рахунок. Щоб вибрати період за історією брокера, натисніть «Прочитати доступний діапазон брокера». Для звичайних брокерських рахунків доступний вбудований ризик‑профіль «Стандартний рахунок (5% на день / 10% всього)». Пульт і Налаштування окремо показують стан підключення MT5 і дозвіл на торгівлю. Якщо агент зупинився сам, Пульт показує час і причину зупинки.",
+        "Пульт оновлює список агентів автоматично. У журналі видно рішення вибраного агента на його рахунку, у тому числі рішення попередніх версій конфігурації. Зведення показує останнє рішення робочої конфігурації. Картка ризику й подробиці використовують один знімок із позначкою часу й показують, якщо дані застаріли. Після натискання «Зупинити» агент повторно перевіряє позиції у брокера і завершує супровід, коли ця перевірка підтверджує відсутність позицій."
+      ],
+      "es": [
+        "Los modos de pantalla ancha y solo gráfico del Panel de Control dan más espacio al gráfico. La tarjeta **Crear una estrategia** de Agent Studio abre la conversación del agente seleccionado con su instrumento e intervalo de tiempo. Replay mantiene la cuenta vinculada. Seleccione **Read available broker range** (Consultar el intervalo disponible del bróker) para elegir un período basado en el historial del bróker. Las cuentas de bróker convencionales pueden usar el perfil **Cuenta estándar (5 % diario / 10 % total)**. El Panel de Control y Ajustes muestran por separado la conexión de MT5 y el permiso para operar. Si un agente se detiene por sí solo, el Panel de Control muestra cuándo y por qué.",
+        "El Panel de Control actualiza la lista de agentes automáticamente. El historial muestra las decisiones del agente seleccionado en su cuenta, incluidas las de configuraciones anteriores. El resumen muestra la última decisión de la configuración activa. La tarjeta de riesgo y sus detalles muestran los mismos importes y la misma hora, con un aviso cuando los datos están desactualizados. Al pulsar **Stop** (Detener), el agente vuelve a consultar sus posiciones con el bróker. La protección termina cuando esa consulta confirma que no quedan posiciones."
+      ],
+      "pt-BR": [
+        "Os modos de tela larga e somente gráfico do Painel de Controle dão mais espaço ao gráfico. O cartão **Criar uma estratégia** do Agent Studio abre a conversa do agente selecionado com o instrumento e o período gráfico correspondentes. O Replay mantém a conta vinculada. Selecione **Read available broker range** (Consultar o intervalo disponível na corretora) para escolher um período com base no histórico da corretora. Contas comuns de corretora podem usar o perfil **Conta padrão (5% ao dia / 10% no total)**. O Painel de Controle e as Configurações mostram separadamente a conexão do MT5 e a permissão para operar. Quando um agente para por conta própria, o Painel de Controle mostra o horário e o motivo.",
+        "O Painel de Controle atualiza a lista de agentes automaticamente. O histórico mostra as decisões do agente selecionado na conta correspondente, inclusive as tomadas em configurações anteriores. O resumo mostra a última decisão da configuração ativa. O cartão de risco e os detalhes exibem os mesmos valores e horário, com um aviso quando os dados estão desatualizados. Ao clicar em **Stop** (Parar), o agente consulta novamente suas posições na corretora. A proteção termina quando essa consulta confirma que nenhuma posição permanece aberta."
+      ],
+      "zh-CN": [
+        "控制台的宽屏和仅图表模式为图表留出更多空间。智能体工作室的**创建策略**卡片会打开所选智能体的对话，并填入交易品种和时间周期。Replay 保留绑定账户。点击 **Read available broker range**（读取经纪商可用区间），可根据经纪商的历史数据设置回放区间。普通经纪商账户可使用内置的**标准账户（每日 5%／总计 10%）**风险配置。控制台与设置页面分别显示 MT5 连接状态与交易权限。如果智能体自行停止，控制台会显示停止时间和原因。",
+        "控制台会自动刷新智能体列表。决策历史按选定智能体及其账户显示，包含旧版配置下产生的决策。摘要显示当前配置的最新决策。风险卡片与详情显示相同的数值和时间，并标明过时的数据。点击 **Stop**（停止）后，智能体会再次向经纪商查询持仓，确认没有剩余持仓后才结束保护。"
+      ]
+    }
+  }
+}

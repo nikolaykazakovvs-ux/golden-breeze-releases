@@ -1,0 +1,285 @@
+name: Public Showcase Delivery
+
+on:
+  workflow_run:
+    workflows: ["Showcase release signal"]
+    types: [completed]
+  push:
+    branches:
+      - main
+    paths:
+      - 'showcase/**'
+      - 'tools/showcase_*.py'
+      - '.github/workflows/showcase*.yml'
+      - 'docs/CONTENT-MAINTENANCE.md'
+      - 'README.md'
+      - 'README.uk.md'
+      - 'README.ru.md'
+      - 'README.es.md'
+      - 'README.pt-BR.md'
+      - 'README.zh-CN.md'
+      - 'CHANGELOG.md'
+      - 'docs/index.html'
+      - 'docs/first-start.md'
+      - 'docs/roadmap.md'
+      - 'docs/uk/index.html'
+      - 'docs/uk/first-start.md'
+      - 'docs/uk/roadmap.md'
+      - 'docs/en/index.html'
+      - 'docs/en/first-start.md'
+      - 'docs/en/roadmap.md'
+      - 'docs/sitemap.xml'
+      - 'docs/styles.css'
+      - 'docs/app.js'
+  repository_dispatch:
+    types:
+      - showcase-sync
+      - showcase-update
+      - showcase-release-updated
+      - showcase-content-updated
+  schedule:
+    - cron: '0 10 * * *'
+      timezone: 'Europe/Kyiv'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: showcase-delivery-${{ github.repository }}
+  cancel-in-progress: false
+
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+  PYTHONUTF8: '1'
+
+jobs:
+  prepare:
+    name: Prepare Showcase Candidate
+    if: >-
+      github.repository == 'nikolaykazakovvs-ux/golden-breeze-releases' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name != 'workflow_run' ||
+        (github.event.workflow_run.conclusion == 'success' &&
+         github.event.workflow_run.head_repository.full_name == github.repository &&
+         (github.event.workflow_run.event == 'release' || github.event.workflow_run.event == 'workflow_dispatch')))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    outputs:
+      base_oid: ${{ steps.inspect.outputs.base_oid }}
+      expected_tree_oid: ${{ steps.inspect.outputs.expected_tree_oid }}
+      delta_digest: ${{ steps.inspect.outputs.delta_digest }}
+      has_delta: ${{ steps.inspect.outputs.has_delta }}
+    steps:
+      - name: Checkout trusted main
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          repository: nikolaykazakovvs-ux/golden-breeze-releases
+          ref: refs/heads/main
+          persist-credentials: false
+          fetch-depth: 1
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: '3.12'
+
+      - name: Install binary cryptography for release provenance verification
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m pip install --disable-pip-version-check --no-input --only-binary=:all: cryptography==50.0.1
+
+      - name: Collect verified release metadata
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          python tools/showcase_release.py --output "${RUNNER_TEMP}/showcase-release.json"
+
+      - name: Render public showcase files
+        shell: bash
+        run: |
+          set -euo pipefail
+          python tools/showcase_render.py --input "${RUNNER_TEMP}/showcase-release.json"
+
+      - name: Verify candidate paths, checks, and Git tree
+        id: inspect
+        shell: bash
+        run: |
+          set -euo pipefail
+          python tools/showcase_publish.py verify \
+            --repo-root . \
+            --expected-repo nikolaykazakovvs-ux/golden-breeze-releases \
+            --release-json "${RUNNER_TEMP}/showcase-release.json" \
+            --output-manifest "${RUNNER_TEMP}/prepare-manifest.json" \
+            --github-output "${GITHUB_OUTPUT}"
+
+  verify:
+    name: Independent Showcase Verification
+    needs:
+      - prepare
+    if: >-
+      github.repository == 'nikolaykazakovvs-ux/golden-breeze-releases' &&
+      needs.prepare.outputs.has_delta == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    outputs:
+      verified_base_oid: ${{ steps.reverify.outputs.base_oid }}
+      verified_tree_oid: ${{ steps.reverify.outputs.expected_tree_oid }}
+      verified_delta_digest: ${{ steps.reverify.outputs.delta_digest }}
+      has_delta: ${{ steps.reverify.outputs.has_delta }}
+    steps:
+      - name: Checkout trusted main independently
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          repository: nikolaykazakovvs-ux/golden-breeze-releases
+          ref: refs/heads/main
+          persist-credentials: false
+          fetch-depth: 1
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: '3.12'
+
+      - name: Install binary cryptography for release provenance verification
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m pip install --disable-pip-version-check --no-input --only-binary=:all: cryptography==50.0.1
+
+      - name: Reproduce release metadata independently
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          python tools/showcase_release.py --output "${RUNNER_TEMP}/verify-release.json"
+
+      - name: Reproduce showcase render independently
+        shell: bash
+        run: |
+          set -euo pipefail
+          python tools/showcase_render.py --input "${RUNNER_TEMP}/verify-release.json"
+
+      - name: Verify reproduced paths, bilingual parity, JS syntax, and exact Git tree
+        id: reverify
+        shell: bash
+        env:
+          EXPECT_BASE_OID: ${{ needs.prepare.outputs.base_oid }}
+          EXPECT_TREE_OID: ${{ needs.prepare.outputs.expected_tree_oid }}
+          EXPECT_DELTA_DIGEST: ${{ needs.prepare.outputs.delta_digest }}
+          EXPECT_HAS_DELTA: ${{ needs.prepare.outputs.has_delta }}
+        run: |
+          set -euo pipefail
+          python tools/showcase_publish.py verify \
+            --repo-root . \
+            --expected-repo nikolaykazakovvs-ux/golden-breeze-releases \
+            --release-json "${RUNNER_TEMP}/verify-release.json" \
+            --expect-base-oid "${EXPECT_BASE_OID}" \
+            --expect-tree-oid "${EXPECT_TREE_OID}" \
+            --expect-delta-digest "${EXPECT_DELTA_DIGEST}" \
+            --expect-has-delta "${EXPECT_HAS_DELTA}" \
+            --output-manifest "${RUNNER_TEMP}/verify-manifest.json" \
+            --github-output "${GITHUB_OUTPUT}"
+
+  publish:
+    name: Publish Verified Showcase via GitHub App
+    needs:
+      - prepare
+      - verify
+    if: >-
+      github.repository == 'nikolaykazakovvs-ux/golden-breeze-releases' &&
+      github.ref == 'refs/heads/main' &&
+      needs.prepare.outputs.has_delta == 'true' &&
+      needs.verify.outputs.has_delta == 'true' &&
+      needs.prepare.outputs.base_oid == needs.verify.outputs.verified_base_oid &&
+      needs.prepare.outputs.expected_tree_oid == needs.verify.outputs.verified_tree_oid &&
+      needs.prepare.outputs.delta_digest == needs.verify.outputs.verified_delta_digest
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    environment: showcase-publish
+    permissions:
+      contents: read
+      checks: read
+    steps:
+      - name: Checkout trusted main for clean reproduction
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          repository: nikolaykazakovvs-ux/golden-breeze-releases
+          ref: refs/heads/main
+          persist-credentials: false
+          fetch-depth: 1
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: '3.12'
+
+      - name: Install binary cryptography for release provenance verification
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m pip install --disable-pip-version-check --no-input --only-binary=:all: cryptography==50.0.1
+
+      - name: Reproduce release metadata on trusted main
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          python tools/showcase_release.py --output "${RUNNER_TEMP}/publish-release.json"
+
+      - name: Render and pre-verify delta before token minting
+        shell: bash
+        env:
+          VERIFIED_BASE_OID: ${{ needs.verify.outputs.verified_base_oid }}
+          VERIFIED_TREE_OID: ${{ needs.verify.outputs.verified_tree_oid }}
+          VERIFIED_DELTA_DIGEST: ${{ needs.verify.outputs.verified_delta_digest }}
+        run: |
+          set -euo pipefail
+          python tools/showcase_render.py --input "${RUNNER_TEMP}/publish-release.json"
+          python tools/showcase_publish.py verify \
+            --repo-root . \
+            --expected-repo nikolaykazakovvs-ux/golden-breeze-releases \
+            --release-json "${RUNNER_TEMP}/publish-release.json" \
+            --expect-base-oid "${VERIFIED_BASE_OID}" \
+            --expect-tree-oid "${VERIFIED_TREE_OID}" \
+            --expect-delta-digest "${VERIFIED_DELTA_DIGEST}" \
+            --expect-has-delta true
+
+      - name: Mint single-repository GitHub App token
+        id: app-token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          app-id: ${{ vars.SHOWCASE_APP_ID }}
+          private-key: ${{ secrets.SHOWCASE_APP_PRIVATE_KEY }}
+          owner: nikolaykazakovvs-ux
+          repositories: golden-breeze-releases
+          permission-contents: write
+          permission-pull-requests: write
+
+      - name: Publish server-signed PR, merge on exact SHA, and verify GitHub Pages
+        shell: bash
+        env:
+          SHOWCASE_CHECKS_TOKEN: ${{ github.token }}
+          SHOWCASE_GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
+          VERIFIED_BASE_OID: ${{ needs.verify.outputs.verified_base_oid }}
+          VERIFIED_TREE_OID: ${{ needs.verify.outputs.verified_tree_oid }}
+          VERIFIED_DELTA_DIGEST: ${{ needs.verify.outputs.verified_delta_digest }}
+        run: |
+          set -euo pipefail
+          python tools/showcase_publish.py publish \
+            --repo-root . \
+            --repo nikolaykazakovvs-ux/golden-breeze-releases \
+            --release-json "${RUNNER_TEMP}/publish-release.json" \
+            --expect-base-oid "${VERIFIED_BASE_OID}" \
+            --expect-tree-oid "${VERIFIED_TREE_OID}" \
+            --expect-delta-digest "${VERIFIED_DELTA_DIGEST}" \
+            --output-receipt "${RUNNER_TEMP}/publish-receipt.json"
