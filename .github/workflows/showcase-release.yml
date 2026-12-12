@@ -1,0 +1,19 @@
+name: Showcase release signal
+
+# Release events can run on tags. Never check out a tag or give this job
+# credentials. The receiving workflow reads the current main independently.
+on:
+  release:
+    types: [published, edited, deleted, unpublished, prereleased, released]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  signal:
+    if: github.repository == 'nikolaykazakovvs-ux/golden-breeze-releases'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Notify the main-branch reconciler
+        run: echo "Reconcile the public release list from main."

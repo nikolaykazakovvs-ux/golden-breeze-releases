@@ -22,10 +22,12 @@
     <div class="container access-banner__inner">
       <span class="access-banner__badge">
         <span class="access-banner__dot" aria-hidden="true"></span>
-        Multi-Agent Trading Platform · Windows x64 · macOS · Snapshot as of December 9, 2026
+        <!-- showcase:release-banner -->
+        Multi-Agent Trading Platform · Windows x64 · macOS · Latest installer publication · 2026-12-11
       </span>
       <span>
-        <strong>v0.27.0-alpha</strong> · Windows x64 · macOS · Pre-release, FirstInstall · <a href="#download">Download &amp; verify SHA-256</a>
+        <strong>v0.27.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)</strong> · FirstInstall · <a href="#download">Download &amp; verify SHA-256</a>
+        <!-- /showcase:release-banner -->
       </span>
     </div>
   </div>
@@ -82,14 +84,17 @@
           >EN</a>
         </div>
 
+        <!-- showcase:release-button -->
         <a
           class="btn btn--primary btn--sm header-release-btn"
           href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha"
-          aria-label="Golden Breeze v0.27.0-alpha · Windows x64 · macOS"
+          data-platform="win-x64"
+          aria-label="Golden Breeze v0.27.0-alpha · Windows x64"
         >
           <span class="header-release-btn__full">v0.27.0-alpha</span>
           <span class="header-release-btn__short" aria-hidden="true">v0.27-alpha</span>
         </a>
+        <!-- /showcase:release-button -->
 
         <button
           id="nav-toggle"
@@ -118,6 +123,7 @@
             AI agents analyse markets, place trades through MetaTrader 5 (MT5), and manage positions. Select a strategy, account, and risk limits in Agent Studio. Use the Control Desk to manage trading sessions and see what each agent decides.
           </p>
 
+          <!-- showcase:hero-downloads -->
           <div class="hero__actions">
             <a
               class="btn btn--primary"
@@ -138,6 +144,7 @@
               <span>Download for macOS (Intel)<small class="btn__note">macOS 14.0 (Sonoma) or later</small></span>
             </a>
           </div>
+          <!-- /showcase:hero-downloads -->
         </div>
 
         <!-- Published release card -->
@@ -155,80 +162,64 @@
           </p>
         </div>
 
+        <!-- showcase:features -->
         <div class="cards-grid">
-          <!-- Card 1 -->
           <article class="feature-card">
             <div class="feature-card__top">
               <div class="feature-card__header">
                 <h3 class="feature-card__title">Control Panel</h3>
               </div>
-              <p class="feature-card__desc">
-                Follow the MT5 chart, positions, and each agent’s decisions. Manage trading sessions from one screen.
-              </p>
+              <p class="feature-card__desc">Follow the MT5 chart, positions, and each agent’s decisions. Manage trading sessions from one screen.</p>
             </div>
           </article>
 
-          <!-- Card 2 -->
           <article class="feature-card">
             <div class="feature-card__top">
               <div class="feature-card__header">
                 <h3 class="feature-card__title">Chat and Knowledge Library</h3>
               </div>
-              <p class="feature-card__desc">
-                Discuss ideas with your chosen AI model. Add resources to the library and delegate research to a specialist agent.
-              </p>
+              <p class="feature-card__desc">Discuss ideas with your chosen AI model. Add resources to the library and delegate research to a specialist agent.</p>
             </div>
           </article>
 
-          <!-- Card 3 -->
           <article class="feature-card">
             <div class="feature-card__top">
               <div class="feature-card__header">
                 <h3 class="feature-card__title">MT5 accounts and risk</h3>
               </div>
-              <p class="feature-card__desc">
-                Connect Demo and Real accounts. Agents on the same account share risk limits.
-              </p>
+              <p class="feature-card__desc">Connect Demo and Real accounts. Agents on the same account share risk limits.</p>
             </div>
           </article>
 
-          <!-- Card 4 -->
           <article class="feature-card">
             <div class="feature-card__top">
               <div class="feature-card__header">
                 <h3 class="feature-card__title">Agent Studio and strategies</h3>
               </div>
-              <p class="feature-card__desc">
-                Choose a built-in strategy or create your own in Chat. Replay lets you review signals on saved market history.
-              </p>
+              <p class="feature-card__desc">Choose a built-in strategy or create your own in Chat. Replay lets you review signals on saved market history.</p>
             </div>
           </article>
 
-          <!-- Card 5 -->
           <article class="feature-card">
             <div class="feature-card__top">
               <div class="feature-card__header">
                 <h3 class="feature-card__title">Installation and updates</h3>
               </div>
-              <p class="feature-card__desc">
-                FirstInstall includes the environment the app needs. The app downloads subsequent updates.
-              </p>
+              <p class="feature-card__desc">FirstInstall includes the environment the app needs. The app downloads subsequent updates.</p>
             </div>
           </article>
 
-          <!-- Card 6 -->
           <article class="feature-card">
             <div class="feature-card__top">
               <div class="feature-card__header">
                 <h3 class="feature-card__title">Portfolio</h3>
                 <span class="badge badge--planned">Planned</span>
               </div>
-              <p class="feature-card__desc">
-                Capital allocation and portfolio-wide risk controls are planned.
-              </p>
+              <p class="feature-card__desc">Capital allocation and portfolio-wide risk controls are planned.</p>
             </div>
           </article>
         </div>
+        <!-- /showcase:features -->
       </div>
     </section>
 
@@ -748,11 +739,14 @@
             Features and plans
           </h2>
           <p class="section__subtitle">
-            Snapshot as of December 9, 2026 · v0.26.1-alpha · Windows x64 · macOS
+            <!-- showcase:roadmap-date -->
+            Snapshot as of 2026-12-09
+            <!-- /showcase:roadmap-date -->
           </p>
         </div>
 
         <!-- Filter buttons -->
+        <!-- showcase:roadmap-filters -->
         <div class="filter-bar">
           <div class="filter-buttons" role="group" aria-label="Filter tracks by readiness status">
             <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All tracks (16)</button>
@@ -762,10 +756,11 @@
           </div>
           <span id="filter-count" class="filter-count" aria-live="polite">Showing tracks: 16 of 16</span>
         </div>
+        <!-- /showcase:roadmap-filters -->
 
         <!-- Matrix list -->
         <div class="matrix-list">
-          <!-- 1 -->
+          <!-- showcase:roadmap-matrix -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
               <span class="badge badge--released">Available</span>
@@ -774,7 +769,6 @@
             <p class="matrix-item__text">FirstInstall includes the app environment. Updates download in the background and use an Ed25519-signed manifest. The app keeps a backup and can restore a working version if an update fails.</p>
           </article>
 
-          <!-- 2 -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
               <span class="badge badge--released">Available</span>
@@ -783,7 +777,6 @@
             <p class="matrix-item__text">Keep several chats, switch your connected AI model, and revisit past conversations.</p>
           </article>
 
-          <!-- 3 -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
               <span class="badge badge--released">Available</span>
@@ -792,7 +785,6 @@
             <p class="matrix-item__text">The interface is available in English, Ukrainian, and Russian.</p>
           </article>
 
-          <!-- 4 -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
               <span class="badge badge--released">Available</span>
@@ -801,7 +793,6 @@
             <p class="matrix-item__text">Review closed trades. The Control Panel accounts for the trading server’s time and shows the current connection state.</p>
           </article>
 
-          <!-- 5 -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
               <span class="badge badge--released">Available</span>
@@ -810,7 +801,6 @@
             <p class="matrix-item__text">Connect Demo and Real accounts, set risk rules, and manage trading from the Control Panel. The app supports FTMO rules. A one-off market analysis sends no orders.</p>
           </article>
 
-          <!-- 6 -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
               <span class="badge badge--released">Available</span>
@@ -819,7 +809,6 @@
             <p class="matrix-item__text">Discuss an idea in Chat, generate code, and save a strategy version in the Agent Studio catalogue. New-format custom strategies become selectable after passing Replay.</p>
           </article>
 
-          <!-- 7 -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
               <span class="badge badge--released">Available</span>
@@ -828,7 +817,6 @@
             <p class="matrix-item__text">Attach documents and images to chats, add resources to the library, and delegate source research to a research agent.</p>
           </article>
 
-          <!-- 7a -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
               <span class="badge badge--released">Available</span>
@@ -837,7 +825,6 @@
             <p class="matrix-item__text">Choose built-in and custom strategy versions. In the Control Panel, you can connect an account, prepare to run, stop new entries, revoke order permission, or close positions.</p>
           </article>
 
-          <!-- 7b -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
               <span class="badge badge--released">Available</span>
@@ -846,7 +833,6 @@
             <p class="matrix-item__text">Run strategy logic on saved market history. Replay shows signals. Replay excludes trade execution, profit, and returns.</p>
           </article>
 
-          <!-- 7c -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
               <span class="badge badge--released">Available</span>
@@ -855,7 +841,6 @@
             <p class="matrix-item__text">The About window shows the version, changelog, and available updates. Save an anonymised report and attach it to a support request.</p>
           </article>
 
-          <!-- 7d -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
               <span class="badge badge--released">Available</span>
@@ -864,7 +849,6 @@
             <p class="matrix-item__text">Choose a connected model, including local Ollama. The Control Panel logs agent decisions, waiting states, risk blocks, and errors.</p>
           </article>
 
-          <!-- 7e -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
               <span class="badge badge--released">Available</span>
@@ -873,7 +857,6 @@
             <p class="matrix-item__text">Agents can trade in parallel. Agents on the same account share its risk limit. Golden Breeze runs a separate background MT5 terminal for each account.</p>
           </article>
 
-          <!-- 7f -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
               <span class="badge badge--released">Available</span>
@@ -882,7 +865,6 @@
             <p class="matrix-item__text">The chart shows strategy levels, signals, agent decisions, broker executions, and open position details. Symbols come from the terminal’s Market Watch. Version 0.23.0 lets you switch timeframes from M1 to D1, add indicators and toggle the strategy’s drawing.</p>
           </article>
 
-          <!-- 8 -->
           <article class="matrix-item" data-status="planned">
             <div class="matrix-item__head">
               <span class="badge badge--planned">Planned</span>
@@ -891,7 +873,6 @@
             <p class="matrix-item__text">TradeLocker, new integrations for prop firms, and additional access options are planned. Pricing and tiers are pending.</p>
           </article>
 
-          <!-- 9 -->
           <article class="matrix-item" data-status="planned">
             <div class="matrix-item__head">
               <span class="badge badge--planned">Planned</span>
@@ -900,7 +881,6 @@
             <p class="matrix-item__text">Portfolio-level agent coordination, capital allocation, drawdown limits, and saved workflows are planned.</p>
           </article>
 
-          <!-- 10 -->
           <article class="matrix-item" data-status="deferred">
             <div class="matrix-item__head">
               <span class="badge badge--deferred">Deferred</span>
@@ -908,6 +888,7 @@
             </div>
             <p class="matrix-item__text">An integrated strategy editor, a historical backtesting engine, a Windows Authenticode certificate, and a dedicated domain are deferred.</p>
           </article>
+          <!-- /showcase:roadmap-matrix -->
         </div>
         <p class="section__subtitle" style="margin-top: 24px;">
           <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/en/roadmap.md">Feature roadmap</a>
@@ -928,19 +909,19 @@
           </p>
         </div>
 
+        <!-- showcase:release-card -->
         <aside class="release-card" aria-labelledby="release-card-heading">
           <div class="release-card__header">
             <div>
               <p class="release-card__meta">Published Release · Channel stable</p>
-              <h2 id="release-card-heading" class="release-card__title">Golden Breeze · v0.27.0-alpha · Windows x64 · macOS</h2>
+              <h2 id="release-card-heading" class="release-card__title">Golden Breeze · v0.27.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)</h2>
             </div>
             <span class="badge badge--released">Alpha</span>
           </div>
 
+          <p><strong><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha">v0.27.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)</a></strong></p>
           <p><strong>Before starting an agent after updating.</strong> When you click <strong>Start</strong>, the agent trades through its linked account, even if it was previously saved in <strong>Monitoring and analysis · no orders</strong> or <strong>Execution off</strong>. It can submit orders on that account. The agent remains stopped after updating until you start it manually. Account checks and risk limits still apply.</p>
-
           <p>The Control Desk’s <strong>Wide</strong> and <strong>Chart only</strong> modes give the chart more room. Studio’s <strong>Create a strategy</strong> card opens the selected agent’s conversation with its instrument and timeframe. Replay keeps the linked account. Select <strong>Read available broker range</strong> to use a range based on the broker’s history. Regular broker accounts can use the built-in <strong>Standard account (5% daily / 10% total)</strong> risk profile. The Control Desk and Settings show the MT5 connection and trading permissions separately. When an agent stops on its own, the Control Desk shows when and why.</p>
-
           <p>The Control Desk refreshes its agent list automatically. The history shows decisions from the selected agent on its account, including decisions made under older configurations. The summary shows the latest decision for the active configuration. The risk card and details display the same figures and timestamp, with a label when the data is stale. After you click <strong>Stop</strong>, the agent checks its positions with the broker again. Protection ends when that check confirms that no positions remain.</p>
 
           <div class="release-card__specs">
@@ -956,7 +937,7 @@
 
           <div class="hash-box">
             <div class="hash-box__header">
-              <span class="hash-box__label">SHA-256 for GoldenBreeze-FirstInstall-0.27.0-alpha.exe</span>
+              <span class="hash-box__label">Windows x64 · v0.27.0-alpha · Published 2026-12-11<br>SHA-256 for GoldenBreeze-FirstInstall-0.27.0-alpha.exe</span>
               <button class="copy-btn" type="button" data-copy-target="hero-sha256">
                 Copy SHA-256
               </button>
@@ -968,11 +949,9 @@
             Verifying SHA-256 confirms an exact byte-for-byte match between the downloaded file and the published release artifact.
           </p>
 
-          <p class="release-card__meta">macOS · v0.27.0-alpha · 11.12.2026</p>
-
           <div class="hash-box">
             <div class="hash-box__header">
-              <span class="hash-box__label">SHA-256 of file GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg (587.1 MiB (615,609,561 B))</span>
+              <span class="hash-box__label">macOS (Apple Silicon) · v0.27.0-alpha · Published 2026-12-11<br>SHA-256 of file GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg (587.1 MiB (615,609,561 B))</span>
               <button class="copy-btn" type="button" data-copy-target="hero-sha256-mac-arm64">
                 Copy SHA-256
               </button>
@@ -982,7 +961,7 @@
 
           <div class="hash-box">
             <div class="hash-box__header">
-              <span class="hash-box__label">SHA-256 of file GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg (625.3 MiB (655,646,701 B))</span>
+              <span class="hash-box__label">macOS (Intel) · v0.27.0-alpha · Published 2026-12-11<br>SHA-256 of file GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg (625.3 MiB (655,646,701 B))</span>
               <button class="copy-btn" type="button" data-copy-target="hero-sha256-mac-x64">
                 Copy SHA-256
               </button>
@@ -1000,9 +979,11 @@
             <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases">All Releases</a>
           </div>
         </aside>
+        <!-- /showcase:release-card -->
 
         <div class="two-col-grid">
           <!-- Left column: Download & verification -->
+          <!-- showcase:windows-verification -->
           <div class="panel-card panel-card--highlight">
             <h3 class="panel-card__title">1. Download &amp; SHA-256 Checksum Verification</h3>
             <ul class="checklist">
@@ -1041,6 +1022,7 @@
               </li>
             </ul>
           </div>
+          <!-- /showcase:windows-verification -->
 
           <!-- Right column: First start & auto-updates -->
           <div class="panel-card">
@@ -1068,9 +1050,10 @@
 
         <!-- Published releases history table -->
         <div class="two-col-grid" id="download-macos">
+          <!-- showcase:macos-verification -->
           <div class="panel-card panel-card--highlight">
             <h3 class="panel-card__title">3. Download for macOS and check the SHA-256</h3>
-            <p>Release <strong><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha">Golden Breeze v0.27.0-alpha</a></strong> carries the macOS packages (<code>stable</code> channel, an <code>alpha</code> pre-release). macOS 14.0 (Sonoma) or later is required; the application is <code>Golden Breeze.app</code>. On macOS, MT5 terminals launched by Golden Breeze open without taking focus. A terminal previously saved as minimized opens normally.</p>
+            <p>macOS release notes — <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha">v0.27.0-alpha · macOS (Apple Silicon), macOS (Intel)</a></p>
             <p><strong>Which processor you have:</strong> Apple menu → “About This Mac” — an Apple chip (M1 or later) means Apple Silicon, an Intel processor means Intel.</p>
             <p><strong>Minimum macOS version:</strong> macOS 14.0 (Sonoma) or later — check it before downloading <code>.dmg</code>. The application will not run on older macOS versions.</p>
             <ul class="checklist">
@@ -1097,6 +1080,7 @@
 shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg</pre>
             </div>
           </div>
+          <!-- /showcase:macos-verification -->
 
           <div class="panel-card">
             <h3 class="panel-card__title">First launch on macOS</h3>
@@ -1195,18 +1179,22 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg</pr
         </div>
 
         <div class="details-list">
+          <!-- showcase:faq-trading -->
           <details class="details-item">
             <summary>How are responsibilities divided between the user and AI agents in the trading workflow?</summary>
             <div class="details-item__body">
               Select a connected account (Demo or Real), a strategy version, and risk limits in Agent Studio. Start and stop the session in the Control Desk. The agent analyses the market and, while a session is running, can place orders and manage positions within those settings. The Control Desk log shows the agent’s decisions.
             </div>
           </details>
+          <!-- /showcase:faq-trading -->
 
           <details class="details-item">
             <summary>How do SHA-256 verification, Ed25519 manifest signatures, and Windows Authenticode certificates differ?</summary>
             <div class="details-item__body">
               These three mechanisms serve distinct purposes:<br>
+              <!-- showcase:faq-checksum -->
               1) <strong>Installer SHA-256</strong> lets you verify that your downloaded <code>GoldenBreeze-FirstInstall-0.27.0-alpha.exe</code> binary matches the trusted release file byte for byte.<br>
+              <!-- /showcase:faq-checksum -->
               2) <strong>Ed25519 cryptographic signature</strong> (<code>first-install.json.sig</code>) and <strong>HTTPS (TLS)</strong> are used by the application itself to verify the authenticity of the update manifest and packages during automatic updates from the update server.<br>
               3) <strong>Windows Authenticode certificate</strong> is a paid publisher certificate for <code>.exe</code> binaries checked by Windows SmartScreen. The <code>.exe</code> binary is not currently signed with an Authenticode certificate (purchasing it is deferred until the project reaches profitability), so Windows requests manual confirmation on initial setup.
             </div>
@@ -1236,7 +1224,9 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg</pr
             Standalone application for Windows x64 and macOS (Apple Silicon and Intel): collaborative work of specialized AI agents across the trading workflow, market analysis, execution and position management, account governance and risk control, plus strategy research and versioning.
           </p>
           <p style="margin: 0; font-size: 0.82rem; color: var(--text-muted);">
-            <code>v0.27.0-alpha</code> · Windows x64 · macOS
+            <!-- showcase:footer-versions -->
+            v0.27.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)
+            <!-- /showcase:footer-versions -->
           </p>
         </div>
 
@@ -1254,7 +1244,9 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg</pr
         <div>
           <div class="site-footer__title">Releases &amp; Feedback</div>
           <ul class="site-footer__links">
-            <li><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha">Release v0.27.0-alpha (Windows x64, macOS, FirstInstall)</a></li>
+            <!-- showcase:footer-release-links -->
+            <li><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha">v0.27.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)</a></li>
+            <!-- /showcase:footer-release-links -->
             <li><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases">All Releases</a></li>
             <li><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues">Questions, Bug Reports &amp; Partnerships (Issues)</a></li>
           </ul>

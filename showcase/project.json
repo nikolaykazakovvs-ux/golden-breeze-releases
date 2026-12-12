@@ -1,0 +1,922 @@
+{
+  "matrix_as_of": "2026-12-09",
+  "macos_requirement": {
+    "en": [
+      "macOS 14.0 (Sonoma) or later"
+    ],
+    "ru": [
+      "macOS 14.0 (Sonoma) или новее"
+    ],
+    "uk": [
+      "macOS 14.0 (Sonoma) або новіша"
+    ],
+    "es": [
+      "macOS 14.0 (Sonoma) o posterior"
+    ],
+    "pt-BR": [
+      "macOS 14.0 (Sonoma) ou posterior"
+    ],
+    "zh-CN": [
+      "macOS 14.0（Sonoma）或更高版本"
+    ]
+  },
+  "labels": {
+    "en": {
+      "release_notes": "Release notes",
+      "published": "Release date",
+      "stable_installers": "FirstInstall packages on the `stable` channel",
+      "alpha": "Alpha",
+      "all": "All tracks",
+      "released": "Available",
+      "planned": "Planned",
+      "deferred": "Deferred",
+      "showing": "Showing tracks"
+    },
+    "ru": {
+      "release_notes": "Заметки к выпуску",
+      "published": "Дата выпуска",
+      "stable_installers": "Установщики FirstInstall в канале `stable`",
+      "alpha": "Альфа",
+      "all": "Все направления",
+      "released": "В выпуске",
+      "planned": "Запланировано",
+      "deferred": "Отложено",
+      "showing": "Показано направлений"
+    },
+    "uk": {
+      "release_notes": "Нотатки до випуску",
+      "published": "Дата випуску",
+      "stable_installers": "Пакети FirstInstall у каналі `stable`",
+      "alpha": "Альфа",
+      "all": "Усі напрями",
+      "released": "У випуску",
+      "planned": "Заплановано",
+      "deferred": "Відкладено",
+      "showing": "Показано напрямів"
+    },
+    "es": {
+      "release_notes": "Notas de la versión",
+      "published": "Fecha de publicación",
+      "stable_installers": "Paquetes FirstInstall del canal `stable`",
+      "alpha": "Alfa",
+      "all": "Todas",
+      "released": "Disponible",
+      "planned": "Previsto",
+      "deferred": "Aplazado",
+      "showing": "Mostrando"
+    },
+    "pt-BR": {
+      "release_notes": "Notas da versão",
+      "published": "Data de lançamento",
+      "stable_installers": "Pacotes FirstInstall no canal `stable`",
+      "alpha": "Alfa",
+      "all": "Todas",
+      "released": "Disponível",
+      "planned": "Planejado",
+      "deferred": "Adiado",
+      "showing": "Mostrando"
+    },
+    "zh-CN": {
+      "release_notes": "发行说明",
+      "published": "发布日",
+      "stable_installers": "`stable` 通道的 FirstInstall 安装包",
+      "alpha": "Alpha",
+      "all": "全部",
+      "released": "已提供",
+      "planned": "已计划",
+      "deferred": "已推迟",
+      "showing": "显示"
+    }
+  },
+  "copy": {
+    "readme": {
+      "start": {
+        "en": [
+          "**Install the app.** On Windows, run the `.exe` (no separate Python needed). On macOS, open the `.dmg`, copy `Golden Breeze.app` to Applications, and confirm first launch.",
+          "**Prepare MetaTrader 5 (for trading).** On Windows, the installer includes everything needed to run the app—connect your MT5 account (Demo or Real) in Settings. On macOS, install desktop MetaTrader 5 from MetaQuotes or your broker (the App Store mobile version does not work), sign in once, and install Rosetta on Apple Silicon (`softwareupdate --install-rosetta`).",
+          "**Connect an AI core.** In **Settings → Cores**, connect your preferred provider (Claude CLI, Codex CLI, Antigravity CLI, Kimi CLI, OpenAI/Claude/Gemini/OpenRouter APIs, or local Ollama).",
+          "**Connect an account and configure an agent.** Add an MT5 account (Demo or Real), choose your symbol, strategy, and risk limits in **Agent Studio**, and apply the configuration.",
+          "**Start trading.** In the **Control Desk**, optionally run “One-shot market check (no trades)”, review readiness, and click **“Start”**. Installing or opening the app never opens trades automatically."
+        ],
+        "ru": [
+          "**Установите приложение.** На Windows запустите `.exe` (отдельный Python не нужен). На macOS откройте `.dmg`, перенесите `Golden Breeze.app` в папку «Программы» и подтвердите первый запуск.",
+          "**Подготовьте MetaTrader 5 (если планируете торговать).** На Windows установщик уже включает всё необходимое для запуска программы — подключите счёт MT5 (Demo или Real) в настройках. На macOS установите настольный MetaTrader 5 с сайта MetaQuotes или брокера (версия из App Store не подходит), один раз войдите в счёт и при необходимости установите Rosetta (`softwareupdate --install-rosetta` для Apple Silicon).",
+          "**Подключите ИИ-ядро.** В разделе **Настройки → Ядра** подключите удобного провайдера (Claude CLI, Codex CLI, Antigravity CLI, Kimi CLI, API OpenAI/Claude/Gemini/OpenRouter или локальную Ollama).",
+          "**Подключите счёт и настройте агента.** Добавьте счёт MT5 (Demo или Real), выберите инструмент, стратегию и лимиты риска в **Агент-студии** и примените конфигурацию.",
+          "**Запустите работу.** В **Пульте** при желании выполните «Разовый разбор рынка (без сделок)», проверьте готовность и нажмите **«Запустить»**. Сама установка и запуск программы никогда не открывают сделки автоматически."
+        ],
+        "uk": [
+          "**Встановіть застосунок.** На Windows запустіть `.exe` (окремий Python не потрібен). На macOS відкрийте `.dmg`, скопіюйте `Golden Breeze.app` до теки «Програми» й підтвердьте перший запуск.",
+          "**Підготуйте MetaTrader 5 (якщо плануєте торгувати).** На Windows інсталятор уже містить усе потрібне для запуску програми — підключіть рахунок MT5 (Demo або Real) у налаштуваннях. На macOS встановіть настільний MetaTrader 5 із сайту MetaQuotes або брокера (версія з App Store не підходить), один раз увійдіть у рахунок і за потреби встановіть Rosetta (`softwareupdate --install-rosetta` для Apple Silicon).",
+          "**Підключіть ШІ-ядро.** У розділі **Налаштування → Ядра** підключіть зручного провайдера (Claude CLI, Codex CLI, Antigravity CLI, Kimi CLI, API OpenAI/Claude/Gemini/OpenRouter або локальну Ollama).",
+          "**Підключіть рахунок і налаштуйте агента.** Додайте рахунок MT5 (Demo або Real), оберіть інструмент, стратегію й ліміти ризику в **Агент-студії** та застосуйте конфігурацію.",
+          "**Запустіть роботу.** У **Пульті** за бажанням виконайте «Разовий розбір ринку (без угод)», перевірте готовність і натисніть **«Запустити»**. Саме встановлення та запуск програми ніколи не відкривають угоди автоматично."
+        ],
+        "es": [
+          "**Instale la aplicación.** En Windows, ejecute el `.exe` (no requiere Python aparte). En macOS, abra el `.dmg`, copie `Golden Breeze.app` a Aplicaciones y confirme el primer inicio.",
+          "**Prepare MetaTrader 5 (para operar).** En Windows, el instalador incluye todo lo necesario para ejecutar la app: conecte su cuenta MT5 (Demo o Real) en Ajustes. En macOS, instale MetaTrader 5 de escritorio desde MetaQuotes o su bróker (la versión de App Store no sirve), inicie sesión una vez e instale Rosetta en Apple Silicon (`softwareupdate --install-rosetta`).",
+          "**Conecte un núcleo de IA.** En **Ajustes → Núcleos**, conecte su proveedor preferido (Claude CLI, Codex CLI, Antigravity CLI, Kimi CLI, APIs de OpenAI/Claude/Gemini/OpenRouter o Ollama local).",
+          "**Conecte una cuenta y configure un agente.** Añada una cuenta MT5 (Demo o Real), elija instrumento, estrategia y límites de riesgo en **Agent Studio** y aplique la configuración.",
+          "**Inicie la sesión.** En el **Panel de Control**, opcionalmente ejecute un análisis puntual del mercado sin operaciones, compruebe la preparación y pulse **«Iniciar»**. Instalar o abrir la app nunca abre operaciones por sí sola."
+        ],
+        "pt-BR": [
+          "**Instale o aplicativo.** No Windows, execute o `.exe` (não exige Python separado). No macOS, abra o `.dmg`, copie `Golden Breeze.app` para Aplicativos e confirme a primeira abertura.",
+          "**Prepare o MetaTrader 5 (para operar).** No Windows, o instalador já inclui tudo o que o app precisa para rodar; conecte sua conta MT5 (Demo ou Real) em Configurações. No macOS, instale o MetaTrader 5 desktop do site da MetaQuotes ou da sua corretora (a versão da App Store não serve), faça login uma vez e instale o Rosetta em Apple Silicon (`softwareupdate --install-rosetta`).",
+          "**Conecte um núcleo de IA.** Em **Configurações → Núcleos**, conecte o provedor de sua escolha (Claude CLI, Codex CLI, Antigravity CLI, Kimi CLI, APIs OpenAI/Claude/Gemini/OpenRouter ou Ollama local).",
+          "**Conecte uma conta e configure um agente.** Adicione uma conta MT5 (Demo ou Real), escolha ativo, estratégia e limites de risco no **Agent Studio** e aplique a configuração.",
+          "**Inicie a operação.** No **Painel de Controle**, opcionalmente execute uma análise pontual do mercado sem ordens, confira a prontidão e clique em **«Iniciar»**. Instalar ou abrir o app nunca abre ordens automaticamente."
+        ],
+        "zh-CN": [
+          "**安装应用。** Windows 用户直接运行 `.exe`（无需另行安装 Python）。macOS 用户打开 `.dmg`，将 `Golden Breeze.app` 拖入“应用程序”文件夹并确认首次打开。",
+          "**准备 MetaTrader 5（如需交易）。** Windows 安装包已包含运行应用所需的全部组件，在设置中连接您的 MT5 账户（Demo 或 Real）即可。macOS 用户请从 MetaQuotes 或经纪商官网安装桌面版 MetaTrader 5（App Store 中的移动版不适用），登录一次账户；Apple Silicon 机型还需安装 Rosetta（`softwareupdate --install-rosetta`）。",
+          "**连接 AI 内核。** 在**设置 → 内核**中连接常用提供商（Claude CLI、Codex CLI、Antigravity CLI、Kimi CLI、OpenAI/Claude/Gemini/OpenRouter API 或本地 Ollama）。",
+          "**连接账户并配置智能体。** 添加 MT5 账户（Demo 或 Real），在**智能体工作室（Agent Studio）**中选择品种、策略与风控上限并应用配置。",
+          "**开始运行。** 在**控制台（Control Desk）**中可先执行“单次市场分析（不交易）”，确认就绪后点击**“启动”**。安装或打开程序本身绝不会自动下单。"
+        ]
+      },
+      "stop-intro": {
+        "en": [
+          "The Control Desk separates normal stopping, position management, and emergency shutdown:"
+        ],
+        "ru": [
+          "В Пульте разделены обычная остановка, управление позициями и аварийное выключение:"
+        ],
+        "uk": [
+          "У Пульті розділено звичайну зупинку, керування позиціями та аварійне вимкнення:"
+        ],
+        "es": [
+          "El Panel de Control separa la parada normal, la gestión de posiciones y el apagado de emergencia:"
+        ],
+        "pt-BR": [
+          "O Painel de Controle separa a parada normal, a gestão de posições e o desligamento de emergência:"
+        ],
+        "zh-CN": [
+          "控制台将常规停止、持仓管理与紧急停机清晰分开："
+        ]
+      },
+      "stop": {
+        "en": [
+          "**“Stop”** halts new entries while keeping protection and `trailing-stop` active on open positions until the broker confirms zero open positions.",
+          "**Revoking order permission** and **closing positions** are separate explicit actions.",
+          "**Emergency Core Stop** takes two confirmations. Once the Control Desk confirms the core stopped, active position management, including trailing stops, ends. Open positions and existing broker-side stop-loss and take-profit orders remain in place."
+        ],
+        "ru": [
+          "**«Остановить»** прекращает поиск новых входов, но сохраняет защиту и подтягивание стопа (`trailing-stop`) для уже открытых позиций, пока брокер не подтвердит, что позиций нет.",
+          "**«Снять допуск к ордерам»** и **«Закрыть позиции»** выполняются как отдельные явные действия.",
+          "**Аварийная остановка ядра** требует двух подтверждений. Когда Пульт подтверждает остановку, ядро прекращает активное сопровождение, включая следящий стоп. Открытые позиции и уже выставленные у брокера стоп-лосс и тейк-профит сохраняются."
+        ],
+        "uk": [
+          "**«Зупинити»** припиняє пошук нових входів, але зберігає захист і підтягування стопу (`trailing-stop`) для вже відкритих позицій, доки брокер не підтвердить, що позицій немає.",
+          "**«Зняти допуск до ордерів»** та **«Закрити позиції»** виконуються як окремі явні дії.",
+          "**Аварійна зупинка ядра** потребує двох підтверджень. Коли Пульт підтверджує зупинку, ядро припиняє активний супровід, зокрема ковзний стоп. Відкриті позиції та вже виставлені у брокера стоп-лос і тейк-профіт залишаються."
+        ],
+        "es": [
+          "**«Detener»** detiene nuevas entradas, pero mantiene la protección y el `trailing-stop` en las posiciones abiertas hasta que el bróker confirme cero posiciones abiertas.",
+          "**Revocar el permiso de órdenes** y **cerrar posiciones** son acciones separadas y explícitas.",
+          "**Parada de emergencia del núcleo** requiere dos confirmaciones. Cuando el Panel de Control confirma la parada, el núcleo deja de gestionar las posiciones, incluido el seguimiento del `trailing-stop`. Las posiciones abiertas y las órdenes stop-loss y take-profit ya colocadas en el bróker se mantienen."
+        ],
+        "pt-BR": [
+          "**«Parar»** interrompe novas entradas, mas mantém a proteção e o `trailing-stop` nas posições abertas até a corretora confirmar zero posições abertas.",
+          "**Revogar permissão de ordens** e **fechar posições** são ações separadas e explícitas.",
+          "**Parada de emergência do núcleo** exige duas confirmações. Quando o Painel de Controle confirma a parada, o núcleo encerra o acompanhamento ativo das posições, incluindo o `trailing-stop`. As posições abertas e as ordens de stop-loss e take-profit já registradas na corretora permanecem."
+        ],
+        "zh-CN": [
+          "**“停止”**仅停止新的开仓信号，同时继续为已开仓位提供保护与移动止损（`trailing-stop`），直到经纪商确认无未平仓位。",
+          "**撤销下单许可**与**平仓**均为独立且需要手动确认的操作。",
+          "**内核紧急停止**需要两次确认。控制台确认内核已停止后，内核将停止主动管理持仓，包括移动止损。未平仓位及已在经纪商端挂出的止损和止盈订单会保留。"
+        ]
+      },
+      "features": {
+        "en": [
+          "**Graphical Control Desk:** live MT5 candle chart with strategy overlays, marks for signals, AI decisions, and broker trades, a “Strategy → Core → Broker” decision breakdown, balance, equity, and an event feed.",
+          "**Parallel trading agents:** multiple agents run simultaneously, each account uses its own background MT5 terminal, and agents on the same account share unified risk control.",
+          "**Agent Studio & strategy catalog:** built-in and custom versioned strategies with archiving, risk settings, prop-firm rules (FTMO), and **Replay** signal checks on saved history.",
+          "**Agent Chat & Knowledge Library:** works with any connected AI core, supports attachments (images, `PDF`, `DOCX`, tables, short videos), a built-in Knowledge Library with citations, live web search, and one-click Python strategy generation into the catalog.",
+          "**Interface & maintenance:** trilingual UI (`RU` · `UA` · `EN`), light and dark themes, background updates via **“Update”** with rollback on failure, and one-click anonymized diagnostic reports (`#GB-XXXXXX`) from the About window."
+        ],
+        "ru": [
+          "**Графический Пульт управления:** живой график свечей MT5 с линиями стратегии, отметками сигналов, решений ИИ и сделок брокера, разбор цепочки «Стратегия → Ядро → Брокер», баланс, эквити и лента событий.",
+          "**Параллельные торговые агенты:** несколько агентов работают одновременно, у каждого счёта свой фоновый терминал MT5, а агенты на одном счёте делят общий контроль риска.",
+          "**Агент-студия и каталог стратегий:** встроенные и авторские стратегии с версиями, архивом, настройками риска, правилами проп-компаний (FTMO) и проверкой сигналов на сохранённой истории **Replay**.",
+          "**Диалог с агентом и Библиотека знаний:** работа на любом подключённом ИИ-ядре, вложения (изображения, `PDF`, `DOCX`, таблицы, короткие видео), встроенная библиотека документов с цитированием, веб-поиск и генерация стратегий на Python с добавлением в каталог одной кнопкой.",
+          "**Интерфейс и обслуживание:** переключение языков (`RU` · `UA` · `EN`), светлая и тёмная темы, фоновое обновление по кнопке **«Обновить»** с откатом при сбое и отправка обезличенного диагностического отчёта (`#GB-XXXXXX`) из окна «О программе»."
+        ],
+        "uk": [
+          "**Графічний Пульт керування:** живий графік свічок MT5 із лініями стратегії, позначками сигналів, рішень ШІ та угод брокера, розбір ланцюжка «Стратегія → Ядро → Брокер», баланс, еквіті та стрічка подій.",
+          "**Паралельні торгові агенти:** кілька агентів працюють одночасно, кожен рахунок має власний фоновий термінал MT5, а агенти на одному рахунку ділять спільний контроль ризику.",
+          "**Агент-студія та каталог стратегій:** вбудовані й авторські стратегії з версіями, архівом, налаштуваннями ризику, правилами проп-компаній (FTMO) і перевіркою сигналів на збереженій історії **Replay**.",
+          "**Діалог з агентом і Бібліотека знань:** робота на будь-якому підключеному ШІ-ядрі, вкладення (зображення, `PDF`, `DOCX`, таблиці, короткі відео), вбудована бібліотека документів із цитуванням, вебпошук і генерація стратегій на Python із додаванням до каталогу однією кнопкою.",
+          "**Інтерфейс та обслуговування:** перемикання мов (`RU` · `UA` · `EN`), світла й темна теми, фонове оновлення за кнопкою **«Оновити»** з відкатом у разі збою та надсилання знеособленого діагностичного звіту (`#GB-XXXXXX`) із вікна «Про програму»."
+        ],
+        "es": [
+          "**Panel de Control gráfico:** gráfico de velas en vivo desde MT5 con líneas de estrategia, marcas de señales, decisiones de IA y operaciones del bróker, desglose «Estrategia → Núcleo → Bróker», saldo, equity y registro de eventos.",
+          "**Agentes de trading en paralelo:** varios agentes operan a la vez, cada cuenta usa su propio terminal MT5 en segundo plano y los agentes de una misma cuenta comparten el control de riesgo.",
+          "**Agent Studio y catálogo de estrategias:** estrategias integradas y personalizadas con versiones, archivo, límites de riesgo, reglas de empresas de fondeo (FTMO) y comprobación de señales **Replay** sobre historial guardado.",
+          "**Chat con agente y Biblioteca de conocimientos:** funciona con cualquier núcleo conectado, admite adjuntos (imágenes, `PDF`, `DOCX`, tablas, vídeos cortos), biblioteca con citas, búsqueda web en vivo y generación de estrategias en Python con registro en un clic.",
+          "**Interfaz y mantenimiento:** interfaz trilingüe (`RU` · `UA` · `EN`), temas claro y oscuro, actualización en segundo plano mediante **«Actualizar»** con reversión ante fallos e informes de diagnóstico anonimizados (`#GB-XXXXXX`) desde «Acerca de»."
+        ],
+        "pt-BR": [
+          "**Painel de Controle gráfico:** gráfico de velas ao vivo do MT5 com linhas da estratégia, marcas de sinais, decisões da IA e negócios da corretora, análise «Estratégia → Núcleo → Corretora», saldo, equity e feed de eventos.",
+          "**Agentes de trading em paralelo:** vários agentes rodam simultaneamente, cada conta usa seu próprio terminal MT5 em segundo plano e agentes na mesma conta compartilham o controle de risco.",
+          "**Agent Studio e catálogo de estratégias:** estratégias integradas e autorais com versões, arquivamento, limites de risco, regras de prop firms (FTMO) e checagem de sinais **Replay** em histórico salvo.",
+          "**Chat com agente e Biblioteca de Conhecimento:** funciona com qualquer núcleo conectado, aceita anexos (imagens, `PDF`, `DOCX`, tabelas, vídeos curtos), biblioteca com citações, busca na web ao vivo e geração de estratégias em Python com cadastro em um clique.",
+          "**Interface e manutenção:** interface trilíngue (`RU` · `UA` · `EN`), temas claro e escuro, atualização em segundo plano por **«Atualizar»** com reversão em caso de falha e envio de relatório de diagnóstico anonimizado (`#GB-XXXXXX`) pela janela «Sobre»."
+        ],
+        "zh-CN": [
+          "**图形化控制台：** 来自 MT5 的实时 K 线图，叠加策略线条与信号、AI 决策及经纪商成交标记，提供“策略 → 内核 → 经纪商”决策拆解、余额净值与事件流。",
+          "**多智能体并行：** 多个交易智能体同时运行，每个账户拥有独立的后台 MT5 终端，同一账户下的智能体共享统一风控。",
+          "**智能体工作室与策略目录：** 内置与自研版本化策略、归档管理、风控参数、自营公司规则（FTMO）以及基于历史快照的 **Replay** 信号检验。",
+          "**智能体对话与知识库：** 支持任意已连接 AI 内核、多模态附件（图片、`PDF`、`DOCX`、表格、短视频）、带引用的内置知识库、实时网页搜索，以及对话内生成 Python 策略并一键加入目录。",
+          "**界面与维护：** 三语界面（`RU` · `UA` · `EN`）、浅色与深色主题、通过**“更新”**按钮后台更新并在失败时回滚，以及在“关于”窗口一键发送匿名诊断报告（`#GB-XXXXXX`）。"
+        ]
+      },
+      "requirements": {
+        "en": [
+          "**Alpha status:** the product is in active development; data formats, UI, and features may evolve.",
+          "**macOS trading requirements:** requires desktop MetaTrader 5 from MetaQuotes and Rosetta on Apple Silicon.",
+          "**Replay is not a backtest:** Replay counts strategy signals on historical bars only and does not simulate order fills, profit, or returns.",
+          "**Paper-trading mode:** a user-facing paper-trading mode is not yet available in the app.",
+          "**Data compatibility:** after upgrading to `v0.18` or newer, returning to `v0.17.3` or earlier requires restoring a backup made before the update."
+        ],
+        "ru": [
+          "**Статус Alpha:** продукт активно развивается; формат данных, интерфейс и состав возможностей могут меняться.",
+          "**Требования macOS для торговли:** нужен настольный MetaTrader 5 от MetaQuotes и Rosetta для Apple Silicon.",
+          "**Replay — не бэктест:** проверка Replay считает только сигналы стратегии на истории и не моделирует исполнение сделок, прибыль или доходность.",
+          "**Режим бумажной торговли:** встроенный режим бумажной торговли в интерфейсе программы пока недоступен.",
+          "**Совместимость данных:** после перехода на `v0.18` и новее для возврата к `v0.17.3` и более ранним версиям нужно восстановить резервную копию, сделанную до обновления."
+        ],
+        "uk": [
+          "**Статус Alpha:** продукт активно розвивається; формат даних, інтерфейс і склад можливостей можуть змінюватися.",
+          "**Вимоги macOS для торгівлі:** потрібен настільний MetaTrader 5 від MetaQuotes і Rosetta для Apple Silicon.",
+          "**Replay — не бектест:** перевірка Replay рахує лише сигнали стратегії на історії й не моделює виконання угод, прибуток або дохідність.",
+          "**Режим паперової торгівлі:** вбудований режим паперової торгівлі в інтерфейсі програми поки недоступний.",
+          "**Сумісність даних:** після переходу на `v0.18` і новіше для повернення до `v0.17.3` та раніших версій потрібно відновити резервну копію, зроблену до оновлення."
+        ],
+        "es": [
+          "**Estado Alpha:** el producto está en desarrollo activo; los formatos de datos, la interfaz y las funciones pueden cambiar.",
+          "**Requisitos de macOS para operar:** requiere MetaTrader 5 de escritorio de MetaQuotes y Rosetta en Apple Silicon.",
+          "**Replay no es un backtest:** Replay solo cuenta señales de estrategia sobre historial y no simula ejecución de órdenes, beneficio ni rentabilidad.",
+          "**Modo de trading en papel:** todavía no está disponible en la interfaz del programa.",
+          "**Compatibilidad de datos:** tras actualizar a `v0.18` o superior, volver a `v0.17.3` o anteriores requiere restaurar una copia de seguridad hecha antes de actualizar."
+        ],
+        "pt-BR": [
+          "**Status Alpha:** o produto está em desenvolvimento ativo; formatos de dados, interface e recursos podem mudar.",
+          "**Requisitos do macOS para operar:** exige MetaTrader 5 desktop da MetaQuotes e Rosetta no Apple Silicon.",
+          "**Replay não é backtest:** o Replay conta apenas sinais da estratégia no histórico e não simula execução de ordens, lucro ou retorno.",
+          "**Modo de negociação em papel:** ainda não está disponível na interface do aplicativo.",
+          "**Compatibilidade de dados:** após atualizar para `v0.18` ou superior, voltar para `v0.17.3` ou anterior exige restaurar o backup feito antes da atualização."
+        ],
+        "zh-CN": [
+          "**Alpha 阶段：** 产品仍在快速迭代，数据格式、界面和功能可能会调整。",
+          "**macOS 交易要求：** 需要 MetaQuotes 桌面版 MetaTrader 5，以及 Apple Silicon 机型上的 Rosetta。",
+          "**Replay 并非回测：** Replay 仅统计历史 K 线上的策略信号，不模拟成交、盈亏或收益率。",
+          "**模拟盘模式：** 应用界面中暂未提供内置模拟盘（Paper Trading）模式。",
+          "**数据兼容性：** 升级到 `v0.18` 及以上版本后，如需退回 `v0.17.3` 或更早版本，必须恢复升级前创建的备份。"
+        ]
+      },
+      "roadmap": {
+        "en": [
+          "**Multi-agent portfolio governance:** coordinating specialized trading agents across symbols and sessions, capital allocation, and portfolio-wide drawdown control.",
+          "**More trading platforms:** expanding broker and prop-firm adapters, including a dedicated **TradeLocker** integration (currently MetaTrader 5 and FTMO are supported).",
+          "**Saved agent workflows:** reusable multi-step routines for readiness checks, market analysis, and ongoing risk reviews.",
+          "**Access tiers & licensing:** designing access keys for future tiers (`Free` / `Pro` / `Tester`); pricing and terms are not finalized.",
+          "**Deferred for later:** a built-in Studio code editor, a deep historical backtest engine, and paid code-signing certificates."
+        ],
+        "ru": [
+          "**Портфельное управление агентами:** координация нескольких торговых агентов по разным инструментам и сессиям, распределение капитала и сквозной контроль просадки.",
+          "**Новые торговые платформы:** расширение каталога брокеров и проп-компаний, включая отдельную интеграцию **TradeLocker** (сейчас рабочий коннектор — MetaTrader 5 и контур FTMO).",
+          "**Сохранённые рабочие процессы:** повторяемые многошаговые сценарии проверки готовности, анализа рынка и контроля риска.",
+          "**Уровни доступа и лицензирование:** проектирование ключей доступа для будущих режимов (`Free` / `Pro` / `Tester`); тарифы и условия ещё не утверждены.",
+          "**Отложено на более поздний этап:** встроенный редактор кода в Студии, движок глубоких исторических бэктестов и покупка платных сертификатов подписи."
+        ],
+        "uk": [
+          "**Портфельне керування агентами:** координація кількох торгових агентів за різними інструментами й сесіями, розподіл капіталу та наскрізний контроль просідання.",
+          "**Нові торгові платформи:** розширення каталогу брокерів і проп-компаній, включно з окремою інтеграцією **TradeLocker** (наразі робочий конектор — MetaTrader 5 та контур FTMO).",
+          "**Збережені робочі процеси:** повторювані багатокрокові сценарії перевірки готовності, аналізу ринку й контролю ризику.",
+          "**Рівні доступу та ліцензування:** проєктування ключів доступу для майбутніх режимів (`Free` / `Pro` / `Tester`); тарифи й умови ще не затверджено.",
+          "**Відкладено на пізніший етап:** вбудований редактор коду в Студії, рушій глибоких історичних бектестів і купівля платних сертифікатів підпису."
+        ],
+        "es": [
+          "**Gestión multiagente de carteras:** coordinación de varios agentes por distintos instrumentos y sesiones, asignación de capital y control global de drawdown.",
+          "**Más plataformas de trading:** ampliación de adaptadores de brókeres y empresas de fondeo, incluida la integración independiente de **TradeLocker** (actualmente están activos MetaTrader 5 y FTMO).",
+          "**Flujos de trabajo guardados:** rutinas reutilizables de varios pasos para preparación, análisis de mercado y control periódico de riesgo.",
+          "**Niveles de acceso y licencias:** diseño de claves de acceso para futuros niveles (`Free` / `Pro` / `Tester`); tarifas y condiciones aún no definidas.",
+          "**Pospuesto para más adelante:** editor de código integrado en Studio, motor de backtesting histórico profundo y certificados comerciales de firma."
+        ],
+        "pt-BR": [
+          "**Gestão multiagente de portfólio:** coordenação de vários agentes em diferentes ativos e sessões, alocação de capital e controle global de drawdown.",
+          "**Mais plataformas de negociação:** ampliação de adaptadores de corretoras e prop firms, incluindo integração dedicada do **TradeLocker** (atualmente MetaTrader 5 e FTMO estão ativos).",
+          "**Fluxos de trabalho salvos:** rotinas reutilizáveis em etapas para prontidão, análise de mercado e revisão periódica de risco.",
+          "**Níveis de acesso e licenciamento:** desenho de chaves de acesso para futuros níveis (`Free` / `Pro` / `Tester`); preços e termos ainda não definidos.",
+          "**Adiado para etapa futura:** editor de código integrado no Studio, motor de backtesting histórico profundo e certificados comerciais de assinatura."
+        ],
+        "zh-CN": [
+          "**多智能体投资组合治理：** 跨品种与跨交易时段协调多个专业智能体，实现资金分配与组合级回撤控制。",
+          "**更多交易平台：** 扩展经纪商与自营公司适配器目录，包括独立的 **TradeLocker** 接入（当前支持 MetaTrader 5 与 FTMO）。",
+          "**可复用工作流：** 保存多步骤例程，用于启动前检查、市场分析与定期风控复核。",
+          "**访问等级与授权：** 设计未来分层模式（`Free` / `Pro` / `Tester`）的访问密钥方案，定价与条款尚未确定。",
+          "**延后事项：** 工作室内置代码编辑器、深度历史回测引擎以及付费代码签名证书。"
+        ]
+      }
+    },
+    "guide": {
+      "windows-requirements": {
+        "en": [
+          "**Executable Signature & Windows Defender SmartScreen:** The `.exe` binary is not currently signed with a paid Windows **Authenticode** publisher certificate (purchasing it is deferred until the product reaches profitability). As a result, Windows SmartScreen may display an unknown publisher warning on first launch. Once you have confirmed the `SHA-256` checksum matches, confirm launch manually: **\"More info\" → \"Run anyway\"**. On Windows 11 systems with *Smart App Control* enforced, Windows does not provide a manual override for unsigned binaries — any decision to disable that OS mode rests solely with the user.",
+          "Run the installer and follow the on-screen instructions."
+        ],
+        "ru": [
+          "**Подпись исполняемого файла и защитник Windows:** Исполняемый файл `.exe` сейчас не подписан платным сертификатом издателя Windows **Authenticode** (его покупка отложена до выхода продукта на прибыль). Поэтому при первом запуске установщика Windows SmartScreen может показать предупреждение о неизвестном издателе. При совпадении контрольной суммы `SHA-256` подтвердите запуск вручную: **«Подробнее» → «Выполнить в любом случае»**. На установках Windows 11 с включённым режимом *Smart App Control* ручной обход для неподписанных файлов системой не предусмотрен — решение об отключении этого режима пользователь принимает самостоятельно.",
+          "Запустите установщик и следуйте указаниям на экране."
+        ],
+        "uk": [
+          "**Підпис виконуваного файлу та захисник Windows:** Виконуваний файл `.exe` наразі не підписаний платним сертифікатом видавця Windows **Authenticode** (його купівлю відкладено до виходу продукту на прибуток). Тому під час першого запуску інсталятора Windows SmartScreen може показати попередження про невідомого видавця. Якщо контрольна сума `SHA-256` збігається, підтвердьте запуск вручну: **«Докладніше» → «Виконати в будь-якому разі»**. На системах Windows 11 з увімкненим режимом *Smart App Control* ручний обхід для непідписаних файлів системою не передбачено — рішення про вимкнення цього режиму користувач ухвалює самостійно.",
+          "Запустіть інсталятор і дотримуйтеся вказівок на екрані."
+        ]
+      },
+      "mac-requirements": {
+        "en": [
+          "Download the `.dmg` image for your architecture and check its SHA-256 before opening it. The disk image has no code signature.",
+          "Open the image and copy `Golden Breeze.app` to the Applications folder.",
+          "**First launch.** The app uses the project’s own certificate, without Apple Developer ID or notarization. Try opening Golden Breeze and dismiss the warning. In System Settings → Privacy & Security, select Open Anyway next to the Golden Breeze message and confirm.",
+          "When you first connect an account, macOS may show a system access prompt — allow it.",
+          "**For trading** you need MetaTrader 5 for macOS from MetaQuotes (from the MetaQuotes or your broker's website; the App Store version is the mobile one and does not fit): install it, start it once and sign in to your account — Golden Breeze then prepares its own terminal copies by itself. On an Apple Silicon Mac Rosetta is also required: `softwareupdate --install-rosetta`."
+        ],
+        "ru": [
+          "Скачайте образ `.dmg` своей архитектуры и сверьте SHA-256 перед открытием. У самого образа нет подписи кода.",
+          "Откройте образ и скопируйте `Golden Breeze.app` в папку «Программы».",
+          "**Первый запуск.** Приложение подписано сертификатом проекта, без Apple Developer ID и нотаризации Apple. Попробуйте открыть Golden Breeze и закройте предупреждение. В «Системных настройках → Конфиденциальность и безопасность» нажмите «Всё равно открыть» рядом с сообщением о Golden Breeze и подтвердите запуск.",
+          "При первом подключении счёта macOS может показать системный запрос доступа — разрешите его.",
+          "**Для торговли** нужен MetaTrader 5 для macOS от MetaQuotes (с сайта MetaQuotes или брокера; версия из App Store — мобильная и не подходит): установите его, один раз запустите и войдите в счёт — дальше Golden Breeze готовит собственные копии терминала сам. На Mac с Apple Silicon также нужна Rosetta: `softwareupdate --install-rosetta`."
+        ],
+        "uk": [
+          "Завантажте образ `.dmg` для своєї архітектури та звірте SHA-256, перш ніж відкривати його. Сам образ не має підпису коду.",
+          "Відкрийте образ і скопіюйте `Golden Breeze.app` до теки «Програми».",
+          "**Перший запуск.** Застосунок підписано сертифікатом проєкту, без Apple Developer ID і нотаризації Apple. Спробуйте відкрити Golden Breeze й закрийте попередження. У розділі «Системні налаштування → Конфіденційність і безпека» натисніть «Усе одно відкрити» поруч із повідомленням про Golden Breeze та підтвердьте запуск.",
+          "Під час першого підключення рахунку macOS може показати системний запит доступу — дозвольте його.",
+          "**Для торгівлі** потрібен MetaTrader 5 для macOS від MetaQuotes (із сайту MetaQuotes або брокера; версія з App Store — мобільна й не підходить): встановіть його, один раз запустіть і ввійдіть у рахунок — далі Golden Breeze готує власні копії терміналу сам. На Mac з Apple Silicon також потрібна Rosetta: `softwareupdate --install-rosetta`."
+        ]
+      },
+      "setup": {
+        "en": [
+          "Open Golden Breeze. Choose RU, UA, or EN in the top bar. The installer includes everything the app needs to run.",
+          "Go to **Settings → Cores** and connect an AI provider. With Codex CLI, you can sign in through ChatGPT without an API key.",
+          "Connect a MetaTrader 5 (MT5) account in Settings. Demo and Real accounts are supported. The Control Desk shows the account type reported by your broker. Signing in to FTMO links that program’s risk rules to the account.",
+          "In Studio, select the agent’s strategy, instrument, account, and risk limits. Apply the settings and open the Control Desk.",
+          "For a look at the market without sending orders, select **One-shot market check (no trades)**. It uses closed candles and can run while the market is closed.",
+          "Select **Prepare launch**. If the agent can’t start, the Control Desk shows the reason and what to do. When ready, select **Start**. The agent can now send orders to the broker through the account assigned to it."
+        ],
+        "ru": [
+          "Откройте Golden Breeze. Язык интерфейса (RU, UA или EN) выбирается в верхней панели. Установщик включает всё необходимое для запуска программы.",
+          "В «Настройки → Ядра» подключите провайдера ИИ. Для работы через Codex CLI можно войти через ChatGPT без API-ключа.",
+          "Подключите счёт MetaTrader 5 (MT5) в настройках. Поддерживаются Demo и Real. Пульт показывает тип счёта, который сообщает брокер. При подключении к кабинету FTMO к счёту привязываются правила риска программы FTMO.",
+          "В Студии выберите стратегию, инструмент, счёт и лимиты риска агента. Примените настройки и откройте Пульт.",
+          "Чтобы посмотреть рынок без отправки ордеров, нажмите **«Разовый разбор рынка (без сделок)»**. Он работает по закрытым свечам и доступен, когда рынок закрыт.",
+          "Нажмите **«Проверить готовность»**. Если запуск недоступен, Пульт покажет причину и подскажет, что сделать. Когда всё готово, нажмите **«Запустить»**. Агент сможет отправлять ордера брокеру со счёта, выбранного для этого агента."
+        ],
+        "uk": [
+          "Відкрийте Golden Breeze. Мову інтерфейсу (RU, UA або EN) можна вибрати у верхній панелі. Інсталятор містить усе потрібне для запуску програми.",
+          "У розділі «Налаштування → Ядра» підключіть провайдера ШІ. Для роботи через Codex CLI можна увійти через ChatGPT без API-ключа.",
+          "Підключіть рахунок MetaTrader 5 (MT5) у налаштуваннях. Підтримуються Demo і Real. Пульт показує тип рахунку, який повідомляє брокер. Якщо увійти до кабінету FTMO, до рахунку застосовуються правила ризику програми FTMO.",
+          "У Студії виберіть стратегію, інструмент, рахунок і ліміти ризику агента. Застосуйте налаштування й відкрийте Пульт.",
+          "Щоб переглянути ринок без надсилання ордерів, натисніть **«Разовий розбір ринку (без угод)»**. Він працює на закритих свічках і доступний, коли ринок закритий.",
+          "Натисніть **«Підготувати до запуску»**. Якщо запуск недоступний, Пульт покаже причину й підкаже, що зробити. Коли все готово, натисніть **«Запустити»**. Агент зможе надсилати брокеру ордери з рахунку, вибраного для цього агента."
+        ]
+      },
+      "stop": {
+        "en": [
+          "Select **Stop** to end new entries. Open positions retain their protection, including trailing stops, until a new check with the broker after Stop confirms that no positions remain. Use the separate close action to close a position.",
+          "**Emergency Core Stop** takes two confirmations. Once the Control Desk confirms the core stopped, active position management, including trailing stops, ends. Open positions and existing broker-side stop-loss and take-profit orders remain in place."
+        ],
+        "ru": [
+          "Нажмите **«Остановить»**, чтобы прекратить открытие новых позиций. Открытые позиции остаются под защитой, включая следящий стоп, до свежей проверки у брокера после остановки, подтверждающей отсутствие открытых позиций. Для закрытия позиции используйте отдельное действие.",
+          "**Аварийная остановка ядра** требует двух подтверждений. Когда Пульт подтверждает остановку, ядро прекращает активное сопровождение, включая следящий стоп. Открытые позиции и уже выставленные у брокера стоп-лосс и тейк-профит сохраняются."
+        ],
+        "uk": [
+          "Натисніть **«Зупинити»**, щоб припинити відкривати нові позиції. Відкриті позиції залишаються під захистом, зокрема під ковзним стопом, до повторної перевірки у брокера після зупинки, яка підтвердить відсутність відкритих позицій. Для закриття позиції скористайтеся окремою дією.",
+          "**Аварійна зупинка ядра** потребує двох підтверджень. Коли Пульт підтверджує зупинку, ядро припиняє активний супровід, зокрема ковзний стоп. Відкриті позиції та вже виставлені у брокера стоп-лос і тейк-профіт залишаються."
+        ]
+      },
+      "updates": {
+        "en": [
+          "Golden Breeze downloads updates in the background. When the update is ready, select **Update** in the notification or the **About** window. The app waits for a safe moment to restart. Agent profiles, connected accounts, and chat history are preserved. Before installation, the app verifies the update manifest’s signature and the package checksum."
+        ],
+        "ru": [
+          "Программа загружает обновление в фоне. Когда оно готово, нажмите **«Обновить»** в уведомлении или в окне **«О программе»**. Приложение дождётся безопасного момента и перезапустится. Профили агентов, подключённые счета и история чата сохраняются. Программа проверяет подпись манифеста и целостность пакета перед установкой."
+        ],
+        "uk": [
+          "Програма завантажує оновлення у фоновому режимі. Коли воно готове, натисніть **«Оновити»** в сповіщенні або у вікні **«Про програму»**. Програма дочекається безпечного моменту й перезапуститься. Профілі агентів, підключені рахунки та історія чату зберігаються. Програма перевіряє підпис маніфесту й цілісність пакета перед встановленням."
+        ]
+      }
+    },
+    "roadmap": {
+      "available": {
+        "en": [
+          "**MT5 chart and decision details.** Version 0.23.0 lets you switch timeframes from M1 to D1, add indicators and toggle the strategy’s drawing.",
+          "**Trading agents.** Set the strategy, instrument, account, and risk limits in Studio. In the Control Desk, select **Start** to let an agent send orders through its assigned account. MetaTrader 5 (MT5) Demo and Real accounts are supported. Signing in to FTMO applies the program’s risk rules.",
+          "**Agents running in parallel.** Each agent has its own trading cycle. Agents on the same account share risk limits. The app runs a separate background MT5 instance for each account. If a connection drops and is restored, start trading again manually.",
+          "**Market and decisions.** The Control Desk shows live MT5 candles, the active strategy’s levels, signals, agent decisions, trades, and positions. The one-shot market check analyzes closed candles without sending orders.",
+          "**Strategies.** In Studio you can choose a built-in strategy or a version from your catalog. Chat can help write a Python strategy. Replay shows how signals behave on saved market data. Run Replay successfully to make your strategy available for selection in Studio if it uses the new format. Calculating historical trade performance requires a separate tool.",
+          "**Chat and research.** Chat works with a connected AI core, files, the knowledge library, and web search. Sources and platform data used are shown beneath responses. The trading agent running in the Control Desk makes execution decisions.",
+          "**App.** The interface is available in English, Ukrainian, and Russian. Updates download in the background. In the About window, you can see the version, install an update, or create an anonymized diagnostic report."
+        ],
+        "ru": [
+          "**График MT5 и разбор решений.** В версии 0.23.0 можно менять таймфрейм от M1 до D1, добавлять индикаторы и управлять видимостью рисунка стратегии.",
+          "**Торговый агент.** В Студии задаются стратегия, инструмент, счёт и лимиты риска. В Пульте кнопка **«Запустить»** разрешает агенту отправлять ордера через привязанный счёт. Поддерживаются счета MetaTrader 5 (MT5) типов Demo и Real. При подключении к кабинету FTMO применяются правила риска программы FTMO.",
+          "**Параллельная работа.** У каждого агента свой торговый цикл. Агенты на одном счёте используют общий лимит риска. Для каждого счёта программа запускает свой фоновый экземпляр MT5. После восстановления потерянного соединения запуск торговли нужно подтвердить снова.",
+          "**Рынок и решения.** Пульт показывает живые свечи MT5, уровни применённой стратегии, сигналы, решения агента, сделки и позиции. Разовый разбор рынка анализирует закрытые свечи и не отправляет ордера.",
+          "**Стратегии.** В Студии можно выбрать встроенную стратегию или версию из своего каталога. Чат помогает написать стратегию на Python. Replay просматривает сигналы на сохранённых рыночных данных и требуется, чтобы сделать авторскую стратегию нового формата доступной в Студии. Для расчёта результатов сделок на истории понадобится отдельный инструмент.",
+          "**Чат и исследования.** Чат работает с подключённым ядром ИИ, файлами, библиотекой знаний и веб-поиском. Под ответом можно посмотреть, какие источники и данные платформы использованы. Решения об исполнении ордеров принимает запущенный торговый агент в Пульте.",
+          "**Приложение.** Интерфейс доступен на русском, украинском и английском. Обновление загружается в фоне. В окне «О программе» можно узнать версию, запустить обновление и сформировать обезличенный диагностический отчёт."
+        ],
+        "uk": [
+          "**Графік MT5 і розбір рішень.** У версії 0.23.0 можна змінювати таймфрейм від M1 до D1, додавати індикатори й показувати або приховувати побудови стратегії.",
+          "**Торговий агент.** У Студії задаються стратегія, інструмент, рахунок і ліміти ризику. У Пульті кнопка **«Запустити»** дозволяє агенту надсилати ордери через прив’язаний рахунок. Підтримуються рахунки MetaTrader 5 (MT5) типів Demo і Real. Якщо увійти до кабінету FTMO, застосовуються правила ризику програми FTMO.",
+          "**Паралельна робота.** Кожен агент має власний торговий цикл. Агенти на одному рахунку використовують спільний ліміт ризику. Для кожного рахунку програма запускає окремий фоновий екземпляр MT5. Після відновлення втраченого з’єднання запуск торгівлі потрібно підтвердити знову.",
+          "**Ринок і рішення.** Пульт показує живі свічки MT5, рівні застосованої стратегії, сигнали, рішення агента, угоди та позиції. Разовий розбір ринку аналізує закриті свічки й не надсилає ордерів.",
+          "**Стратегії.** У Студії можна вибрати вбудовану стратегію або версію з власного каталогу. Чат допомагає написати стратегію на Python. Replay переглядає сигнали на збережених ринкових даних і потрібен, щоб авторська стратегія нового формату стала доступною в Студії. Для розрахунку результатів угод на історичних даних знадобиться окремий інструмент.",
+          "**Чат і дослідження.** Чат працює з підключеним ядром ШІ, файлами, бібліотекою знань і вебпошуком. Під відповіддю можна побачити, які джерела й дані платформи використано. Рішення про виконання ордерів ухвалює запущений торговий агент у Пульті.",
+          "**Програма.** Інтерфейс доступний українською, російською та англійською. Оновлення завантажується у фоновому режимі. У вікні «Про програму» можна дізнатися версію, запустити оновлення та сформувати знеособлений діагностичний звіт."
+        ]
+      },
+      "planned": {
+        "en": [
+          "**Portfolio and capital management.** Coordinate agents across instruments and sessions, allocate capital, and limit portfolio drawdown.",
+          "**More platforms.** Add a dedicated TradeLocker connection and expand the catalog of trading platforms and prop firms.",
+          "**Saved workflows.** Repeat sequences of actions for agent setup, market research, and risk management."
+        ],
+        "ru": [
+          "**Управление портфелем и капиталом.** Координация агентов по инструментам и сессиям, распределение капитала и ограничение просадки по портфелю.",
+          "**Новые платформы.** Отдельное подключение TradeLocker и расширение каталога торговых платформ и проп-компаний.",
+          "**Сохранённые рабочие сценарии.** Повторяемые последовательности действий для подготовки агента, исследования рынка и контроля риска."
+        ],
+        "uk": [
+          "**Керування портфелем і капіталом.** Координація агентів за інструментами й сесіями, розподіл капіталу та обмеження просідання портфеля.",
+          "**Нові платформи.** Окреме підключення TradeLocker і розширення каталогу торгових платформ та проп-компаній.",
+          "**Збережені робочі сценарії.** Повторювані послідовності дій для підготовки агента, дослідження ринку й контролю ризику."
+        ]
+      },
+      "in-design": {
+        "en": [
+          "**Licensing.** Free, Pro, and Tester access levels, keys, and device binding. Pricing and sales terms are pending approval."
+        ],
+        "ru": [
+          "**Лицензирование.** Уровни доступа Free, Pro и Tester, ключи и привязка устройств. Тарифы и условия продаж ещё не утверждены."
+        ],
+        "uk": [
+          "**Ліцензування.** Рівні доступу Free, Pro і Tester, ключі та прив’язка пристроїв. Тарифи й умови продажу ще не затверджені."
+        ]
+      },
+      "deferred": {
+        "en": [
+          "A built-in Studio code editor and a historical backtesting engine with dataset management.",
+          "A Windows Authenticode publisher certificate and a custom domain."
+        ],
+        "ru": [
+          "Встроенный редактор кода Студии и собственный движок исторического бэктеста с управлением наборами данных.",
+          "Сертификат издателя Windows Authenticode и собственный домен."
+        ],
+        "uk": [
+          "Вбудований редактор коду Студії та власний рушій історичного бектесту з керуванням наборами даних.",
+          "Сертифікат видавця Windows Authenticode і власний домен."
+        ]
+      }
+    }
+  },
+  "matrix": [
+    {
+      "id": "installation",
+      "status": "released",
+      "text": {
+        "en": [
+          "Installation and updates",
+          "FirstInstall includes the app environment. Updates download in the background and use an Ed25519-signed manifest. The app keeps a backup and can restore a working version if an update fails."
+        ],
+        "ru": [
+          "Установщик и обновления",
+          "FirstInstall включает среду приложения. Обновления загружаются в фоне, а манифест подписан Ed25519. Программа сохраняет резервную копию и может восстановить рабочую версию при сбое обновления."
+        ],
+        "uk": [
+          "Встановлення й оновлення",
+          "FirstInstall включає середовище застосунку. Оновлення завантажуються у фоні, а маніфест підписано Ed25519. Програма зберігає резервну копію й може відновити робочу версію, якщо оновлення не вдалося."
+        ]
+      }
+    },
+    {
+      "id": "chat-models",
+      "status": "released",
+      "text": {
+        "en": [
+          "Chats and model selection",
+          "Keep several chats, switch your connected AI model, and revisit past conversations."
+        ],
+        "ru": [
+          "Диалоги и выбор модели",
+          "Ведите несколько диалогов, переключайте подключённую ИИ-модель и возвращайтесь к истории разговоров."
+        ],
+        "uk": [
+          "Діалоги й вибір моделі",
+          "Ведіть кілька діалогів, перемикайте підключену ШІ-модель і повертайтеся до історії розмов."
+        ]
+      }
+    },
+    {
+      "id": "languages",
+      "status": "released",
+      "text": {
+        "en": [
+          "Interface languages",
+          "The interface is available in English, Ukrainian, and Russian."
+        ],
+        "ru": [
+          "Язык интерфейса",
+          "Интерфейс доступен на русском, украинском и английском."
+        ],
+        "uk": [
+          "Мова інтерфейсу",
+          "Інтерфейс доступний українською, англійською та російською."
+        ]
+      }
+    },
+    {
+      "id": "history-time",
+      "status": "released",
+      "text": {
+        "en": [
+          "Trade history and server time",
+          "Review closed trades. The Control Panel accounts for the trading server’s time and shows the current connection state."
+        ],
+        "ru": [
+          "История сделок и время сервера",
+          "Просматривайте закрытые сделки. Пульт учитывает время торгового сервера и показывает состояние подключения."
+        ],
+        "uk": [
+          "Історія угод і час сервера",
+          "Переглядайте закриті угоди. Пульт враховує час торгового сервера й показує стан підключення."
+        ]
+      }
+    },
+    {
+      "id": "trading-mt5",
+      "status": "released",
+      "text": {
+        "en": [
+          "Trading through MetaTrader 5",
+          "Connect Demo and Real accounts, set risk rules, and manage trading from the Control Panel. The app supports FTMO rules. A one-off market analysis sends no orders."
+        ],
+        "ru": [
+          "Торговля через MetaTrader 5",
+          "Подключайте счета Demo и Real, задавайте правила риска и управляйте торговлей из Пульта. Программа поддерживает правила FTMO. Для разового разбора рынка сделки не отправляются."
+        ],
+        "uk": [
+          "Торгівля через MetaTrader 5",
+          "Підключайте рахунки Demo та Real, задавайте правила ризику й керуйте торгівлею з Пульта. Програма підтримує правила FTMO. Під час разового аналізу ринку угоди не надсилаються."
+        ]
+      }
+    },
+    {
+      "id": "strategies",
+      "status": "released",
+      "text": {
+        "en": [
+          "Custom strategies",
+          "Discuss an idea in Chat, generate code, and save a strategy version in the Agent Studio catalogue. New-format custom strategies become selectable after passing Replay."
+        ],
+        "ru": [
+          "Свои стратегии",
+          "Обсудите идею в Диалоге, создайте код и сохраните версию стратегии в каталоге Агент-студии. Авторскую стратегию нового формата можно выбрать после прохождения Replay."
+        ],
+        "uk": [
+          "Власні стратегії",
+          "Обговоріть ідею в Діалозі, створіть код і збережіть версію стратегії в каталозі Агент-студії. Авторську стратегію нового формату можна обрати після проходження Replay."
+        ]
+      }
+    },
+    {
+      "id": "knowledge-research",
+      "status": "released",
+      "text": {
+        "en": [
+          "Knowledge Library and research agent",
+          "Attach documents and images to chats, add resources to the library, and delegate source research to a research agent."
+        ],
+        "ru": [
+          "Библиотека знаний и исследователь",
+          "Прикрепляйте документы и изображения к диалогу, добавляйте материалы в библиотеку и поручайте агенту-исследователю работу с источниками."
+        ],
+        "uk": [
+          "Бібліотека знань і дослідник",
+          "Додавайте документи й зображення до діалогу, поповнюйте бібліотеку та доручайте агенту-досліднику роботу з джерелами."
+        ]
+      }
+    },
+    {
+      "id": "catalog-control",
+      "status": "released",
+      "text": {
+        "en": [
+          "Strategy catalogue and Control Panel",
+          "Choose built-in and custom strategy versions. In the Control Panel, you can connect an account, prepare to run, stop new entries, revoke order permission, or close positions."
+        ],
+        "ru": [
+          "Каталог стратегий и Пульт",
+          "Выбирайте встроенные и авторские версии стратегий. В Пульте можно подключить счёт, подготовить запуск, остановить новые входы, снять допуск к ордерам или закрыть позиции."
+        ],
+        "uk": [
+          "Каталог стратегій і Пульт",
+          "Обирайте вбудовані й авторські версії стратегій. У Пульті можна підключити рахунок, підготувати запуск, зупинити нові входи, зняти допуск до ордерів або закрити позиції."
+        ]
+      }
+    },
+    {
+      "id": "market-replay",
+      "status": "released",
+      "text": {
+        "en": [
+          "Market history and Replay",
+          "Run strategy logic on saved market history. Replay shows signals. Replay excludes trade execution, profit, and returns."
+        ],
+        "ru": [
+          "Рыночная история и Replay",
+          "Запускайте логику стратегии на сохранённых данных. Replay показывает сигналы. Исполнение сделок, прибыль и доходность в Replay не рассчитываются."
+        ],
+        "uk": [
+          "Ринкова історія й Replay",
+          "Запускайте логіку стратегії на збережених даних. Replay показує сигнали. Виконання угод, прибуток і дохідність у Replay не обчислюються."
+        ]
+      }
+    },
+    {
+      "id": "support",
+      "status": "released",
+      "text": {
+        "en": [
+          "About and support reports",
+          "The About window shows the version, changelog, and available updates. Save an anonymised report and attach it to a support request."
+        ],
+        "ru": [
+          "О программе и отчёты для поддержки",
+          "В окне «О программе» доступны версия, журнал изменений и обновления. Обезличенный отчёт можно сохранить и приложить к обращению."
+        ],
+        "uk": [
+          "Про програму і звіти для підтримки",
+          "У вікні «Про програму» доступні версія, журнал змін та оновлення. Знеособлений звіт можна зберегти й додати до звернення."
+        ]
+      }
+    },
+    {
+      "id": "providers-decisions",
+      "status": "released",
+      "text": {
+        "en": [
+          "AI providers and decision history",
+          "Choose a connected model, including local Ollama. The Control Panel logs agent decisions, waiting states, risk blocks, and errors."
+        ],
+        "ru": [
+          "Провайдеры ИИ и память решений",
+          "Выбирайте подключённую модель, включая локальную Ollama. Журнал Пульта хранит решения агента, ожидание сигнала, блокировки по риску и ошибки."
+        ],
+        "uk": [
+          "Провайдери ШІ й пам’ять рішень",
+          "Обирайте підключену модель, зокрема локальну Ollama. Журнал Пульта зберігає рішення агента, очікування сигналу, блокування за ризиком і помилки."
+        ]
+      }
+    },
+    {
+      "id": "agents-risk",
+      "status": "released",
+      "text": {
+        "en": [
+          "Multiple agents and shared risk",
+          "Agents can trade in parallel. Agents on the same account share its risk limit. Golden Breeze runs a separate background MT5 terminal for each account."
+        ],
+        "ru": [
+          "Несколько агентов и общий риск",
+          "Агенты могут торговать параллельно. Агенты на одном счёте используют общий лимит риска. Для каждого счёта Golden Breeze запускает отдельный фоновый терминал MT5."
+        ],
+        "uk": [
+          "Кілька агентів і спільний ризик",
+          "Агенти можуть торгувати паралельно. Агенти на одному рахунку використовують спільний ліміт ризику. Для кожного рахунку Golden Breeze запускає окремий фоновий термінал MT5."
+        ]
+      }
+    },
+    {
+      "id": "chart-decisions",
+      "status": "released",
+      "text": {
+        "en": [
+          "MT5 chart and decision details",
+          "The chart shows strategy levels, signals, agent decisions, broker executions, and open position details. Symbols come from the terminal’s Market Watch. Version 0.23.0 lets you switch timeframes from M1 to D1, add indicators and toggle the strategy’s drawing."
+        ],
+        "ru": [
+          "График MT5 и разбор решений",
+          "На графике видны уровни стратегии, сигналы, решения агента, исполнение брокером и параметры открытых позиций. Доступны символы из «Обзора рынка» терминала. В версии 0.23.0 можно менять таймфрейм от M1 до D1, добавлять индикаторы и управлять видимостью рисунка стратегии."
+        ],
+        "uk": [
+          "Графік MT5 і розбір рішень",
+          "На графіку видно рівні стратегії, сигнали, рішення агента, виконання брокером і параметри відкритих позицій. Доступні символи з «Огляду ринку» термінала. У версії 0.23.0 можна змінювати таймфрейм від M1 до D1, додавати індикатори й показувати або приховувати побудови стратегії."
+        ]
+      }
+    },
+    {
+      "id": "platform-access",
+      "status": "planned",
+      "text": {
+        "en": [
+          "TradeLocker and platform access",
+          "TradeLocker, new integrations for prop firms, and additional access options are planned. Pricing and tiers are pending."
+        ],
+        "ru": [
+          "TradeLocker и доступ к платформе",
+          "Запланированы подключение TradeLocker, новые интеграции для проп-компаний и варианты доступа. Тарифы и цены ещё не утверждены."
+        ],
+        "uk": [
+          "TradeLocker і доступ до платформи",
+          "Заплановано підключення TradeLocker, нові інтеграції для проп-компаній і варіанти доступу. Тарифи й ціни ще не затверджено."
+        ]
+      }
+    },
+    {
+      "id": "portfolio-workflows",
+      "status": "planned",
+      "text": {
+        "en": [
+          "Portfolio and workflows",
+          "Portfolio-level agent coordination, capital allocation, drawdown limits, and saved workflows are planned."
+        ],
+        "ru": [
+          "Портфель и рабочие процессы",
+          "Запланированы координация агентов в портфеле, распределение капитала, лимиты просадки портфеля и сохранённые рабочие процессы."
+        ],
+        "uk": [
+          "Портфель і робочі процеси",
+          "Заплановано координацію агентів у портфелі, розподіл капіталу, ліміти просідання портфеля та збережені робочі процеси."
+        ]
+      }
+    },
+    {
+      "id": "editor-backtesting-signing",
+      "status": "deferred",
+      "text": {
+        "en": [
+          "Editor, backtesting, certificate, and domain",
+          "An integrated strategy editor, a historical backtesting engine, a Windows Authenticode certificate, and a dedicated domain are deferred."
+        ],
+        "ru": [
+          "Редактор, бэктесты, сертификат и домен",
+          "Встроенный редактор стратегий, движок исторических прогонов, сертификат Windows Authenticode и отдельный домен отложены."
+        ],
+        "uk": [
+          "Редактор, бектести, сертифікат і домен",
+          "Вбудований редактор стратегій, рушій історичних прогонів, сертифікат Windows Authenticode й окремий домен відкладено."
+        ]
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "card-control",
+      "text": {
+        "en": [
+          "Control Panel",
+          "Follow the MT5 chart, positions, and each agent’s decisions. Manage trading sessions from one screen."
+        ],
+        "ru": [
+          "Пульт управления",
+          "Следите за графиком MT5, позициями и решениями каждого агента. Управляйте торговыми сессиями из одного окна."
+        ],
+        "uk": [
+          "Пульт керування",
+          "Стежте за графіком MT5, позиціями й рішеннями кожного агента. Керуйте торговими сесіями з одного вікна."
+        ]
+      },
+      "status": "released"
+    },
+    {
+      "id": "card-chat",
+      "text": {
+        "en": [
+          "Chat and Knowledge Library",
+          "Discuss ideas with your chosen AI model. Add resources to the library and delegate research to a specialist agent."
+        ],
+        "ru": [
+          "Диалог и Библиотека знаний",
+          "Обсуждайте идеи с выбранной ИИ-моделью. Добавляйте материалы в библиотеку и поручайте сбор информации агенту-исследователю."
+        ],
+        "uk": [
+          "Діалог і Бібліотека знань",
+          "Обговорюйте ідеї з обраною ШІ-моделлю. Додавайте матеріали до бібліотеки й доручайте пошук інформації агенту-досліднику."
+        ]
+      },
+      "status": "released"
+    },
+    {
+      "id": "card-accounts",
+      "text": {
+        "en": [
+          "MT5 accounts and risk",
+          "Connect Demo and Real accounts. Agents on the same account share risk limits."
+        ],
+        "ru": [
+          "Счета MT5 и риск",
+          "Подключайте счета Demo и Real. Агенты на одном счёте используют общие лимиты риска."
+        ],
+        "uk": [
+          "Рахунки MT5 і ризик",
+          "Підключайте рахунки Demo та Real. Агенти на одному рахунку використовують спільні ліміти ризику."
+        ]
+      },
+      "status": "released"
+    },
+    {
+      "id": "card-studio",
+      "text": {
+        "en": [
+          "Agent Studio and strategies",
+          "Choose a built-in strategy or create your own in Chat. Replay lets you review signals on saved market history."
+        ],
+        "ru": [
+          "Агент-студия и стратегии",
+          "Выбирайте встроенную стратегию или создайте свою в Диалоге. В Replay можно просмотреть сигналы на сохранённой истории."
+        ],
+        "uk": [
+          "Агент-студія і стратегії",
+          "Обирайте вбудовану стратегію або створіть власну в Діалозі. У Replay можна переглянути сигнали на збереженій історії."
+        ]
+      },
+      "status": "released"
+    },
+    {
+      "id": "card-installation",
+      "text": {
+        "en": [
+          "Installation and updates",
+          "FirstInstall includes the environment the app needs. The app downloads subsequent updates."
+        ],
+        "ru": [
+          "Установка и обновления",
+          "FirstInstall включает среду для работы приложения. Последующие обновления загружаются из приложения."
+        ],
+        "uk": [
+          "Встановлення й оновлення",
+          "FirstInstall включає середовище для роботи застосунку. Наступні оновлення завантажуються із застосунку."
+        ]
+      },
+      "status": "released"
+    },
+    {
+      "id": "card-portfolio",
+      "text": {
+        "en": [
+          "Portfolio",
+          "Capital allocation and portfolio-wide risk controls are planned."
+        ],
+        "ru": [
+          "Портфель",
+          "Запланированы распределение капитала и общий контроль портфельного риска."
+        ],
+        "uk": [
+          "Портфель",
+          "Заплановано розподіл капіталу та спільний контроль портфельного ризику."
+        ]
+      },
+      "status": "planned"
+    }
+  ],
+  "faq": [
+    {
+      "id": "faq-trading",
+      "text": {
+        "en": [
+          "How are responsibilities divided between the user and AI agents in the trading workflow?",
+          "Select a connected account (Demo or Real), a strategy version, and risk limits in Agent Studio. Start and stop the session in the Control Desk. The agent analyses the market and, while a session is running, can place orders and manage positions within those settings. The Control Desk log shows the agent’s decisions."
+        ],
+        "ru": [
+          "Как распределяются роли между пользователем и ИИ-агентами в торговом процессе?",
+          "В Студии вы выбираете подключённый счёт (Demo или Real), версию стратегии и лимиты риска. В Пульте вы запускаете и останавливаете сессию. Агент анализирует рынок и во время запущенной сессии может отправлять ордера и сопровождать позиции в пределах этих настроек. Решения агента видны в журнале Пульта."
+        ],
+        "uk": [
+          "Як розподіляються ролі між користувачем і ШІ-агентами в торговому процесі?",
+          "У Студії ви обираєте підключений рахунок (Demo або Real), версію стратегії та ліміти ризику. У Пульті ви запускаєте й зупиняєте сесію. Агент аналізує ринок і під час запущеної сесії може надсилати ордери й супроводжувати позиції в межах цих налаштувань. Рішення агента видно в журналі Пульта."
+        ]
+      }
+    },
+    {
+      "id": "platform-releases",
+      "text": {
+        "en": [
+          "Why can the Windows and Mac versions differ?",
+          "Installers for Windows, Apple Silicon and Intel Macs may be published at different times. Choose the file for your platform and compare its SHA-256 with the value next to that exact filename."
+        ],
+        "ru": [
+          "Почему номера версий для Windows и Mac могут отличаться?",
+          "Установщики для Windows, Mac с Apple Silicon и Mac с Intel могут выходить в разное время. Выберите файл для своей платформы и сравните его SHA-256 с суммой, указанной рядом с именем этого файла."
+        ],
+        "uk": [
+          "Чому номери версій для Windows і Mac можуть відрізнятися?",
+          "Інсталятори для Windows, Mac з Apple Silicon і Mac з Intel можуть виходити в різний час. Виберіть файл для своєї платформи й порівняйте його SHA-256 із сумою, зазначеною поруч із назвою цього файлу."
+        ]
+      }
+    }
+  ]
+}

@@ -10,17 +10,18 @@
 
 Настраивайте агентов и стратегии для счетов MetaTrader 5. В Пульте можно запускать и останавливать торговые сессии, видеть решения агентов, позиции и состояние счёта.
 
-[Веб-витрина (RU)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [Вебвітрина (UA)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [Web Showcase (EN)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [Выпуск v0.27.0-alpha · Windows x64 · macOS](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha) · [История изменений (EN)](CHANGELOG.md) · [Первый запуск](docs/first-start.md) · [Состояние и развитие](docs/roadmap.md) · [Обратная связь и партнёрство](#обратная-связь-и-партнёрство)
+[Веб-витрина (RU)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [Вебвітрина (UA)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [Web Showcase (EN)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases) · [История изменений (EN)](CHANGELOG.md) · [Первый запуск](docs/first-start.md) · [Состояние и развитие](docs/roadmap.md) · [Обратная связь и партнёрство](#обратная-связь-и-партнёрство)
 
 ## Скачать
 
-В канале `stable` доступен выпуск Golden Breeze **[v0.27.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha)** для Windows x64 и macOS (Apple Silicon и Intel).
+<!-- showcase:installers -->
+Установщики FirstInstall в канале `stable` — [v0.27.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha)
 
-| Платформа | Установщик | Размер |
-|---|---|---|
-| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.27.0-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha.exe) | 390,4 МиБ (409 386 264 байт) |
-| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) или новее | [`GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg) | 587,1 МиБ (615 609 561 байт) |
-| macOS — Intel, macOS 14.0 (Sonoma) или новее | [`GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg) | 625,3 МиБ (655 646 701 байт) |
+| Платформа | Установщик | Размер | Опубликован |
+|---|---|---|---|
+| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.27.0-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha.exe) | 390,4 МиБ (409 386 264 байт) | 11.12.2026 |
+| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) или новее | [`GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg) | 587,1 МиБ (615 609 561 байт) | 11.12.2026 |
+| macOS — Intel, macOS 14.0 (Sonoma) или новее | [`GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg) | 625,3 МиБ (655 646 701 байт) | 11.12.2026 |
 
 ```text
 GoldenBreeze-FirstInstall-0.27.0-alpha.exe
@@ -32,6 +33,7 @@ e9bfa2a1d7343e3ae744817b3f81a0778e15ab3cc9c0dbaa4f1df3f12109843a
 GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg
 a3da159a1a50f60d0da4b56ba15c5a6a0c7f945fbba1d09bff9c8231ccc9ea70
 ```
+<!-- /showcase:installers -->
 
 Не знаете, какой у вас Mac? Откройте меню Apple → «Об этом Mac»: чип Apple (M1 и новее) — это Apple Silicon, процессор Intel — Intel. Архивы **Source code**, которые автоматически создаёт GitHub, не являются установщиком программы.
 
@@ -43,6 +45,7 @@ a3da159a1a50f60d0da4b56ba15c5a6a0c7f945fbba1d09bff9c8231ccc9ea70
 
 Windows (PowerShell):
 
+<!-- showcase:verification-commands -->
 ```powershell
 Get-FileHash .\GoldenBreeze-FirstInstall-0.27.0-alpha.exe -Algorithm SHA256
 ```
@@ -53,6 +56,7 @@ macOS (Терминал):
 shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg
 shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg
 ```
+<!-- /showcase:verification-commands -->
 
 **Windows:** установщик `.exe` не подписан платным сертификатом Authenticode, поэтому Windows SmartScreen может показать предупреждение. Если `SHA-256` совпал, нажмите *«Подробнее» → «Выполнить в любом случае»*. В Windows 11 с активным *Smart App Control* неподписанные файлы блокируются системой.
 
@@ -60,58 +64,72 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg
 
 ## Быстрый старт
 
+<!-- showcase:start -->
 1. **Установите приложение.** На Windows запустите `.exe` (отдельный Python не нужен). На macOS откройте `.dmg`, перенесите `Golden Breeze.app` в папку «Программы» и подтвердите первый запуск.
 2. **Подготовьте MetaTrader 5 (если планируете торговать).** На Windows установщик уже включает всё необходимое для запуска программы — подключите счёт MT5 (Demo или Real) в настройках. На macOS установите настольный MetaTrader 5 с сайта MetaQuotes или брокера (версия из App Store не подходит), один раз войдите в счёт и при необходимости установите Rosetta (`softwareupdate --install-rosetta` для Apple Silicon).
 3. **Подключите ИИ-ядро.** В разделе **Настройки → Ядра** подключите удобного провайдера (Claude CLI, Codex CLI, Antigravity CLI, Kimi CLI, API OpenAI/Claude/Gemini/OpenRouter или локальную Ollama).
 4. **Подключите счёт и настройте агента.** Добавьте счёт MT5 (Demo или Real), выберите инструмент, стратегию и лимиты риска в **Агент-студии** и примените конфигурацию.
 5. **Запустите работу.** В **Пульте** при желании выполните «Разовый разбор рынка (без сделок)», проверьте готовность и нажмите **«Запустить»**. Сама установка и запуск программы никогда не открывают сделки автоматически.
+<!-- /showcase:start -->
 
 [Подробная инструкция по установке и первому запуску →](docs/first-start.md)
 
 ## Как остановить
 
+<!-- showcase:stop-intro -->
 В Пульте разделены обычная остановка, управление позициями и аварийное выключение:
+<!-- /showcase:stop-intro -->
 
+<!-- showcase:stop -->
 - **«Остановить»** прекращает поиск новых входов, но сохраняет защиту и подтягивание стопа (`trailing-stop`) для уже открытых позиций, пока брокер не подтвердит, что позиций нет.
 - **«Снять допуск к ордерам»** и **«Закрыть позиции»** выполняются как отдельные явные действия.
 - **Аварийная остановка ядра** требует двух подтверждений. Когда Пульт подтверждает остановку, ядро прекращает активное сопровождение, включая следящий стоп. Открытые позиции и уже выставленные у брокера стоп-лосс и тейк-профит сохраняются.
+<!-- /showcase:stop -->
 
 ## Что умеет
 
+<!-- showcase:features -->
 - **Графический Пульт управления:** живой график свечей MT5 с линиями стратегии, отметками сигналов, решений ИИ и сделок брокера, разбор цепочки «Стратегия → Ядро → Брокер», баланс, эквити и лента событий.
 - **Параллельные торговые агенты:** несколько агентов работают одновременно, у каждого счёта свой фоновый терминал MT5, а агенты на одном счёте делят общий контроль риска.
 - **Агент-студия и каталог стратегий:** встроенные и авторские стратегии с версиями, архивом, настройками риска, правилами проп-компаний (FTMO) и проверкой сигналов на сохранённой истории **Replay**.
 - **Диалог с агентом и Библиотека знаний:** работа на любом подключённом ИИ-ядре, вложения (изображения, `PDF`, `DOCX`, таблицы, короткие видео), встроенная библиотека документов с цитированием, веб-поиск и генерация стратегий на Python с добавлением в каталог одной кнопкой.
 - **Интерфейс и обслуживание:** переключение языков (`RU` · `UA` · `EN`), светлая и тёмная темы, фоновое обновление по кнопке **«Обновить»** с откатом при сбое и отправка обезличенного диагностического отчёта (`#GB-XXXXXX`) из окна «О программе».
+<!-- /showcase:features -->
 
 ## Что нового в текущем выпуске
 
-**v0.27.0-alpha · Windows x64 · macOS (Apple Silicon и Intel)**
+<!-- showcase:release-notes -->
+**[v0.27.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha)**
 
 > **Перед запуском агента после обновления.** Когда вы нажимаете «Запустить», агент начинает торговлю через привязанный счёт, даже если он был сохранён в режиме «Мониторинг и анализ · без сделок» или «Исполнение выключено». Агент может отправлять ордера на этот счёт. После обновления агент остаётся остановленным до ручного запуска. Проверки счёта и лимиты риска продолжают действовать.
 
 - В Пульте режимы «Широкий» и «Только график» дают графику больше места. В Студии карточка «Создать стратегию» открывает диалог выбранного агента с его инструментом и таймфреймом. Replay сохраняет привязанный счёт. Чтобы выбрать период по истории брокера, нажмите «Прочитать доступный диапазон брокера». Для обычных брокерских счетов доступен встроенный риск‑профиль «Стандартный счёт (5% в день / 10% всего)». Пульт и Настройки отдельно показывают состояние подключения MT5 и разрешение на торговлю. Если агент остановился сам, Пульт показывает время и причину остановки.
 - Пульт обновляет список агентов автоматически. В журнале видны решения выбранного агента на его счёте, включая решения прежних версий конфигурации. Сводка показывает последнее решение рабочей конфигурации. Карточка риска и подробности используют один снимок с отметкой времени и показывают, если сведения устарели. После нажатия «Остановить» агент повторно проверяет позиции у брокера и завершает сопровождение, когда эта проверка подтверждает отсутствие позиций.
+<!-- /showcase:release-notes -->
 
 Полная история версий с `v0.16.0-alpha` — в [CHANGELOG.md (EN)](CHANGELOG.md) и на странице [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).
 
 ## Ограничения
 
+<!-- showcase:requirements -->
 - **Статус Alpha:** продукт активно развивается; формат данных, интерфейс и состав возможностей могут меняться.
 - **Требования macOS для торговли:** нужен настольный MetaTrader 5 от MetaQuotes и Rosetta для Apple Silicon.
 - **Replay — не бэктест:** проверка Replay считает только сигналы стратегии на истории и не моделирует исполнение сделок, прибыль или доходность.
 - **Режим бумажной торговли:** встроенный режим бумажной торговли в интерфейсе программы пока недоступен.
 - **Совместимость данных:** после перехода на `v0.18` и новее для возврата к `v0.17.3` и более ранним версиям нужно восстановить резервную копию, сделанную до обновления.
+<!-- /showcase:requirements -->
 
 *Результаты анализа истории или работы на демо-счёте не гарантируют аналогичных результатов на реальном счёте. Golden Breeze не гарантирует доходность.*
 
 ## Куда развиваемся
 
+<!-- showcase:roadmap -->
 - **Портфельное управление агентами:** координация нескольких торговых агентов по разным инструментам и сессиям, распределение капитала и сквозной контроль просадки.
 - **Новые торговые платформы:** расширение каталога брокеров и проп-компаний, включая отдельную интеграцию **TradeLocker** (сейчас рабочий коннектор — MetaTrader 5 и контур FTMO).
 - **Сохранённые рабочие процессы:** повторяемые многошаговые сценарии проверки готовности, анализа рынка и контроля риска.
 - **Уровни доступа и лицензирование:** проектирование ключей доступа для будущих режимов (`Free` / `Pro` / `Tester`); тарифы и условия ещё не утверждены.
 - **Отложено на более поздний этап:** встроенный редактор кода в Студии, движок глубоких исторических бэктестов и покупка платных сертификатов подписи.
+<!-- /showcase:roadmap -->
 
 [Подробная карта возможностей и развития →](docs/roadmap.md)
 

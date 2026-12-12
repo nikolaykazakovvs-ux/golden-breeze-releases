@@ -1,0 +1,1220 @@
+{
+  "README.md": {
+    "installers": [
+      "{{stable_installers}} — {{release_links}}",
+      "",
+      "| Platform | Installer | Size | {{published}} |",
+      "|---|---|---|---|",
+      "| Windows x64 (10 / 11) | [`{{win_file}}`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/{{win_file}}) | {{win_mib}} MiB ({{win_bytes}} bytes) | {{win_date}} |",
+      "| macOS — Apple Silicon (M1+), {{macos_requirement}} | [`{{arm_file}}`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{arm_tag}}/{{arm_file}}) | {{arm_mib}} MiB ({{arm_bytes}} bytes) | {{arm_date}} |",
+      "| macOS — Intel, {{macos_requirement}} | [`{{intel_file}}`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{intel_tag}}/{{intel_file}}) | {{intel_mib}} MiB ({{intel_bytes}} bytes) | {{intel_date}} |",
+      "",
+      "```text",
+      "{{win_file}}",
+      "{{win_sha}}",
+      "",
+      "{{arm_file}}",
+      "{{arm_sha}}",
+      "",
+      "{{intel_file}}",
+      "{{intel_sha}}",
+      "```"
+    ],
+    "verification-commands": [
+      "```powershell",
+      "Get-FileHash .\\{{win_file}} -Algorithm SHA256",
+      "```",
+      "",
+      "macOS (Terminal):",
+      "",
+      "```bash",
+      "shasum -a 256 ~/Downloads/{{arm_file}}",
+      "shasum -a 256 ~/Downloads/{{intel_file}}",
+      "```"
+    ],
+    "start": [
+      "{{start}}"
+    ],
+    "stop-intro": [
+      "{{stop_intro}}"
+    ],
+    "stop": [
+      "{{stop}}"
+    ],
+    "features": [
+      "{{features}}"
+    ],
+    "requirements": [
+      "{{requirements}}"
+    ],
+    "roadmap": [
+      "{{roadmap}}"
+    ],
+    "release-notes": [
+      "{{release_notes}}"
+    ]
+  },
+  "README.ru.md": {
+    "installers": [
+      "{{stable_installers}} — {{release_links}}",
+      "",
+      "| Платформа | Установщик | Размер | {{published}} |",
+      "|---|---|---|---|",
+      "| Windows x64 (10 / 11) | [`{{win_file}}`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/{{win_file}}) | {{win_mib}} МиБ ({{win_bytes}} байт) | {{win_date}} |",
+      "| macOS — Apple Silicon (M1+), {{macos_requirement}} | [`{{arm_file}}`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{arm_tag}}/{{arm_file}}) | {{arm_mib}} МиБ ({{arm_bytes}} байт) | {{arm_date}} |",
+      "| macOS — Intel, {{macos_requirement}} | [`{{intel_file}}`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{intel_tag}}/{{intel_file}}) | {{intel_mib}} МиБ ({{intel_bytes}} байт) | {{intel_date}} |",
+      "",
+      "```text",
+      "{{win_file}}",
+      "{{win_sha}}",
+      "",
+      "{{arm_file}}",
+      "{{arm_sha}}",
+      "",
+      "{{intel_file}}",
+      "{{intel_sha}}",
+      "```"
+    ],
+    "verification-commands": [
+      "```powershell",
+      "Get-FileHash .\\{{win_file}} -Algorithm SHA256",
+      "```",
+      "",
+      "macOS (Терминал):",
+      "",
+      "```bash",
+      "shasum -a 256 ~/Downloads/{{arm_file}}",
+      "shasum -a 256 ~/Downloads/{{intel_file}}",
+      "```"
+    ],
+    "start": [
+      "{{start}}"
+    ],
+    "stop-intro": [
+      "{{stop_intro}}"
+    ],
+    "stop": [
+      "{{stop}}"
+    ],
+    "features": [
+      "{{features}}"
+    ],
+    "requirements": [
+      "{{requirements}}"
+    ],
+    "roadmap": [
+      "{{roadmap}}"
+    ],
+    "release-notes": [
+      "{{release_notes}}"
+    ]
+  },
+  "README.uk.md": {
+    "installers": [
+      "{{stable_installers}} — {{release_links}}",
+      "",
+      "| Платформа | Інсталятор | Розмір | {{published}} |",
+      "|---|---|---|---|",
+      "| Windows x64 (10 / 11) | [`{{win_file}}`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/{{win_file}}) | {{win_mib}} МіБ ({{win_bytes}} байтів) | {{win_date}} |",
+      "| macOS — Apple Silicon (M1+), {{macos_requirement}} | [`{{arm_file}}`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{arm_tag}}/{{arm_file}}) | {{arm_mib}} МіБ ({{arm_bytes}} байтів) | {{arm_date}} |",
+      "| macOS — Intel, {{macos_requirement}} | [`{{intel_file}}`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{intel_tag}}/{{intel_file}}) | {{intel_mib}} МіБ ({{intel_bytes}} байтів) | {{intel_date}} |",
+      "",
+      "```text",
+      "{{win_file}}",
+      "{{win_sha}}",
+      "",
+      "{{arm_file}}",
+      "{{arm_sha}}",
+      "",
+      "{{intel_file}}",
+      "{{intel_sha}}",
+      "```"
+    ],
+    "verification-commands": [
+      "```powershell",
+      "Get-FileHash .\\{{win_file}} -Algorithm SHA256",
+      "```",
+      "",
+      "macOS (Термінал):",
+      "",
+      "```bash",
+      "shasum -a 256 ~/Downloads/{{arm_file}}",
+      "shasum -a 256 ~/Downloads/{{intel_file}}",
+      "```"
+    ],
+    "start": [
+      "{{start}}"
+    ],
+    "stop-intro": [
+      "{{stop_intro}}"
+    ],
+    "stop": [
+      "{{stop}}"
+    ],
+    "features": [
+      "{{features}}"
+    ],
+    "requirements": [
+      "{{requirements}}"
+    ],
+    "roadmap": [
+      "{{roadmap}}"
+    ],
+    "release-notes": [
+      "{{release_notes}}"
+    ]
+  },
+  "README.es.md": {
+    "installers": [
+      "{{stable_installers}} — {{release_links}}",
+      "",
+      "| Plataforma | Instalador | Tamaño | {{published}} |",
+      "|---|---|---|---|",
+      "| Windows x64 (10 / 11) | [`{{win_file}}`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/{{win_file}}) | {{win_mib}} MiB ({{win_bytes}} bytes) | {{win_date}} |",
+      "| macOS — Apple Silicon (M1+), {{macos_requirement}} | [`{{arm_file}}`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{arm_tag}}/{{arm_file}}) | {{arm_mib}} MiB ({{arm_bytes}} bytes) | {{arm_date}} |",
+      "| macOS — Intel, {{macos_requirement}} | [`{{intel_file}}`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{intel_tag}}/{{intel_file}}) | {{intel_mib}} MiB ({{intel_bytes}} bytes) | {{intel_date}} |",
+      "",
+      "```text",
+      "{{win_file}}",
+      "{{win_sha}}",
+      "",
+      "{{arm_file}}",
+      "{{arm_sha}}",
+      "",
+      "{{intel_file}}",
+      "{{intel_sha}}",
+      "```"
+    ],
+    "verification-commands": [
+      "```powershell",
+      "Get-FileHash .\\{{win_file}} -Algorithm SHA256",
+      "```",
+      "",
+      "macOS (Terminal):",
+      "",
+      "```bash",
+      "shasum -a 256 ~/Downloads/{{arm_file}}",
+      "shasum -a 256 ~/Downloads/{{intel_file}}",
+      "```"
+    ],
+    "start": [
+      "{{start}}"
+    ],
+    "stop-intro": [
+      "{{stop_intro}}"
+    ],
+    "stop": [
+      "{{stop}}"
+    ],
+    "features": [
+      "{{features}}"
+    ],
+    "requirements": [
+      "{{requirements}}"
+    ],
+    "roadmap": [
+      "{{roadmap}}"
+    ],
+    "release-notes": [
+      "{{release_notes}}"
+    ]
+  },
+  "README.pt-BR.md": {
+    "installers": [
+      "{{stable_installers}} — {{release_links}}",
+      "",
+      "| Plataforma | Instalador | Tamanho | {{published}} |",
+      "|---|---|---|---|",
+      "| Windows x64 (10 / 11) | [`{{win_file}}`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/{{win_file}}) | {{win_mib}} MiB ({{win_bytes}} bytes) | {{win_date}} |",
+      "| macOS — Apple Silicon (M1+), {{macos_requirement}} | [`{{arm_file}}`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{arm_tag}}/{{arm_file}}) | {{arm_mib}} MiB ({{arm_bytes}} bytes) | {{arm_date}} |",
+      "| macOS — Intel, {{macos_requirement}} | [`{{intel_file}}`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{intel_tag}}/{{intel_file}}) | {{intel_mib}} MiB ({{intel_bytes}} bytes) | {{intel_date}} |",
+      "",
+      "```text",
+      "{{win_file}}",
+      "{{win_sha}}",
+      "",
+      "{{arm_file}}",
+      "{{arm_sha}}",
+      "",
+      "{{intel_file}}",
+      "{{intel_sha}}",
+      "```"
+    ],
+    "verification-commands": [
+      "```powershell",
+      "Get-FileHash .\\{{win_file}} -Algorithm SHA256",
+      "```",
+      "",
+      "macOS (Terminal):",
+      "",
+      "```bash",
+      "shasum -a 256 ~/Downloads/{{arm_file}}",
+      "shasum -a 256 ~/Downloads/{{intel_file}}",
+      "```"
+    ],
+    "start": [
+      "{{start}}"
+    ],
+    "stop-intro": [
+      "{{stop_intro}}"
+    ],
+    "stop": [
+      "{{stop}}"
+    ],
+    "features": [
+      "{{features}}"
+    ],
+    "requirements": [
+      "{{requirements}}"
+    ],
+    "roadmap": [
+      "{{roadmap}}"
+    ],
+    "release-notes": [
+      "{{release_notes}}"
+    ]
+  },
+  "README.zh-CN.md": {
+    "installers": [
+      "{{stable_installers}} — {{release_links}}",
+      "",
+      "| 平台 | 安装包 | 大小 | {{published}} |",
+      "|---|---|---|---|",
+      "| Windows x64 (10 / 11) | [`{{win_file}}`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/{{win_file}}) | {{win_mib}} MiB（{{win_bytes}} 字节） | {{win_date}} |",
+      "| macOS — Apple Silicon (M1+)，{{macos_requirement}} | [`{{arm_file}}`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{arm_tag}}/{{arm_file}}) | {{arm_mib}} MiB（{{arm_bytes}} 字节） | {{arm_date}} |",
+      "| macOS — Intel，{{macos_requirement}} | [`{{intel_file}}`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{intel_tag}}/{{intel_file}}) | {{intel_mib}} MiB（{{intel_bytes}} 字节） | {{intel_date}} |",
+      "",
+      "```text",
+      "{{win_file}}",
+      "{{win_sha}}",
+      "",
+      "{{arm_file}}",
+      "{{arm_sha}}",
+      "",
+      "{{intel_file}}",
+      "{{intel_sha}}",
+      "```"
+    ],
+    "verification-commands": [
+      "```powershell",
+      "Get-FileHash .\\{{win_file}} -Algorithm SHA256",
+      "```",
+      "",
+      "macOS（终端）：",
+      "",
+      "```bash",
+      "shasum -a 256 ~/Downloads/{{arm_file}}",
+      "shasum -a 256 ~/Downloads/{{intel_file}}",
+      "```"
+    ],
+    "start": [
+      "{{start}}"
+    ],
+    "stop-intro": [
+      "{{stop_intro}}"
+    ],
+    "stop": [
+      "{{stop}}"
+    ],
+    "features": [
+      "{{features}}"
+    ],
+    "requirements": [
+      "{{requirements}}"
+    ],
+    "roadmap": [
+      "{{roadmap}}"
+    ],
+    "release-notes": [
+      "{{release_notes}}"
+    ]
+  },
+  "docs/en/first-start.md": {
+    "release-overview": [
+      "{{stable_installers}} — {{release_links}}"
+    ],
+    "windows-installer": [
+      "1. Open [release {{win_tag}} in Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/{{win_tag}}) and review the release notes.",
+      "2. Download the standalone installer **[{{win_file}}](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/{{win_file}})** (`{{win_bytes}}` bytes / `{{win_mib}} MiB`) and the checksum file **[{{win_file}}.sha256](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/{{win_file}}.sha256)**.",
+      "   - *Note:* `Source code (zip / tar.gz)` archives automatically generated by GitHub contain only the files of this showcase repository and are not the application installer.",
+      "3. Before running the installer, verify its `SHA-256` checksum in Windows PowerShell (this confirms an exact byte-for-byte match between your downloaded file and the trusted release artifact):",
+      "",
+      "```powershell",
+      "Get-FileHash .\\{{win_file}} -Algorithm SHA256",
+      "```",
+      "",
+      "Compare the result with the checksum below. If the values differ, download the file again.",
+      "",
+      "Reference `SHA-256` value for `{{win_tag}}` (Windows):",
+      "`{{win_sha}}`",
+      "",
+      "{{windows_requirements}}"
+    ],
+    "macos-releases": [
+      "Release notes — {{mac_links}}"
+    ],
+    "macos-installers": [
+      "You need {{macos_requirement}}. Open Apple menu → About This Mac. An Apple chip (M1 or later) means Apple Silicon. An Intel processor means Intel.",
+      "",
+      "- **Apple Silicon (`mac-arm64`):** {{macos_requirement}} — [`{{arm_file}}`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{arm_tag}}/{{arm_file}}) (`{{arm_bytes}}` bytes / `{{arm_mib}} MiB`)",
+      "- **SHA-256 (`mac-arm64`):** `{{arm_sha}}`",
+      "- **Checksum file:** [`{{arm_file}}.sha256`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{arm_tag}}/{{arm_file}}.sha256)",
+      "",
+      "- **Intel (`mac-x64`):** {{macos_requirement}} — [`{{intel_file}}`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{intel_tag}}/{{intel_file}}) (`{{intel_bytes}}` bytes / `{{intel_mib}} MiB`)",
+      "- **SHA-256 (`mac-x64`):** `{{intel_sha}}`",
+      "- **Checksum file:** [`{{intel_file}}.sha256`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{intel_tag}}/{{intel_file}}.sha256)",
+      "",
+      "Check the `SHA-256` in macOS Terminal before opening the image (use the name of the file you downloaded; the value must match the one above):",
+      "",
+      "```bash",
+      "shasum -a 256 ~/Downloads/{{arm_file}}",
+      "shasum -a 256 ~/Downloads/{{intel_file}}",
+      "```"
+    ],
+    "mac-requirements": [
+      "{{mac_requirements}}"
+    ],
+    "setup": [
+      "{{setup}}"
+    ],
+    "stop": [
+      "{{stop}}"
+    ],
+    "update-instructions": [
+      "{{updates}}",
+      "",
+      "If an update fails, the app rolls back to the previous version. If the app offers no update, open the [release list](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases). When reverting to 0.17.3-alpha or earlier, restore the backup made before the update.",
+      "",
+      "**Updating to `v0.27.0-alpha`.**",
+      "",
+      "> **Before starting an agent after updating.** When you click **Start**, the agent trades through its linked account, even if it was previously saved in **Monitoring and analysis · no orders** or **Execution off**. It can submit orders on that account. The agent remains stopped after updating until you start it manually. Account checks and risk limits still apply.",
+      "",
+      "When rolling back from `v0.27.0-alpha` to `v0.26.1-alpha`, restore the data backup made before updating."
+    ]
+  },
+  "docs/en/roadmap.md": {
+    "release-overview": [
+      "{{stable_installers}} — {{release_links}}",
+      "",
+      "## Available capabilities"
+    ],
+    "available": [
+      "{{available}}"
+    ],
+    "planned": [
+      "{{planned}}"
+    ],
+    "in-design": [
+      "{{in_design}}"
+    ],
+    "deferred": [
+      "{{deferred}}"
+    ]
+  },
+  "docs/en/index.html": {
+    "release-banner": [
+      "        Multi-Agent Trading Platform · Windows x64 · macOS · Latest installer publication · {{latest_date}}",
+      "      </span>",
+      "      <span>",
+      "        <strong>{{release_summary}}</strong> · FirstInstall · <a href=\"#download\">Download &amp; verify SHA-256</a>"
+    ],
+    "release-button": [
+      "        <a",
+      "          class=\"btn btn--primary btn--sm header-release-btn\"",
+      "          href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/{{win_tag}}\"",
+      "          data-platform=\"win-x64\"",
+      "          aria-label=\"Golden Breeze {{win_tag}} · Windows x64\"",
+      "        >",
+      "          <span class=\"header-release-btn__full\">{{win_tag}}</span>",
+      "          <span class=\"header-release-btn__short\" aria-hidden=\"true\">{{short_win_tag}}</span>",
+      "        </a>"
+    ],
+    "hero-downloads": [
+      "          <div class=\"hero__actions\">",
+      "            <a",
+      "              class=\"btn btn--primary\"",
+      "              href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/{{win_file}}\"",
+      "            >",
+      "              Download for Windows x64",
+      "            </a>",
+      "            <a",
+      "              class=\"btn btn--secondary\"",
+      "              href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{arm_tag}}/{{arm_file}}\"",
+      "            >",
+      "              <span>Download for macOS (Apple Silicon)<small class=\"btn__note\">{{macos_requirement}}</small></span>",
+      "            </a>",
+      "            <a",
+      "              class=\"btn btn--secondary\"",
+      "              href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{intel_tag}}/{{intel_file}}\"",
+      "            >",
+      "              <span>Download for macOS (Intel)<small class=\"btn__note\">{{macos_requirement}}</small></span>",
+      "            </a>",
+      "          </div>"
+    ],
+    "features": [
+      "        <div class=\"cards-grid\">",
+      "{{cards}}",
+      "        </div>"
+    ],
+    "roadmap-date": [
+      "            Snapshot as of {{matrix_date}}"
+    ],
+    "roadmap-filters": [
+      "        <div class=\"filter-bar\">",
+      "          <div class=\"filter-buttons\" role=\"group\" aria-label=\"Filter tracks by readiness status\">",
+      "            <button class=\"filter-btn\" type=\"button\" data-filter=\"all\" aria-pressed=\"true\">{{label_all}} ({{count_all}})</button>",
+      "            <button class=\"filter-btn\" type=\"button\" data-filter=\"released\" aria-pressed=\"false\">{{label_released}} ({{count_released}})</button>",
+      "            <button class=\"filter-btn\" type=\"button\" data-filter=\"planned\" aria-pressed=\"false\">{{label_planned}} ({{count_planned}})</button>",
+      "            <button class=\"filter-btn\" type=\"button\" data-filter=\"deferred\" aria-pressed=\"false\">{{label_deferred}} ({{count_deferred}})</button>",
+      "          </div>",
+      "          <span id=\"filter-count\" class=\"filter-count\" aria-live=\"polite\">{{label_showing}}: {{count_all}} of {{count_all}}</span>",
+      "        </div>"
+    ],
+    "roadmap-matrix": [
+      "{{matrix}}"
+    ],
+    "release-card": [
+      "        <aside class=\"release-card\" aria-labelledby=\"release-card-heading\">",
+      "          <div class=\"release-card__header\">",
+      "            <div>",
+      "              <p class=\"release-card__meta\">Published Release · Channel stable</p>",
+      "              <h2 id=\"release-card-heading\" class=\"release-card__title\">Golden Breeze · {{release_summary}}</h2>",
+      "            </div>",
+      "            <span class=\"badge badge--released\">{{stage_badge}}</span>",
+      "          </div>",
+      "",
+      "{{release_notes}}",
+      "",
+      "          <div class=\"release-card__specs\">",
+      "            <div class=\"spec-box\">",
+      "              <span class=\"spec-box__label\">Installer Package</span>",
+      "              <span class=\"spec-box__value\">FirstInstall (Windows x64; macOS: Apple Silicon and Intel)</span>",
+      "            </div>",
+      "            <div class=\"spec-box\">",
+      "              <span class=\"spec-box__label\">Windows installer size</span>",
+      "              <span class=\"spec-box__value\">{{win_mib}} MiB ({{win_bytes}} B)</span>",
+      "            </div>",
+      "          </div>",
+      "",
+      "          <div class=\"hash-box\">",
+      "            <div class=\"hash-box__header\">",
+      "              <span class=\"hash-box__label\">Windows x64 · {{win_tag}} · {{published}} {{win_date}}<br>SHA-256 for {{win_file}}</span>",
+      "              <button class=\"copy-btn\" type=\"button\" data-copy-target=\"hero-sha256\">",
+      "                Copy SHA-256",
+      "              </button>",
+      "            </div>",
+      "            <code id=\"hero-sha256\" class=\"hash-box__code\">{{win_sha}}</code>",
+      "          </div>",
+      "",
+      "          <p class=\"release-card__meta\">",
+      "            Verifying SHA-256 confirms an exact byte-for-byte match between the downloaded file and the published release artifact.",
+      "          </p>",
+      "",
+      "          <div class=\"hash-box\">",
+      "            <div class=\"hash-box__header\">",
+      "              <span class=\"hash-box__label\">macOS (Apple Silicon) · {{arm_tag}} · {{published}} {{arm_date}}<br>SHA-256 of file {{arm_file}} ({{arm_mib}} MiB ({{arm_bytes}} B))</span>",
+      "              <button class=\"copy-btn\" type=\"button\" data-copy-target=\"hero-sha256-mac-arm64\">",
+      "                Copy SHA-256",
+      "              </button>",
+      "            </div>",
+      "            <code id=\"hero-sha256-mac-arm64\" class=\"hash-box__code\">{{arm_sha}}</code>",
+      "          </div>",
+      "",
+      "          <div class=\"hash-box\">",
+      "            <div class=\"hash-box__header\">",
+      "              <span class=\"hash-box__label\">macOS (Intel) · {{intel_tag}} · {{published}} {{intel_date}}<br>SHA-256 of file {{intel_file}} ({{intel_mib}} MiB ({{intel_bytes}} B))</span>",
+      "              <button class=\"copy-btn\" type=\"button\" data-copy-target=\"hero-sha256-mac-x64\">",
+      "                Copy SHA-256",
+      "              </button>",
+      "            </div>",
+      "            <code id=\"hero-sha256-mac-x64\" class=\"hash-box__code\">{{intel_sha}}</code>",
+      "          </div>",
+      "",
+      "          <div class=\"release-card__links\">",
+      "            <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/{{win_file}}.sha256\">.sha256 file</a>",
+      "            <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/build-manifest.json\">build-manifest.json</a>",
+      "            <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/first-install.json\">first-install.json</a>",
+      "            <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/first-install.json.sig\">Manifest signature .sig</a>",
+      "            <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{arm_tag}}/{{arm_file}}.sha256\">.sha256 · mac-arm64</a>",
+      "            <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{intel_tag}}/{{intel_file}}.sha256\">.sha256 · mac-x64</a>",
+      "            <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases\">All Releases</a>",
+      "          </div>",
+      "        </aside>"
+    ],
+    "windows-verification": [
+      "          <div class=\"panel-card panel-card--highlight\">",
+      "            <h3 class=\"panel-card__title\">1. Download &amp; SHA-256 Checksum Verification</h3>",
+      "            <ul class=\"checklist\">",
+      "              <li>",
+      "                <strong>Download the FirstInstall package:</strong><br>",
+      "                <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/{{win_file}}\">",
+      "                  {{win_file}}",
+      "                </a> ({{win_mib}} MiB) and the checksum file",
+      "                <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/{{win_file}}.sha256\">",
+      "                  .sha256",
+      "                </a>.",
+      "              </li>",
+      "              <li>",
+      "                <strong>Verify SHA-256 in PowerShell</strong> before launching (the hash confirms an exact byte-for-byte match between your downloaded file and the reference release artifact):",
+      "              </li>",
+      "            </ul>",
+      "",
+      "            <div class=\"cmd-block\">",
+      "              <div class=\"cmd-block__top\">",
+      "                <span>Windows PowerShell — SHA-256 check</span>",
+      "                <button class=\"copy-btn\" type=\"button\" data-copy-target=\"ps-verify-cmd\">",
+      "                  Copy command",
+      "                </button>",
+      "              </div>",
+      "              <pre id=\"ps-verify-cmd\">Get-FileHash .\\{{win_file}} -Algorithm SHA256</pre>",
+      "            </div>",
+      "",
+      "            <ul class=\"checklist\" style=\"margin-bottom: 0;\">",
+      "              <li>When Golden Breeze has downloaded the Windows update, select “Update” to install it.</li>",
+      "              <li>",
+      "                Reference SHA-256 for <code>{{win_tag}}</code>:<br>",
+      "                <code>{{win_sha}}</code>",
+      "              </li>",
+      "              <li>",
+      "                <strong>Windows SmartScreen prompt on first launch:</strong> the <code>.exe</code> file is not signed with a paid Windows Authenticode publisher certificate. Once SHA-256 matches, confirm launch manually: <em>\"More info\" → \"Run anyway\"</em> (see <a href=\"#faq\">FAQ below</a> for details).",
+      "              </li>",
+      "            </ul>",
+      "          </div>"
+    ],
+    "macos-verification": [
+      "          <div class=\"panel-card panel-card--highlight\">",
+      "            <h3 class=\"panel-card__title\">3. Download for macOS and check the SHA-256</h3>",
+      "            <p>macOS release notes — {{mac_links}}</p>",
+      "            <p><strong>Which processor you have:</strong> Apple menu → “About This Mac” — an Apple chip (M1 or later) means Apple Silicon, an Intel processor means Intel.</p>",
+      "            <p><strong>Minimum macOS version:</strong> {{macos_requirement}} — check it before downloading <code>.dmg</code>. The application will not run on older macOS versions.</p>",
+      "            <ul class=\"checklist\">",
+      "              <li>",
+      "                <strong>Apple Silicon (<code>mac-arm64</code>):</strong><br>",
+      "                <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{arm_tag}}/{{arm_file}}\">{{arm_file}} · {{macos_requirement}}</a> (<code>{{arm_bytes}}</code> bytes / <code>{{arm_mib}} MiB</code>) · <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{arm_tag}}/{{arm_file}}.sha256\">.sha256</a><br>",
+      "                SHA-256: <code>{{arm_sha}}</code>",
+      "              </li>",
+      "              <li>",
+      "                <strong>Intel (<code>mac-x64</code>):</strong><br>",
+      "                <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{intel_tag}}/{{intel_file}}\">{{intel_file}} · {{macos_requirement}}</a> (<code>{{intel_bytes}}</code> bytes / <code>{{intel_mib}} MiB</code>) · <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{intel_tag}}/{{intel_file}}.sha256\">.sha256</a><br>",
+      "                SHA-256: <code>{{intel_sha}}</code>",
+      "              </li>",
+      "            </ul>",
+      "            <p>Check the <code>SHA-256</code> in macOS Terminal before opening the image (use the name of the file you downloaded; the value must match the one above):</p>",
+      "            <div class=\"cmd-block\">",
+      "              <div class=\"cmd-block__top\">",
+      "                <span>macOS Terminal — SHA-256</span>",
+      "                <button class=\"copy-btn\" type=\"button\" data-copy-target=\"mac-verify-cmd\">",
+      "                  Copy command",
+      "                </button>",
+      "              </div>",
+      "              <pre id=\"mac-verify-cmd\">shasum -a 256 ~/Downloads/{{arm_file}}",
+      "shasum -a 256 ~/Downloads/{{intel_file}}</pre>",
+      "            </div>",
+      "          </div>"
+    ],
+    "faq-trading": [
+      "{{faq}}"
+    ],
+    "faq-checksum": [
+      "              1) <strong>Installer SHA-256</strong> lets you verify that your downloaded <code>{{win_file}}</code> binary matches the trusted release file byte for byte.<br>"
+    ],
+    "footer-versions": [
+      "            {{release_summary}}"
+    ],
+    "footer-release-links": [
+      "{{release_items}}"
+    ]
+  },
+  "docs/first-start.md": {
+    "release-overview": [
+      "{{stable_installers}} — {{release_links}}"
+    ],
+    "windows-installer": [
+      "1. Откройте [выпуск {{win_tag}} в разделе Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/{{win_tag}}) и ознакомьтесь с заметками к выпуску.",
+      "2. Скачайте автономный установщик **[{{win_file}}](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/{{win_file}})** (`{{win_bytes}}` байт / `{{win_mib}} МиБ`) и файл контрольной суммы **[{{win_file}}.sha256](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/{{win_file}}.sha256)**.",
+      "   - *Примечание:* архивы `Source code (zip / tar.gz)`, автоматически создаваемые GitHub, содержат только файлы информационной витрины и не являются установщиком программы.",
+      "3. Перед запуском проверьте контрольную сумму `SHA-256` в Windows PowerShell (она подтверждает побайтовое совпадение скачанного файла с доверенным артефактом выпуска):",
+      "",
+      "```powershell",
+      "Get-FileHash .\\{{win_file}} -Algorithm SHA256",
+      "```",
+      "",
+      "Сверьте результат с контрольной суммой ниже. Если значения расходятся, скачайте файл заново.",
+      "",
+      "Эталонное значение `SHA-256` для `{{win_tag}}` (Windows):",
+      "`{{win_sha}}`",
+      "",
+      "{{windows_requirements}}"
+    ],
+    "macos-releases": [
+      "Заметки к выпуску — {{mac_links}}"
+    ],
+    "macos-installers": [
+      "Требуется {{macos_requirement}}. Откройте меню Apple → «Об этом Mac»: чип Apple (M1 или новее) означает Apple Silicon, процессор Intel — Intel.",
+      "",
+      "- **Apple Silicon (`mac-arm64`):** {{macos_requirement}} — [`{{arm_file}}`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{arm_tag}}/{{arm_file}}) (`{{arm_bytes}}` байт / `{{arm_mib}} МиБ`)",
+      "- **SHA-256 (`mac-arm64`):** `{{arm_sha}}`",
+      "- **Файл контрольной суммы:** [`{{arm_file}}.sha256`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{arm_tag}}/{{arm_file}}.sha256)",
+      "",
+      "- **Intel (`mac-x64`):** {{macos_requirement}} — [`{{intel_file}}`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{intel_tag}}/{{intel_file}}) (`{{intel_bytes}}` байт / `{{intel_mib}} МиБ`)",
+      "- **SHA-256 (`mac-x64`):** `{{intel_sha}}`",
+      "- **Файл контрольной суммы:** [`{{intel_file}}.sha256`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{intel_tag}}/{{intel_file}}.sha256)",
+      "",
+      "Сверка `SHA-256` в Терминале macOS перед открытием образа (подставьте имя скачанного файла; значение должно совпасть с указанным выше):",
+      "",
+      "```bash",
+      "shasum -a 256 ~/Downloads/{{arm_file}}",
+      "shasum -a 256 ~/Downloads/{{intel_file}}",
+      "```"
+    ],
+    "mac-requirements": [
+      "{{mac_requirements}}"
+    ],
+    "setup": [
+      "{{setup}}"
+    ],
+    "stop": [
+      "{{stop}}"
+    ],
+    "update-instructions": [
+      "{{updates}}",
+      "",
+      "Если обновление завершится ошибкой, программа вернётся к предыдущей версии. Если обновление не предлагается, откройте [список выпусков](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases). При возврате к 0.17.3-alpha или более ранней версии восстановите резервную копию, сделанную перед обновлением.",
+      "",
+      "**Переход на `v0.27.0-alpha`.**",
+      "",
+      "> **Перед запуском агента после обновления.** Когда вы нажимаете «Запустить», агент начинает торговлю через привязанный счёт, даже если он был сохранён в режиме «Мониторинг и анализ · без сделок» или «Исполнение выключено». Агент может отправлять ордера на этот счёт. После обновления агент остаётся остановленным до ручного запуска. Проверки счёта и лимиты риска продолжают действовать.",
+      "",
+      "При откате с `v0.27.0-alpha` на `v0.26.1-alpha` восстановите резервную копию данных, сделанную перед обновлением."
+    ]
+  },
+  "docs/roadmap.md": {
+    "release-overview": [
+      "{{stable_installers}} — {{release_links}}",
+      "",
+      "## Доступные возможности"
+    ],
+    "available": [
+      "{{available}}"
+    ],
+    "planned": [
+      "{{planned}}"
+    ],
+    "in-design": [
+      "{{in_design}}"
+    ],
+    "deferred": [
+      "{{deferred}}"
+    ]
+  },
+  "docs/index.html": {
+    "release-banner": [
+      "        Мультиагентная торговая платформа · Windows x64 · macOS · Последняя публикация установщика · {{latest_date}}",
+      "      </span>",
+      "      <span>",
+      "        <strong>{{release_summary}}</strong> · FirstInstall · <a href=\"#download\">Скачать и проверить SHA-256</a>"
+    ],
+    "release-button": [
+      "        <a",
+      "          class=\"btn btn--primary btn--sm header-release-btn\"",
+      "          href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/{{win_tag}}\"",
+      "          data-platform=\"win-x64\"",
+      "          aria-label=\"Golden Breeze {{win_tag}} · Windows x64\"",
+      "        >",
+      "          <span class=\"header-release-btn__full\">{{win_tag}}</span>",
+      "          <span class=\"header-release-btn__short\" aria-hidden=\"true\">{{short_win_tag}}</span>",
+      "        </a>"
+    ],
+    "hero-downloads": [
+      "          <div class=\"hero__actions\">",
+      "            <a",
+      "              class=\"btn btn--primary\"",
+      "              href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/{{win_file}}\"",
+      "            >",
+      "              Скачать для Windows x64",
+      "            </a>",
+      "            <a",
+      "              class=\"btn btn--secondary\"",
+      "              href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{arm_tag}}/{{arm_file}}\"",
+      "            >",
+      "              <span>Скачать для macOS (Apple Silicon)<small class=\"btn__note\">{{macos_requirement}}</small></span>",
+      "            </a>",
+      "            <a",
+      "              class=\"btn btn--secondary\"",
+      "              href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{intel_tag}}/{{intel_file}}\"",
+      "            >",
+      "              <span>Скачать для macOS (Intel)<small class=\"btn__note\">{{macos_requirement}}</small></span>",
+      "            </a>",
+      "          </div>"
+    ],
+    "features": [
+      "        <div class=\"cards-grid\">",
+      "{{cards}}",
+      "        </div>"
+    ],
+    "roadmap-date": [
+      "            Срез на {{matrix_date}}"
+    ],
+    "roadmap-filters": [
+      "        <div class=\"filter-bar\">",
+      "          <div class=\"filter-buttons\" role=\"group\" aria-label=\"Фильтр направлений по статусу\">",
+      "            <button class=\"filter-btn\" type=\"button\" data-filter=\"all\" aria-pressed=\"true\">{{label_all}} ({{count_all}})</button>",
+      "            <button class=\"filter-btn\" type=\"button\" data-filter=\"released\" aria-pressed=\"false\">{{label_released}} ({{count_released}})</button>",
+      "            <button class=\"filter-btn\" type=\"button\" data-filter=\"planned\" aria-pressed=\"false\">{{label_planned}} ({{count_planned}})</button>",
+      "            <button class=\"filter-btn\" type=\"button\" data-filter=\"deferred\" aria-pressed=\"false\">{{label_deferred}} ({{count_deferred}})</button>",
+      "          </div>",
+      "          <span id=\"filter-count\" class=\"filter-count\" aria-live=\"polite\">{{label_showing}}: {{count_all}} из {{count_all}}</span>",
+      "        </div>"
+    ],
+    "roadmap-matrix": [
+      "{{matrix}}"
+    ],
+    "release-card": [
+      "        <aside class=\"release-card\" aria-labelledby=\"release-card-heading\">",
+      "          <div class=\"release-card__header\">",
+      "            <div>",
+      "              <p class=\"release-card__meta\">Опубликованный выпуск · Канал stable</p>",
+      "              <h2 id=\"release-card-heading\" class=\"release-card__title\">Golden Breeze · {{release_summary}}</h2>",
+      "            </div>",
+      "            <span class=\"badge badge--released\">{{stage_badge}}</span>",
+      "          </div>",
+      "",
+      "{{release_notes}}",
+      "",
+      "          <div class=\"release-card__specs\">",
+      "            <div class=\"spec-box\">",
+      "              <span class=\"spec-box__label\">Пакет установки</span>",
+      "              <span class=\"spec-box__value\">FirstInstall (Windows x64; macOS: Apple Silicon и Intel)</span>",
+      "            </div>",
+      "            <div class=\"spec-box\">",
+      "              <span class=\"spec-box__label\">Размер установщика Windows</span>",
+      "              <span class=\"spec-box__value\">{{win_mib}} МиБ ({{win_bytes}} Б)</span>",
+      "            </div>",
+      "          </div>",
+      "",
+      "          <div class=\"hash-box\">",
+      "            <div class=\"hash-box__header\">",
+      "              <span class=\"hash-box__label\">Windows x64 · {{win_tag}} · {{published}} {{win_date}}<br>SHA-256 файла {{win_file}}</span>",
+      "              <button class=\"copy-btn\" type=\"button\" data-copy-target=\"hero-sha256\">",
+      "                Копировать SHA-256",
+      "              </button>",
+      "            </div>",
+      "            <code id=\"hero-sha256\" class=\"hash-box__code\">{{win_sha}}</code>",
+      "          </div>",
+      "",
+      "          <p class=\"release-card__meta\">",
+      "            Сверка SHA-256 подтверждает точное совпадение скачанных байтов с опубликованным файлом выпуска.",
+      "          </p>",
+      "",
+      "          <div class=\"hash-box\">",
+      "            <div class=\"hash-box__header\">",
+      "              <span class=\"hash-box__label\">macOS (Apple Silicon) · {{arm_tag}} · {{published}} {{arm_date}}<br>SHA-256 файла {{arm_file}} ({{arm_mib}} МиБ ({{arm_bytes}} Б))</span>",
+      "              <button class=\"copy-btn\" type=\"button\" data-copy-target=\"hero-sha256-mac-arm64\">",
+      "                Копировать SHA-256",
+      "              </button>",
+      "            </div>",
+      "            <code id=\"hero-sha256-mac-arm64\" class=\"hash-box__code\">{{arm_sha}}</code>",
+      "          </div>",
+      "",
+      "          <div class=\"hash-box\">",
+      "            <div class=\"hash-box__header\">",
+      "              <span class=\"hash-box__label\">macOS (Intel) · {{intel_tag}} · {{published}} {{intel_date}}<br>SHA-256 файла {{intel_file}} ({{intel_mib}} МиБ ({{intel_bytes}} Б))</span>",
+      "              <button class=\"copy-btn\" type=\"button\" data-copy-target=\"hero-sha256-mac-x64\">",
+      "                Копировать SHA-256",
+      "              </button>",
+      "            </div>",
+      "            <code id=\"hero-sha256-mac-x64\" class=\"hash-box__code\">{{intel_sha}}</code>",
+      "          </div>",
+      "",
+      "          <div class=\"release-card__links\">",
+      "            <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/{{win_file}}.sha256\">Файл .sha256</a>",
+      "            <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/build-manifest.json\">build-manifest.json</a>",
+      "            <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/first-install.json\">first-install.json</a>",
+      "            <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/first-install.json.sig\">Подпись манифеста .sig</a>",
+      "            <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{arm_tag}}/{{arm_file}}.sha256\">.sha256 · mac-arm64</a>",
+      "            <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{intel_tag}}/{{intel_file}}.sha256\">.sha256 · mac-x64</a>",
+      "            <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases\">Все выпуски</a>",
+      "          </div>",
+      "        </aside>"
+    ],
+    "windows-verification": [
+      "          <div class=\"panel-card panel-card--highlight\">",
+      "            <h3 class=\"panel-card__title\">1. Загрузка и сверка контрольной суммы SHA-256</h3>",
+      "            <ul class=\"checklist\">",
+      "              <li>",
+      "                <strong>Скачайте установщик FirstInstall:</strong><br>",
+      "                <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/{{win_file}}\">",
+      "                  {{win_file}}",
+      "                </a> ({{win_mib}} МиБ) и файл контрольной суммы",
+      "                <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/{{win_file}}.sha256\">",
+      "                  .sha256",
+      "                </a>.",
+      "              </li>",
+      "              <li>",
+      "                <strong>Проверьте SHA-256 в PowerShell</strong> перед запуском (хеш подтверждает точное совпадение байтов скачанного файла с эталонным значением выпуска):",
+      "              </li>",
+      "            </ul>",
+      "",
+      "            <div class=\"cmd-block\">",
+      "              <div class=\"cmd-block__top\">",
+      "                <span>Windows PowerShell — сверка SHA-256</span>",
+      "                <button class=\"copy-btn\" type=\"button\" data-copy-target=\"ps-verify-cmd\">",
+      "                  Копировать команду",
+      "                </button>",
+      "              </div>",
+      "              <pre id=\"ps-verify-cmd\">Get-FileHash .\\{{win_file}} -Algorithm SHA256</pre>",
+      "            </div>",
+      "",
+      "            <ul class=\"checklist\" style=\"margin-bottom: 0;\">",
+      "              <li>Когда Golden Breeze скачает обновление для Windows, нажмите «Обновить», чтобы установить его.</li>",
+      "              <li>",
+      "                Эталонный SHA-256 для <code>{{win_tag}}</code>:<br>",
+      "                <code>{{win_sha}}</code>",
+      "              </li>",
+      "              <li>",
+      "                <strong>Предупреждение Windows SmartScreen при первом запуске:</strong> файл <code>.exe</code> не подписан платным сертификатом издателя Windows Authenticode. При совпадении SHA-256 подтвердите запуск вручную: <em>«Подробнее» → «Выполнить в любом случае»</em> (подробнее — в <a href=\"#faq\">справке ниже</a>).",
+      "              </li>",
+      "            </ul>",
+      "          </div>"
+    ],
+    "macos-verification": [
+      "          <div class=\"panel-card panel-card--highlight\">",
+      "            <h3 class=\"panel-card__title\">3. Скачать для macOS и сверить SHA-256</h3>",
+      "            <p>Заметки к выпускам macOS — {{mac_links}}</p>",
+      "            <p><strong>Какой у вас процессор:</strong> меню Apple → «Об этом Mac» — если указан чип Apple (M1 и новее), вам нужен Apple Silicon, если указан процессор Intel — Intel.</p>",
+      "            <p><strong>Минимальная версия macOS:</strong> {{macos_requirement}} — проверьте её до загрузки <code>.dmg</code>. На более старых версиях macOS программа не запустится.</p>",
+      "            <ul class=\"checklist\">",
+      "              <li>",
+      "                <strong>Apple Silicon (<code>mac-arm64</code>):</strong><br>",
+      "                <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{arm_tag}}/{{arm_file}}\">{{arm_file}} · {{macos_requirement}}</a> (<code>{{arm_bytes}}</code> байт / <code>{{arm_mib}} МиБ</code>) · <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{arm_tag}}/{{arm_file}}.sha256\">.sha256</a><br>",
+      "                SHA-256: <code>{{arm_sha}}</code>",
+      "              </li>",
+      "              <li>",
+      "                <strong>Intel (<code>mac-x64</code>):</strong><br>",
+      "                <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{intel_tag}}/{{intel_file}}\">{{intel_file}} · {{macos_requirement}}</a> (<code>{{intel_bytes}}</code> байт / <code>{{intel_mib}} МиБ</code>) · <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{intel_tag}}/{{intel_file}}.sha256\">.sha256</a><br>",
+      "                SHA-256: <code>{{intel_sha}}</code>",
+      "              </li>",
+      "            </ul>",
+      "            <p>Сверка <code>SHA-256</code> в Терминале macOS перед открытием образа (подставьте имя скачанного файла; значение должно совпасть с указанным выше):</p>",
+      "            <div class=\"cmd-block\">",
+      "              <div class=\"cmd-block__top\">",
+      "                <span>macOS Terminal — SHA-256</span>",
+      "                <button class=\"copy-btn\" type=\"button\" data-copy-target=\"mac-verify-cmd\">",
+      "                  Копировать команду",
+      "                </button>",
+      "              </div>",
+      "              <pre id=\"mac-verify-cmd\">shasum -a 256 ~/Downloads/{{arm_file}}",
+      "shasum -a 256 ~/Downloads/{{intel_file}}</pre>",
+      "            </div>",
+      "          </div>"
+    ],
+    "faq-trading": [
+      "{{faq}}"
+    ],
+    "faq-checksum": [
+      "              1) <strong>SHA-256 установщика</strong> позволяет проверить, что скачанный файл <code>{{win_file}}</code> побайтово совпадает с доверенным файлом, опубликованным в официальном выпуске.<br>"
+    ],
+    "footer-versions": [
+      "            {{release_summary}}"
+    ],
+    "footer-release-links": [
+      "{{release_items}}"
+    ]
+  },
+  "docs/uk/first-start.md": {
+    "release-overview": [
+      "{{stable_installers}} — {{release_links}}"
+    ],
+    "windows-installer": [
+      "1. Відкрийте [випуск {{win_tag}} в розділі Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/{{win_tag}}) та ознайомтеся з нотатками до випуску.",
+      "2. Завантажте автономний інсталятор **[{{win_file}}](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/{{win_file}})** (`{{win_bytes}}` байт / `{{win_mib}} МіБ`) і файл контрольної суми **[{{win_file}}.sha256](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/{{win_file}}.sha256)**.",
+      "   - *Примітка:* архіви `Source code (zip / tar.gz)`, що автоматично створюються GitHub, містять лише файли інформаційної вітрини та не є інсталятором програми.",
+      "3. Перед запуском перевірте контрольну суму `SHA-256` у Windows PowerShell (вона підтверджує побайтовий збіг завантаженого файлу з довіреним артефактом випуску):",
+      "",
+      "```powershell",
+      "Get-FileHash .\\{{win_file}} -Algorithm SHA256",
+      "```",
+      "",
+      "Звірте результат із контрольною сумою нижче. Якщо значення різняться, завантажте файл знову.",
+      "",
+      "Еталонне значення `SHA-256` для `{{win_tag}}` (Windows):",
+      "`{{win_sha}}`",
+      "",
+      "{{windows_requirements}}"
+    ],
+    "macos-releases": [
+      "Нотатки до випуску — {{mac_links}}"
+    ],
+    "macos-installers": [
+      "Потрібна {{macos_requirement}}. Відкрийте меню Apple → «Про цей Mac»: чип Apple (M1 або новіший) означає Apple Silicon, процесор Intel — Intel.",
+      "",
+      "- **Apple Silicon (`mac-arm64`):** {{macos_requirement}} — [`{{arm_file}}`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{arm_tag}}/{{arm_file}}) (`{{arm_bytes}}` байт / `{{arm_mib}} МіБ`)",
+      "- **SHA-256 (`mac-arm64`):** `{{arm_sha}}`",
+      "- **Файл контрольної суми:** [`{{arm_file}}.sha256`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{arm_tag}}/{{arm_file}}.sha256)",
+      "",
+      "- **Intel (`mac-x64`):** {{macos_requirement}} — [`{{intel_file}}`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{intel_tag}}/{{intel_file}}) (`{{intel_bytes}}` байт / `{{intel_mib}} МіБ`)",
+      "- **SHA-256 (`mac-x64`):** `{{intel_sha}}`",
+      "- **Файл контрольної суми:** [`{{intel_file}}.sha256`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{intel_tag}}/{{intel_file}}.sha256)",
+      "",
+      "Звірка `SHA-256` у Терміналі macOS перед відкриттям образу (підставте ім'я завантаженого файлу; значення має збігтися з наведеним вище):",
+      "",
+      "```bash",
+      "shasum -a 256 ~/Downloads/{{arm_file}}",
+      "shasum -a 256 ~/Downloads/{{intel_file}}",
+      "```"
+    ],
+    "mac-requirements": [
+      "{{mac_requirements}}"
+    ],
+    "setup": [
+      "{{setup}}"
+    ],
+    "stop": [
+      "{{stop}}"
+    ],
+    "update-instructions": [
+      "{{updates}}",
+      "",
+      "Якщо виникне помилка оновлення, програма повернеться до попередньої версії. Якщо оновлення не пропонується, відкрийте [список випусків](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases). Повертаючись до 0.17.3-alpha або давнішої версії, відновіть резервну копію, зроблену перед оновленням.",
+      "",
+      "**Оновлення до `v0.27.0-alpha`.**",
+      "",
+      "> **Перед запуском агента після оновлення.** Коли ви натискаєте «Запустити», агент починає торгівлю через прив’язаний рахунок, навіть якщо його було збережено в режимі «Моніторинг і аналіз · без угод» або «Виконання вимкнено». Агент може надсилати ордери на цей рахунок. Після оновлення агент залишається зупиненим до ручного запуску. Перевірки рахунку й ліміти ризику надалі діють.",
+      "",
+      "Повертаючись із `v0.27.0-alpha` до `v0.26.1-alpha`, відновіть резервну копію даних, зроблену перед оновленням."
+    ]
+  },
+  "docs/uk/roadmap.md": {
+    "release-overview": [
+      "{{stable_installers}} — {{release_links}}",
+      "",
+      "## Доступні можливості"
+    ],
+    "available": [
+      "{{available}}"
+    ],
+    "planned": [
+      "{{planned}}"
+    ],
+    "in-design": [
+      "{{in_design}}"
+    ],
+    "deferred": [
+      "{{deferred}}"
+    ]
+  },
+  "docs/uk/index.html": {
+    "release-banner": [
+      "        Мультиагентна торгова платформа · Windows x64 · macOS · Остання публікація інсталятора · {{latest_date}}",
+      "      </span>",
+      "      <span>",
+      "        <strong>{{release_summary}}</strong> · FirstInstall · <a href=\"#download\">Завантажити та перевірити SHA-256</a>"
+    ],
+    "release-button": [
+      "        <a",
+      "          class=\"btn btn--primary btn--sm header-release-btn\"",
+      "          href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/{{win_tag}}\"",
+      "          data-platform=\"win-x64\"",
+      "          aria-label=\"Golden Breeze {{win_tag}} · Windows x64\"",
+      "        >",
+      "          <span class=\"header-release-btn__full\">{{win_tag}}</span>",
+      "          <span class=\"header-release-btn__short\" aria-hidden=\"true\">{{short_win_tag}}</span>",
+      "        </a>"
+    ],
+    "hero-downloads": [
+      "          <div class=\"hero__actions\">",
+      "            <a",
+      "              class=\"btn btn--primary\"",
+      "              href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/{{win_file}}\"",
+      "            >",
+      "              Завантажити для Windows x64",
+      "            </a>",
+      "            <a",
+      "              class=\"btn btn--secondary\"",
+      "              href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{arm_tag}}/{{arm_file}}\"",
+      "            >",
+      "              <span>Завантажити для macOS (Apple Silicon)<small class=\"btn__note\">{{macos_requirement}}</small></span>",
+      "            </a>",
+      "            <a",
+      "              class=\"btn btn--secondary\"",
+      "              href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{intel_tag}}/{{intel_file}}\"",
+      "            >",
+      "              <span>Завантажити для macOS (Intel)<small class=\"btn__note\">{{macos_requirement}}</small></span>",
+      "            </a>",
+      "          </div>"
+    ],
+    "features": [
+      "        <div class=\"cards-grid\">",
+      "{{cards}}",
+      "        </div>"
+    ],
+    "roadmap-date": [
+      "            Зріз на {{matrix_date}}"
+    ],
+    "roadmap-filters": [
+      "        <div class=\"filter-bar\">",
+      "          <div class=\"filter-buttons\" role=\"group\" aria-label=\"Фільтр напрямів за статусом\">",
+      "            <button class=\"filter-btn\" type=\"button\" data-filter=\"all\" aria-pressed=\"true\">{{label_all}} ({{count_all}})</button>",
+      "            <button class=\"filter-btn\" type=\"button\" data-filter=\"released\" aria-pressed=\"false\">{{label_released}} ({{count_released}})</button>",
+      "            <button class=\"filter-btn\" type=\"button\" data-filter=\"planned\" aria-pressed=\"false\">{{label_planned}} ({{count_planned}})</button>",
+      "            <button class=\"filter-btn\" type=\"button\" data-filter=\"deferred\" aria-pressed=\"false\">{{label_deferred}} ({{count_deferred}})</button>",
+      "          </div>",
+      "          <span id=\"filter-count\" class=\"filter-count\" aria-live=\"polite\">{{label_showing}}: {{count_all}} з {{count_all}}</span>",
+      "        </div>"
+    ],
+    "roadmap-matrix": [
+      "{{matrix}}"
+    ],
+    "release-card": [
+      "        <aside class=\"release-card\" aria-labelledby=\"release-card-heading\">",
+      "          <div class=\"release-card__header\">",
+      "            <div>",
+      "              <p class=\"release-card__meta\">Опублікований випуск · Канал stable</p>",
+      "              <h2 id=\"release-card-heading\" class=\"release-card__title\">Golden Breeze · {{release_summary}}</h2>",
+      "            </div>",
+      "            <span class=\"badge badge--released\">{{stage_badge}}</span>",
+      "          </div>",
+      "",
+      "{{release_notes}}",
+      "",
+      "          <div class=\"release-card__specs\">",
+      "            <div class=\"spec-box\">",
+      "              <span class=\"spec-box__label\">Пакет встановлення</span>",
+      "              <span class=\"spec-box__value\">FirstInstall (Windows x64; macOS: Apple Silicon та Intel)</span>",
+      "            </div>",
+      "            <div class=\"spec-box\">",
+      "              <span class=\"spec-box__label\">Розмір інсталятора Windows</span>",
+      "              <span class=\"spec-box__value\">{{win_mib}} МіБ ({{win_bytes}} Б)</span>",
+      "            </div>",
+      "          </div>",
+      "",
+      "          <div class=\"hash-box\">",
+      "            <div class=\"hash-box__header\">",
+      "              <span class=\"hash-box__label\">Windows x64 · {{win_tag}} · {{published}} {{win_date}}<br>SHA-256 файлу {{win_file}}</span>",
+      "              <button class=\"copy-btn\" type=\"button\" data-copy-target=\"hero-sha256\">",
+      "                Копіювати SHA-256",
+      "              </button>",
+      "            </div>",
+      "            <code id=\"hero-sha256\" class=\"hash-box__code\">{{win_sha}}</code>",
+      "          </div>",
+      "",
+      "          <p class=\"release-card__meta\">",
+      "            Звірка SHA-256 підтверджує точний побайтовий збіг завантаженого файлу з опублікованим файлом випуску.",
+      "          </p>",
+      "",
+      "          <div class=\"hash-box\">",
+      "            <div class=\"hash-box__header\">",
+      "              <span class=\"hash-box__label\">macOS (Apple Silicon) · {{arm_tag}} · {{published}} {{arm_date}}<br>SHA-256 файлу {{arm_file}} ({{arm_mib}} МіБ ({{arm_bytes}} Б))</span>",
+      "              <button class=\"copy-btn\" type=\"button\" data-copy-target=\"hero-sha256-mac-arm64\">",
+      "                Копіювати SHA-256",
+      "              </button>",
+      "            </div>",
+      "            <code id=\"hero-sha256-mac-arm64\" class=\"hash-box__code\">{{arm_sha}}</code>",
+      "          </div>",
+      "",
+      "          <div class=\"hash-box\">",
+      "            <div class=\"hash-box__header\">",
+      "              <span class=\"hash-box__label\">macOS (Intel) · {{intel_tag}} · {{published}} {{intel_date}}<br>SHA-256 файлу {{intel_file}} ({{intel_mib}} МіБ ({{intel_bytes}} Б))</span>",
+      "              <button class=\"copy-btn\" type=\"button\" data-copy-target=\"hero-sha256-mac-x64\">",
+      "                Копіювати SHA-256",
+      "              </button>",
+      "            </div>",
+      "            <code id=\"hero-sha256-mac-x64\" class=\"hash-box__code\">{{intel_sha}}</code>",
+      "          </div>",
+      "",
+      "          <div class=\"release-card__links\">",
+      "            <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/{{win_file}}.sha256\">Файл .sha256</a>",
+      "            <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/build-manifest.json\">build-manifest.json</a>",
+      "            <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/first-install.json\">first-install.json</a>",
+      "            <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/first-install.json.sig\">Підпис маніфесту .sig</a>",
+      "            <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{arm_tag}}/{{arm_file}}.sha256\">.sha256 · mac-arm64</a>",
+      "            <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{intel_tag}}/{{intel_file}}.sha256\">.sha256 · mac-x64</a>",
+      "            <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases\">Усі випуски</a>",
+      "          </div>",
+      "        </aside>"
+    ],
+    "windows-verification": [
+      "          <div class=\"panel-card panel-card--highlight\">",
+      "            <h3 class=\"panel-card__title\">1. Завантаження та звірка контрольної суми SHA-256</h3>",
+      "            <ul class=\"checklist\">",
+      "              <li>",
+      "                <strong>Завантажте інсталятор FirstInstall:</strong><br>",
+      "                <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/{{win_file}}\">",
+      "                  {{win_file}}",
+      "                </a> ({{win_mib}} МіБ) і файл контрольної суми",
+      "                <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{win_tag}}/{{win_file}}.sha256\">",
+      "                  .sha256",
+      "                </a>.",
+      "              </li>",
+      "              <li>",
+      "                <strong>Перевірте SHA-256 у PowerShell</strong> перед запуском (хеш підтверджує точний побайтовий збіг завантаженого файлу з еталонним значенням випуску):",
+      "              </li>",
+      "            </ul>",
+      "",
+      "            <div class=\"cmd-block\">",
+      "              <div class=\"cmd-block__top\">",
+      "                <span>Windows PowerShell — звірка SHA-256</span>",
+      "                <button class=\"copy-btn\" type=\"button\" data-copy-target=\"ps-verify-cmd\">",
+      "                  Копіювати команду",
+      "                </button>",
+      "              </div>",
+      "              <pre id=\"ps-verify-cmd\">Get-FileHash .\\{{win_file}} -Algorithm SHA256</pre>",
+      "            </div>",
+      "",
+      "            <ul class=\"checklist\" style=\"margin-bottom: 0;\">",
+      "              <li>Коли Golden Breeze завантажить оновлення для Windows, натисніть «Оновити», щоб його встановити.</li>",
+      "              <li>",
+      "                Еталонний SHA-256 для <code>{{win_tag}}</code>:<br>",
+      "                <code>{{win_sha}}</code>",
+      "              </li>",
+      "              <li>",
+      "                <strong>Попередження Windows SmartScreen під час першого запуску:</strong> файл <code>.exe</code> не підписаний платним сертифікатом видавця Windows Authenticode. Якщо SHA-256 збігається, підтвердьте запуск вручну: <em>«Докладніше» → «Виконати в будь-якому разі»</em> (детальніше — у <a href=\"#faq\">довідці нижче</a>).",
+      "              </li>",
+      "            </ul>",
+      "          </div>"
+    ],
+    "macos-verification": [
+      "          <div class=\"panel-card panel-card--highlight\">",
+      "            <h3 class=\"panel-card__title\">3. Завантажити для macOS і звірити SHA-256</h3>",
+      "            <p>Нотатки до випусків macOS — {{mac_links}}</p>",
+      "            <p><strong>Який у вас процесор:</strong> меню Apple → «Про цей Mac» — якщо вказано чип Apple (M1 і новіші), вам потрібен Apple Silicon, якщо вказано процесор Intel — Intel.</p>",
+      "            <p><strong>Мінімальна версія macOS:</strong> {{macos_requirement}} — перевірте її до завантаження <code>.dmg</code>. На старіших версіях macOS програма не запуститься.</p>",
+      "            <ul class=\"checklist\">",
+      "              <li>",
+      "                <strong>Apple Silicon (<code>mac-arm64</code>):</strong><br>",
+      "                <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{arm_tag}}/{{arm_file}}\">{{arm_file}} · {{macos_requirement}}</a> (<code>{{arm_bytes}}</code> байт / <code>{{arm_mib}} МіБ</code>) · <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{arm_tag}}/{{arm_file}}.sha256\">.sha256</a><br>",
+      "                SHA-256: <code>{{arm_sha}}</code>",
+      "              </li>",
+      "              <li>",
+      "                <strong>Intel (<code>mac-x64</code>):</strong><br>",
+      "                <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{intel_tag}}/{{intel_file}}\">{{intel_file}} · {{macos_requirement}}</a> (<code>{{intel_bytes}}</code> байт / <code>{{intel_mib}} МіБ</code>) · <a href=\"https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/{{intel_tag}}/{{intel_file}}.sha256\">.sha256</a><br>",
+      "                SHA-256: <code>{{intel_sha}}</code>",
+      "              </li>",
+      "            </ul>",
+      "            <p>Звірка <code>SHA-256</code> у Терміналі macOS перед відкриттям образу (підставте ім'я завантаженого файлу; значення має збігтися з наведеним вище):</p>",
+      "            <div class=\"cmd-block\">",
+      "              <div class=\"cmd-block__top\">",
+      "                <span>macOS Terminal — SHA-256</span>",
+      "                <button class=\"copy-btn\" type=\"button\" data-copy-target=\"mac-verify-cmd\">",
+      "                  Копіювати команду",
+      "                </button>",
+      "              </div>",
+      "              <pre id=\"mac-verify-cmd\">shasum -a 256 ~/Downloads/{{arm_file}}",
+      "shasum -a 256 ~/Downloads/{{intel_file}}</pre>",
+      "            </div>",
+      "          </div>"
+    ],
+    "faq-trading": [
+      "{{faq}}"
+    ],
+    "faq-checksum": [
+      "              1) <strong>SHA-256 інсталятора</strong> дозволяє перевірити, що завантажений файл <code>{{win_file}}</code> побайтово збігається з довіреним файлом, опублікованим в офіційному випуску.<br>"
+    ],
+    "footer-versions": [
+      "            {{release_summary}}"
+    ],
+    "footer-release-links": [
+      "{{release_items}}"
+    ]
+  }
+}

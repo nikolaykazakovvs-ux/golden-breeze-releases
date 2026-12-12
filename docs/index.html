@@ -22,10 +22,12 @@
     <div class="container access-banner__inner">
       <span class="access-banner__badge">
         <span class="access-banner__dot" aria-hidden="true"></span>
-        Мультиагентная торговая платформа · Windows x64 · macOS · Срез на 9 декабря 2026
+        <!-- showcase:release-banner -->
+        Мультиагентная торговая платформа · Windows x64 · macOS · Последняя публикация установщика · 11.12.2026
       </span>
       <span>
-        <strong>v0.27.0-alpha</strong> · Windows x64 · macOS · Pre-release, FirstInstall · <a href="#download">Скачать и проверить SHA-256</a>
+        <strong>v0.27.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)</strong> · FirstInstall · <a href="#download">Скачать и проверить SHA-256</a>
+        <!-- /showcase:release-banner -->
       </span>
     </div>
   </div>
@@ -82,14 +84,17 @@
           >EN</a>
         </div>
 
+        <!-- showcase:release-button -->
         <a
           class="btn btn--primary btn--sm header-release-btn"
           href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha"
-          aria-label="Golden Breeze v0.27.0-alpha · Windows x64 · macOS"
+          data-platform="win-x64"
+          aria-label="Golden Breeze v0.27.0-alpha · Windows x64"
         >
           <span class="header-release-btn__full">v0.27.0-alpha</span>
           <span class="header-release-btn__short" aria-hidden="true">v0.27-alpha</span>
         </a>
+        <!-- /showcase:release-button -->
 
         <button
           id="nav-toggle"
@@ -118,6 +123,7 @@
             ИИ-агенты анализируют рынок, исполняют сделки через MetaTrader 5 (MT5) и сопровождают позиции. В Студии вы выбираете стратегию, счёт и лимиты риска. В Пульте управляете торговыми сессиями и видите решения агентов.
           </p>
 
+          <!-- showcase:hero-downloads -->
           <div class="hero__actions">
             <a
               class="btn btn--primary"
@@ -138,6 +144,7 @@
               <span>Скачать для macOS (Intel)<small class="btn__note">macOS 14.0 (Sonoma) или новее</small></span>
             </a>
           </div>
+          <!-- /showcase:hero-downloads -->
         </div>
 
         <!-- Карточка актуального опубликованного релиза -->
@@ -155,80 +162,64 @@
           </p>
         </div>
 
+        <!-- showcase:features -->
         <div class="cards-grid">
-          <!-- Карточка 1 -->
           <article class="feature-card">
             <div class="feature-card__top">
               <div class="feature-card__header">
                 <h3 class="feature-card__title">Пульт управления</h3>
               </div>
-              <p class="feature-card__desc">
-                Следите за графиком MT5, позициями и решениями каждого агента. Управляйте торговыми сессиями из одного окна.
-              </p>
+              <p class="feature-card__desc">Следите за графиком MT5, позициями и решениями каждого агента. Управляйте торговыми сессиями из одного окна.</p>
             </div>
           </article>
 
-          <!-- Карточка 2 -->
           <article class="feature-card">
             <div class="feature-card__top">
               <div class="feature-card__header">
                 <h3 class="feature-card__title">Диалог и Библиотека знаний</h3>
               </div>
-              <p class="feature-card__desc">
-                Обсуждайте идеи с выбранной ИИ-моделью. Добавляйте материалы в библиотеку и поручайте сбор информации агенту-исследователю.
-              </p>
+              <p class="feature-card__desc">Обсуждайте идеи с выбранной ИИ-моделью. Добавляйте материалы в библиотеку и поручайте сбор информации агенту-исследователю.</p>
             </div>
           </article>
 
-          <!-- Карточка 3 -->
           <article class="feature-card">
             <div class="feature-card__top">
               <div class="feature-card__header">
                 <h3 class="feature-card__title">Счета MT5 и риск</h3>
               </div>
-              <p class="feature-card__desc">
-                Подключайте счета Demo и Real. Агенты на одном счёте используют общие лимиты риска.
-              </p>
+              <p class="feature-card__desc">Подключайте счета Demo и Real. Агенты на одном счёте используют общие лимиты риска.</p>
             </div>
           </article>
 
-          <!-- Карточка 4 -->
           <article class="feature-card">
             <div class="feature-card__top">
               <div class="feature-card__header">
                 <h3 class="feature-card__title">Агент-студия и стратегии</h3>
               </div>
-              <p class="feature-card__desc">
-                Выбирайте встроенную стратегию или создайте свою в Диалоге. В Replay можно просмотреть сигналы на сохранённой истории.
-              </p>
+              <p class="feature-card__desc">Выбирайте встроенную стратегию или создайте свою в Диалоге. В Replay можно просмотреть сигналы на сохранённой истории.</p>
             </div>
           </article>
 
-          <!-- Карточка 5 -->
           <article class="feature-card">
             <div class="feature-card__top">
               <div class="feature-card__header">
                 <h3 class="feature-card__title">Установка и обновления</h3>
               </div>
-              <p class="feature-card__desc">
-                FirstInstall включает среду для работы приложения. Последующие обновления загружаются из приложения.
-              </p>
+              <p class="feature-card__desc">FirstInstall включает среду для работы приложения. Последующие обновления загружаются из приложения.</p>
             </div>
           </article>
 
-          <!-- Карточка 6 -->
           <article class="feature-card">
             <div class="feature-card__top">
               <div class="feature-card__header">
                 <h3 class="feature-card__title">Портфель</h3>
                 <span class="badge badge--planned">Запланировано</span>
               </div>
-              <p class="feature-card__desc">
-                Запланированы распределение капитала и общий контроль портфельного риска.
-              </p>
+              <p class="feature-card__desc">Запланированы распределение капитала и общий контроль портфельного риска.</p>
             </div>
           </article>
         </div>
+        <!-- /showcase:features -->
       </div>
     </section>
 
@@ -761,141 +752,132 @@
             Возможности и планы
           </h2>
           <p class="section__subtitle">
-            Срез на 9 декабря 2026 · v0.26.1-alpha · Windows x64 · macOS
+            <!-- showcase:roadmap-date -->
+            Срез на 09.12.2026
+            <!-- /showcase:roadmap-date -->
           </p>
         </div>
 
         <!-- Кнопки фильтрации -->
+        <!-- showcase:roadmap-filters -->
         <div class="filter-bar">
           <div class="filter-buttons" role="group" aria-label="Фильтр направлений по статусу">
             <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">Все направления (16)</button>
-            <button class="filter-btn" type="button" data-filter="released" aria-pressed="false">Доступно (13)</button>
+            <button class="filter-btn" type="button" data-filter="released" aria-pressed="false">В выпуске (13)</button>
             <button class="filter-btn" type="button" data-filter="planned" aria-pressed="false">Запланировано (2)</button>
             <button class="filter-btn" type="button" data-filter="deferred" aria-pressed="false">Отложено (1)</button>
           </div>
           <span id="filter-count" class="filter-count" aria-live="polite">Показано направлений: 16 из 16</span>
         </div>
+        <!-- /showcase:roadmap-filters -->
 
         <!-- Список-матрица направлений -->
         <div class="matrix-list">
-          <!-- 1 -->
+          <!-- showcase:roadmap-matrix -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">Доступно</span>
+              <span class="badge badge--released">В выпуске</span>
               <h3 class="matrix-item__title">Установщик и обновления</h3>
             </div>
             <p class="matrix-item__text">FirstInstall включает среду приложения. Обновления загружаются в фоне, а манифест подписан Ed25519. Программа сохраняет резервную копию и может восстановить рабочую версию при сбое обновления.</p>
           </article>
 
-          <!-- 2 -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">Доступно</span>
+              <span class="badge badge--released">В выпуске</span>
               <h3 class="matrix-item__title">Диалоги и выбор модели</h3>
             </div>
             <p class="matrix-item__text">Ведите несколько диалогов, переключайте подключённую ИИ-модель и возвращайтесь к истории разговоров.</p>
           </article>
 
-          <!-- 3 -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">Доступно</span>
+              <span class="badge badge--released">В выпуске</span>
               <h3 class="matrix-item__title">Язык интерфейса</h3>
             </div>
             <p class="matrix-item__text">Интерфейс доступен на русском, украинском и английском.</p>
           </article>
 
-          <!-- 4 -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">Доступно</span>
+              <span class="badge badge--released">В выпуске</span>
               <h3 class="matrix-item__title">История сделок и время сервера</h3>
             </div>
             <p class="matrix-item__text">Просматривайте закрытые сделки. Пульт учитывает время торгового сервера и показывает состояние подключения.</p>
           </article>
 
-          <!-- 5 -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">Доступно</span>
+              <span class="badge badge--released">В выпуске</span>
               <h3 class="matrix-item__title">Торговля через MetaTrader 5</h3>
             </div>
             <p class="matrix-item__text">Подключайте счета Demo и Real, задавайте правила риска и управляйте торговлей из Пульта. Программа поддерживает правила FTMO. Для разового разбора рынка сделки не отправляются.</p>
           </article>
 
-          <!-- 6 -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">Доступно</span>
+              <span class="badge badge--released">В выпуске</span>
               <h3 class="matrix-item__title">Свои стратегии</h3>
             </div>
             <p class="matrix-item__text">Обсудите идею в Диалоге, создайте код и сохраните версию стратегии в каталоге Агент-студии. Авторскую стратегию нового формата можно выбрать после прохождения Replay.</p>
           </article>
 
-          <!-- 7 -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">Доступно</span>
+              <span class="badge badge--released">В выпуске</span>
               <h3 class="matrix-item__title">Библиотека знаний и исследователь</h3>
             </div>
             <p class="matrix-item__text">Прикрепляйте документы и изображения к диалогу, добавляйте материалы в библиотеку и поручайте агенту-исследователю работу с источниками.</p>
           </article>
 
-          <!-- 7a -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">Доступно</span>
+              <span class="badge badge--released">В выпуске</span>
               <h3 class="matrix-item__title">Каталог стратегий и Пульт</h3>
             </div>
             <p class="matrix-item__text">Выбирайте встроенные и авторские версии стратегий. В Пульте можно подключить счёт, подготовить запуск, остановить новые входы, снять допуск к ордерам или закрыть позиции.</p>
           </article>
 
-          <!-- 7b -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">Доступно</span>
+              <span class="badge badge--released">В выпуске</span>
               <h3 class="matrix-item__title">Рыночная история и Replay</h3>
             </div>
             <p class="matrix-item__text">Запускайте логику стратегии на сохранённых данных. Replay показывает сигналы. Исполнение сделок, прибыль и доходность в Replay не рассчитываются.</p>
           </article>
 
-          <!-- 7c -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">Доступно</span>
+              <span class="badge badge--released">В выпуске</span>
               <h3 class="matrix-item__title">О программе и отчёты для поддержки</h3>
             </div>
             <p class="matrix-item__text">В окне «О программе» доступны версия, журнал изменений и обновления. Обезличенный отчёт можно сохранить и приложить к обращению.</p>
           </article>
 
-          <!-- 7d -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">Доступно</span>
+              <span class="badge badge--released">В выпуске</span>
               <h3 class="matrix-item__title">Провайдеры ИИ и память решений</h3>
             </div>
             <p class="matrix-item__text">Выбирайте подключённую модель, включая локальную Ollama. Журнал Пульта хранит решения агента, ожидание сигнала, блокировки по риску и ошибки.</p>
           </article>
 
-          <!-- 7e -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">Доступно</span>
+              <span class="badge badge--released">В выпуске</span>
               <h3 class="matrix-item__title">Несколько агентов и общий риск</h3>
             </div>
             <p class="matrix-item__text">Агенты могут торговать параллельно. Агенты на одном счёте используют общий лимит риска. Для каждого счёта Golden Breeze запускает отдельный фоновый терминал MT5.</p>
           </article>
 
-          <!-- 7f -->
           <article class="matrix-item" data-status="released">
             <div class="matrix-item__head">
-              <span class="badge badge--released">Доступно</span>
+              <span class="badge badge--released">В выпуске</span>
               <h3 class="matrix-item__title">График MT5 и разбор решений</h3>
             </div>
             <p class="matrix-item__text">На графике видны уровни стратегии, сигналы, решения агента, исполнение брокером и параметры открытых позиций. Доступны символы из «Обзора рынка» терминала. В версии 0.23.0 можно менять таймфрейм от M1 до D1, добавлять индикаторы и управлять видимостью рисунка стратегии.</p>
           </article>
 
-          <!-- 8 -->
           <article class="matrix-item" data-status="planned">
             <div class="matrix-item__head">
               <span class="badge badge--planned">Запланировано</span>
@@ -904,7 +886,6 @@
             <p class="matrix-item__text">Запланированы подключение TradeLocker, новые интеграции для проп-компаний и варианты доступа. Тарифы и цены ещё не утверждены.</p>
           </article>
 
-          <!-- 9 -->
           <article class="matrix-item" data-status="planned">
             <div class="matrix-item__head">
               <span class="badge badge--planned">Запланировано</span>
@@ -913,7 +894,6 @@
             <p class="matrix-item__text">Запланированы координация агентов в портфеле, распределение капитала, лимиты просадки портфеля и сохранённые рабочие процессы.</p>
           </article>
 
-          <!-- 10 -->
           <article class="matrix-item" data-status="deferred">
             <div class="matrix-item__head">
               <span class="badge badge--deferred">Отложено</span>
@@ -921,6 +901,7 @@
             </div>
             <p class="matrix-item__text">Встроенный редактор стратегий, движок исторических прогонов, сертификат Windows Authenticode и отдельный домен отложены.</p>
           </article>
+          <!-- /showcase:roadmap-matrix -->
         </div>
         <p class="section__subtitle" style="margin-top: 24px;">
           <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/docs/roadmap.md">Карта возможностей и планы</a>
@@ -941,19 +922,19 @@
           </p>
         </div>
 
+        <!-- showcase:release-card -->
         <aside class="release-card" aria-labelledby="release-card-heading">
           <div class="release-card__header">
             <div>
               <p class="release-card__meta">Опубликованный выпуск · Канал stable</p>
-              <h2 id="release-card-heading" class="release-card__title">Golden Breeze · v0.27.0-alpha · Windows x64 · macOS</h2>
+              <h2 id="release-card-heading" class="release-card__title">Golden Breeze · v0.27.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)</h2>
             </div>
-            <span class="badge badge--released">Alpha</span>
+            <span class="badge badge--released">Альфа</span>
           </div>
 
+          <p><strong><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha">v0.27.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)</a></strong></p>
           <p><strong>Перед запуском агента после обновления.</strong> Когда вы нажимаете «Запустить», агент начинает торговлю через привязанный счёт, даже если он был сохранён в режиме «Мониторинг и анализ · без сделок» или «Исполнение выключено». Агент может отправлять ордера на этот счёт. После обновления агент остаётся остановленным до ручного запуска. Проверки счёта и лимиты риска продолжают действовать.</p>
-
           <p>В Пульте режимы «Широкий» и «Только график» дают графику больше места. В Студии карточка «Создать стратегию» открывает диалог выбранного агента с его инструментом и таймфреймом. Replay сохраняет привязанный счёт. Чтобы выбрать период по истории брокера, нажмите «Прочитать доступный диапазон брокера». Для обычных брокерских счетов доступен встроенный риск‑профиль «Стандартный счёт (5% в день / 10% всего)». Пульт и Настройки отдельно показывают состояние подключения MT5 и разрешение на торговлю. Если агент остановился сам, Пульт показывает время и причину остановки.</p>
-
           <p>Пульт обновляет список агентов автоматически. В журнале видны решения выбранного агента на его счёте, включая решения прежних версий конфигурации. Сводка показывает последнее решение рабочей конфигурации. Карточка риска и подробности используют один снимок с отметкой времени и показывают, если сведения устарели. После нажатия «Остановить» агент повторно проверяет позиции у брокера и завершает сопровождение, когда эта проверка подтверждает отсутствие позиций.</p>
 
           <div class="release-card__specs">
@@ -969,7 +950,7 @@
 
           <div class="hash-box">
             <div class="hash-box__header">
-              <span class="hash-box__label">SHA-256 файла GoldenBreeze-FirstInstall-0.27.0-alpha.exe</span>
+              <span class="hash-box__label">Windows x64 · v0.27.0-alpha · Опубликован 11.12.2026<br>SHA-256 файла GoldenBreeze-FirstInstall-0.27.0-alpha.exe</span>
               <button class="copy-btn" type="button" data-copy-target="hero-sha256">
                 Копировать SHA-256
               </button>
@@ -981,11 +962,9 @@
             Сверка SHA-256 подтверждает точное совпадение скачанных байтов с опубликованным файлом выпуска.
           </p>
 
-          <p class="release-card__meta">macOS · v0.27.0-alpha · 11.12.2026</p>
-
           <div class="hash-box">
             <div class="hash-box__header">
-              <span class="hash-box__label">SHA-256 файла GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg (587,1 МиБ (615 609 561 Б))</span>
+              <span class="hash-box__label">macOS (Apple Silicon) · v0.27.0-alpha · Опубликован 11.12.2026<br>SHA-256 файла GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg (587,1 МиБ (615 609 561 Б))</span>
               <button class="copy-btn" type="button" data-copy-target="hero-sha256-mac-arm64">
                 Копировать SHA-256
               </button>
@@ -995,7 +974,7 @@
 
           <div class="hash-box">
             <div class="hash-box__header">
-              <span class="hash-box__label">SHA-256 файла GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg (625,3 МиБ (655 646 701 Б))</span>
+              <span class="hash-box__label">macOS (Intel) · v0.27.0-alpha · Опубликован 11.12.2026<br>SHA-256 файла GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg (625,3 МиБ (655 646 701 Б))</span>
               <button class="copy-btn" type="button" data-copy-target="hero-sha256-mac-x64">
                 Копировать SHA-256
               </button>
@@ -1013,9 +992,11 @@
             <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases">Все выпуски</a>
           </div>
         </aside>
+        <!-- /showcase:release-card -->
 
         <div class="two-col-grid">
           <!-- Левая колонка: Загрузка и проверка -->
+          <!-- showcase:windows-verification -->
           <div class="panel-card panel-card--highlight">
             <h3 class="panel-card__title">1. Загрузка и сверка контрольной суммы SHA-256</h3>
             <ul class="checklist">
@@ -1054,6 +1035,7 @@
               </li>
             </ul>
           </div>
+          <!-- /showcase:windows-verification -->
 
           <!-- Правая колонка: Первый запуск и автообновления -->
           <div class="panel-card">
@@ -1080,9 +1062,10 @@
         </div>
 
         <div class="two-col-grid" id="download-macos">
+          <!-- showcase:macos-verification -->
           <div class="panel-card panel-card--highlight">
             <h3 class="panel-card__title">3. Скачать для macOS и сверить SHA-256</h3>
-            <p>Выпуск <strong><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha">Golden Breeze v0.27.0-alpha</a></strong> несёт пакеты macOS (канал <code>stable</code>, предварительный alpha-выпуск). Требуется macOS 14.0 (Sonoma) или новее; приложение называется <code>Golden Breeze.app</code>. На macOS терминал MT5 запускается из Golden Breeze и не перехватывает фокус. Если окно было сохранено свёрнутым, оно открывается в обычном виде.</p>
+            <p>Заметки к выпускам macOS — <a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha">v0.27.0-alpha · macOS (Apple Silicon), macOS (Intel)</a></p>
             <p><strong>Какой у вас процессор:</strong> меню Apple → «Об этом Mac» — если указан чип Apple (M1 и новее), вам нужен Apple Silicon, если указан процессор Intel — Intel.</p>
             <p><strong>Минимальная версия macOS:</strong> macOS 14.0 (Sonoma) или новее — проверьте её до загрузки <code>.dmg</code>. На более старых версиях macOS программа не запустится.</p>
             <ul class="checklist">
@@ -1109,6 +1092,7 @@
 shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg</pre>
             </div>
           </div>
+          <!-- /showcase:macos-verification -->
 
           <div class="panel-card">
             <h3 class="panel-card__title">Первый запуск на macOS</h3>
@@ -1208,18 +1192,22 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg</pr
         </div>
 
         <div class="details-list">
+          <!-- showcase:faq-trading -->
           <details class="details-item">
             <summary>Как распределяются роли между пользователем и ИИ-агентами в торговом процессе?</summary>
             <div class="details-item__body">
               В Студии вы выбираете подключённый счёт (Demo или Real), версию стратегии и лимиты риска. В Пульте вы запускаете и останавливаете сессию. Агент анализирует рынок и во время запущенной сессии может отправлять ордера и сопровождать позиции в пределах этих настроек. Решения агента видны в журнале Пульта.
             </div>
           </details>
+          <!-- /showcase:faq-trading -->
 
           <details class="details-item">
             <summary>Чем отличаются сверка SHA-256, подпись манифеста Ed25519 и сертификат Windows Authenticode?</summary>
             <div class="details-item__body">
               Эти три механизма решают разные задачи:<br>
+              <!-- showcase:faq-checksum -->
               1) <strong>SHA-256 установщика</strong> позволяет проверить, что скачанный файл <code>GoldenBreeze-FirstInstall-0.27.0-alpha.exe</code> побайтово совпадает с доверенным файлом, опубликованным в официальном выпуске.<br>
+              <!-- /showcase:faq-checksum -->
               2) <strong>Криптографическая подпись Ed25519</strong> (<code>first-install.json.sig</code>) и <strong>HTTPS (TLS)</strong> используются самой программой для проверки подлинности манифеста и пакетов при автоматическом обновлении с сервера обновлений.<br>
               3) <strong>Сертификат Windows Authenticode</strong> — платный сертификат издателя для исполняемых файлов <code>.exe</code>, который проверяет защитник Windows SmartScreen. Сам <code>.exe</code> сейчас не подписан сертификатом Authenticode (покупка отложена до выхода проекта на прибыль), поэтому при первой установке Windows запрашивает ручное подтверждение запуска.
             </div>
@@ -1249,7 +1237,9 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg</pr
             Самостоятельное приложение для Windows x64 и macOS (Apple Silicon и Intel): совместная работа специализированных ИИ-агентов в торговом процессе, анализ рынка, исполнение и сопровождение позиций, управление счетами и контроль риска, а также исследование и версионирование стратегий.
           </p>
           <p style="margin: 0; font-size: 0.82rem; color: var(--text-muted);">
-            <code>v0.27.0-alpha</code> · Windows x64 · macOS
+            <!-- showcase:footer-versions -->
+            v0.27.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)
+            <!-- /showcase:footer-versions -->
           </p>
         </div>
 
@@ -1267,7 +1257,9 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg</pr
         <div>
           <div class="site-footer__title">Выпуски и обратная связь</div>
           <ul class="site-footer__links">
-            <li><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha">Выпуск v0.27.0-alpha (Windows x64, macOS, FirstInstall)</a></li>
+            <!-- showcase:footer-release-links -->
+            <li><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha">v0.27.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)</a></li>
+            <!-- /showcase:footer-release-links -->
             <li><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases">Все выпуски (Releases)</a></li>
             <li><a href="https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/issues">Вопросы, баг-репорты и партнёрство (Issues)</a></li>
           </ul>
