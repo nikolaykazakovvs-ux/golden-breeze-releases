@@ -37,6 +37,7 @@ on:
       - showcase-update
       - showcase-release-updated
       - showcase-content-updated
+      - showcase-approved-v1
   schedule:
     - cron: '0 10 * * *'
       timezone: 'Europe/Kyiv'
@@ -91,6 +92,12 @@ jobs:
         run: |
           set -euo pipefail
           python -m pip install --disable-pip-version-check --no-input --only-binary=:all: cryptography==50.0.1
+
+      - name: Verify signed approved snapshot input
+        shell: bash
+        run: |
+          set -euo pipefail
+          python tools/showcase_input.py --repo-root .
 
       - name: Collect verified release metadata
         shell: bash
@@ -153,6 +160,12 @@ jobs:
         run: |
           set -euo pipefail
           python -m pip install --disable-pip-version-check --no-input --only-binary=:all: cryptography==50.0.1
+
+      - name: Reproduce signed approved snapshot input independently
+        shell: bash
+        run: |
+          set -euo pipefail
+          python tools/showcase_input.py --repo-root .
 
       - name: Reproduce release metadata independently
         shell: bash
@@ -227,6 +240,12 @@ jobs:
         run: |
           set -euo pipefail
           python -m pip install --disable-pip-version-check --no-input --only-binary=:all: cryptography==50.0.1
+
+      - name: Reproduce signed approved snapshot input on trusted main
+        shell: bash
+        run: |
+          set -euo pipefail
+          python tools/showcase_input.py --repo-root .
 
       - name: Reproduce release metadata on trusted main
         shell: bash
