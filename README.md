@@ -94,6 +94,7 @@ The Control Desk separates normal stopping, position management, and emergency s
 - **Agent Studio & strategy catalog:** built-in and custom versioned strategies with archiving, risk settings, prop-firm rules (FTMO), and **Replay** signal checks on saved history.
 - **Agent Chat & Knowledge Library:** works with any connected AI core, supports attachments (images, `PDF`, `DOCX`, tables, short videos), a built-in Knowledge Library with citations, live web search, and one-click Python strategy generation into the catalog.
 - **Interface & maintenance:** trilingual UI (`RU` · `UA` · `EN`), light and dark themes, background updates via **“Update”** with rollback on failure, and one-click anonymized diagnostic reports (`#GB-XXXXXX`) from the About window.
+- **Review a draft with ATLAS.** In a trading agent’s chat, ask ATLAS to edit the draft in Studio and check its signals on saved market data. The check leaves the active strategy in place.
 <!-- /showcase:features -->
 
 ## What's New in This Release
@@ -124,6 +125,7 @@ Full release history since `v0.16.0-alpha` is available in [CHANGELOG.md (EN)](C
 - **Saved agent workflows:** reusable multi-step routines for readiness checks, market analysis, and ongoing risk reviews.
 - **Access tiers & licensing:** designing access keys for future tiers (`Free` / `Pro` / `Tester`); pricing and terms are not finalized.
 - **Deferred for later:** a built-in Studio code editor, a deep historical backtest engine, and paid code-signing certificates.
+- **TradeLocker readiness checks (Planned).** For TradeLocker, we plan to check connectivity, the availability of account and market data, and which trading operations are permitted.
 <!-- /showcase:roadmap -->
 
 [Detailed Status & Roadmap →](docs/en/roadmap.md)
