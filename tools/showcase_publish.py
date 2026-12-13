@@ -35,6 +35,18 @@ import urllib.parse
 import urllib.request
 import zlib
 
+_TOOLS_DIR = pathlib.Path(__file__).resolve().parent
+if str(_TOOLS_DIR) not in sys.path:
+    sys.path.insert(0, str(_TOOLS_DIR))
+
+from showcase_input import (  # noqa: E402
+    APPROVED_REL_PATH,
+    EXPORT_KEY_REL_PATH,
+    ShowcaseInputError,
+    parse_export_public_key_bytes,
+    verify_approved_transition_bytes,
+)
+
 CANONICAL_OWNER = "nikolaykazakovvs-ux"
 CANONICAL_REPO_NAME = "golden-breeze-releases"
 CANONICAL_REPO = f"{CANONICAL_OWNER}/{CANONICAL_REPO_NAME}"
@@ -74,6 +86,7 @@ ALLOWED_SHOWCASE_PATHS: tuple[str, ...] = (
     "docs/en/index.html",
     "docs/en/first-start.md",
     "docs/en/roadmap.md",
+    "showcase/approved.json",
 )
 ALLOWED_SHOWCASE_SET: frozenset[str] = frozenset(ALLOWED_SHOWCASE_PATHS)
 
@@ -1288,6 +1301,36 @@ def verify_workspace(
             changed_blob_oids[rel_path] = new_oid
             updated_tree_entries[rel_path] = ("100644", new_oid)
 
+    export_key_entry = head_entries.get(EXPORT_KEY_REL_PATH)
+    trusted_pub_bytes: bytes | None = None
+    if export_key_entry is not None:
+        key_mode, key_oid = export_key_entry
+        if key_mode != "100644":
+            raise ShowcasePublishError(
+                "FORBIDDEN_FILE_MODE",
+                f"Export key '{EXPORT_KEY_REL_PATH}' must have mode 100644 in Git, got '{key_mode}'",
+            )
+        key_blob = _read_head_blobs_batch(
+            resolved_root, {EXPORT_KEY_REL_PATH: key_oid}
+        )[EXPORT_KEY_REL_PATH]
+        try:
+            trusted_pub_bytes = parse_export_public_key_bytes(key_blob)
+        except ShowcaseInputError as exc:
+            raise ShowcasePublishError(
+                f"APPROVED_{exc.code}", exc.detail
+            ) from None
+
+    try:
+        verify_approved_transition_bytes(
+            base_approved_bytes=head_blobs[APPROVED_REL_PATH],
+            candidate_approved_bytes=canonical_files[APPROVED_REL_PATH],
+            public_key_bytes=trusted_pub_bytes,
+        )
+    except ShowcaseInputError as exc:
+        raise ShowcasePublishError(
+            f"APPROVED_{exc.code}", exc.detail
+        ) from None
+
     if run_static_checks:
         run_showcase_static_checks(resolved_root)
         _assert_clean_allowed_worktree(resolved_root)
@@ -1887,6 +1930,31 @@ def _is_same_repo_pr(pr: Mapping[str, Any], full_repo: str) -> bool:
         and base_repo.get("full_name") == full_repo
         and base.get("ref") == CANONICAL_BASE_BRANCH
     )
+
+
+def _publication_pulls(client: GitHubAppClient, paths: tuple[str, ...]) -> list[dict[str, Any]]:
+    """Do not adopt or close an unrelated human release-notes PR.
+
+    Only a verified signed input may proceed alongside separate editorial work.
+    Keep competing generated branches and incomplete file lists fail-closed.
+    """
+    pulls = client.list_open_pulls()
+    if APPROVED_REL_PATH not in paths:
+        return pulls
+    relevant = []
+    for pr in pulls:
+        ref = (pr.get("head") or {}).get("ref", "")
+        if (_is_same_repo_pr(pr, client.full_repo)
+                and (pr.get("user") or {}).get("type") == "User"
+                and isinstance(ref, str) and ref.startswith("docs/showcase-notes-")):
+            files = client.list_pull_request_files(_pr_number(pr))
+            edited = {entry.get("filename") for entry in files}
+            if (len(files) < 100 and "showcase/releases.json" in edited
+                    and edited <= (ALLOWED_SHOWCASE_SET - {APPROVED_REL_PATH}) | {"showcase/releases.json"}
+                    and all(entry.get("status") == "modified" for entry in files)):
+                continue
+        relevant.append(pr)
+    return relevant
 
 
 def _find_open_showcase_prs(
@@ -2493,7 +2561,7 @@ def publish_showcase(
 
     # A newer main can have the same tree as the old base. Keep the old ref
     # intact and use a branch keyed by both the expected tree and the new base.
-    open_pulls = client.list_open_pulls()
+    open_pulls = _publication_pulls(client, verification.changed_paths)
     variants = _branch_options(verification.expected_tree_oid, verification.base_oid)
     # Reuse a signed candidate with this base, or an unused name. Leave
     # other people's branches and interrupted empty refs untouched.
@@ -2613,7 +2681,7 @@ def publish_showcase(
         )
 
     if existing_pr is None:
-        refreshed_pulls = client.list_open_pulls()
+        refreshed_pulls = _publication_pulls(client, verification.changed_paths)
         existing_pr, competing_prs = _find_open_showcase_prs(
             refreshed_pulls, full_repo=repo, target_branch=branch_name
         )
@@ -2643,7 +2711,7 @@ def publish_showcase(
         except (TransientTransportError, ApiStatusError) as exc:
             if isinstance(exc, ApiStatusError) and exc.status_code != 422:
                 raise
-            recovered_pulls = client.list_open_pulls()
+            recovered_pulls = _publication_pulls(client, verification.changed_paths)
             recovered_pr, competing_prs = _find_open_showcase_prs(
                 recovered_pulls, full_repo=repo, target_branch=branch_name
             )

@@ -24,6 +24,7 @@ import json
 import os
 import pathlib
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -75,6 +76,10 @@ def _create_isolated_fixture_repo(dest: pathlib.Path) -> tuple[str, str, dict[st
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,
         check=True,
+    )
+    shutil.copy2(
+        REPO_ROOT / "showcase" / "approved.json",
+        dest / "showcase" / "approved.json",
     )
     _git(dest, "add", "-A")
     _git(dest, "commit", "-q", "-m", "fixture base")
@@ -703,6 +708,22 @@ class TestWorkflowContract(unittest.TestCase):
             self.assertIn("permissions: {}", relay)
             self.assertNotIn("secrets.", relay)
         self.assertIn("repository_dispatch:", self.text)
+        self.assertIn("- showcase-approved-v1", self.text)
+        self.assertEqual(
+            self.text.count("python tools/showcase_input.py --repo-root ."),
+            3,
+        )
+        integrity = self.workflow_path.with_name(
+            "showcase-integrity.yml"
+        ).read_text(encoding="utf-8")
+        self.assertIn(
+            "python tools/showcase_input.py --repo-root . --verify-candidate ../candidate/showcase/approved.json",
+            integrity,
+        )
+        self.assertIn(
+            "git add --update -- README*.md CHANGELOG.md docs/ showcase/approved.json",
+            integrity,
+        )
         self.assertIn("workflow_dispatch:", self.text)
         self.assertIn("cron: '0 10 * * *'", self.text)
         self.assertIn("timezone: 'Europe/Kyiv'", self.text)
