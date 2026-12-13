@@ -598,7 +598,7 @@ class ShowcaseProjectionAndWorkflowTests(unittest.TestCase):
             _init_git_fixture(repo, export_pub_b64=self.pub_b64)
             facts_path = Path(td) / "facts.json"
 
-            # Baseline render with {} approved.json changes 0 files on v0.28.0-alpha facts.
+            # Use v0.28.0-alpha installer facts for the empty approval baseline.
             v28_facts = {
                 "platforms": {
                     "win-x64": {
@@ -625,6 +625,9 @@ class ShowcaseProjectionAndWorkflowTests(unittest.TestCase):
                 }
             }
             facts_path.write_text(json.dumps(v28_facts), encoding="utf-8")
+            # The fixture clears approved.json but inherits pages rendered with the live snapshot.
+            # Establish the empty projection first, then require a stable second render.
+            sr.render(repo, facts_path)
             self.assertEqual(sr.render(repo, facts_path), 0)
 
             baseline_changelog = (repo / "CHANGELOG.md").read_text(encoding="utf-8")
