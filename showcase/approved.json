@@ -1,0 +1,71 @@
+{
+  "signature": "POt3SOY7yZ8AzmpzB1rUOMzPw4V6gy4wKz6vFL2AR9Pdf+gr81cVG3V2xpWPw9EXmuimgFWrz3okTN/HqRv6CA==",
+  "snapshot": {
+    "items": [
+      {
+        "id": "atlas-drafts",
+        "status": "released",
+        "tag": "v0.28.0-alpha",
+        "text": {
+          "en": [
+            "Review a draft with ATLAS",
+            "In a trading agent’s chat, ask ATLAS to edit the draft in Studio and check its signals on saved market data. The check leaves the active strategy in place."
+          ],
+          "es": [
+            "Revisar un borrador con ATLAS",
+            "En el chat del agente de trading, pide a ATLAS que edite el borrador en Studio y compruebe las señales con datos históricos guardados. La estrategia activa se mantiene sin cambios."
+          ],
+          "pt-BR": [
+            "Revisar um rascunho com o ATLAS",
+            "No chat do agente de negociação, peça ao ATLAS que edite o rascunho no Studio e confira os sinais com dados históricos salvos. A estratégia ativa permanece inalterada."
+          ],
+          "ru": [
+            "Проверка черновика с ATLAS",
+            "В чате торгового агента попросите ATLAS изменить черновик в Студии и проверить его сигналы на сохранённых рыночных данных. Проверка сохраняет действующую стратегию без изменений."
+          ],
+          "uk": [
+            "Перевірка чернетки з ATLAS",
+            "У чаті торгового агента попросіть ATLAS відредагувати чернетку в Студії та перевірити її сигнали на збережених ринкових даних. Чинна стратегія під час перевірки залишається без змін."
+          ],
+          "zh-CN": [
+            "使用 ATLAS 验证草稿",
+            "在交易智能体的对话中，请 ATLAS 在工作室中编辑草稿，并用已保存的历史行情验证信号。验证过程会保留当前使用的策略。"
+          ]
+        }
+      },
+      {
+        "id": "tradelocker-connection",
+        "status": "planned",
+        "tag": null,
+        "text": {
+          "en": [
+            "TradeLocker readiness checks",
+            "For TradeLocker, we plan to check connectivity, the availability of account and market data, and which trading operations are permitted."
+          ],
+          "es": [
+            "Comprobaciones de conexión de TradeLocker",
+            "Para TradeLocker prevemos comprobar la conexión, la disponibilidad de los datos de la cuenta y las cotizaciones del mercado, y qué operaciones se permiten."
+          ],
+          "pt-BR": [
+            "Verificação da conexão com o TradeLocker",
+            "Para o TradeLocker, planejamos verificar a conexão, a disponibilidade dos dados da conta e das cotações de mercado e quais operações são permitidas."
+          ],
+          "ru": [
+            "Проверка подключения TradeLocker",
+            "Для TradeLocker планируем проверять связь с платформой, доступность данных счёта и рыночных котировок, а также разрешённые торговые операции."
+          ],
+          "uk": [
+            "Перевірка підключення TradeLocker",
+            "Для TradeLocker плануємо перевіряти зв’язок із платформою, доступність даних рахунку та ринкових котирувань, а також дозволені торгові операції."
+          ],
+          "zh-CN": [
+            "TradeLocker 连接检查",
+            "我们计划检查 TradeLocker 的连接状态、账户数据和市场报价是否可用，以及允许执行哪些交易操作。"
+          ]
+        }
+      }
+    ],
+    "revision": 1,
+    "schema": 1
+  }
+}

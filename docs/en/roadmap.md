@@ -20,6 +20,7 @@ FirstInstall packages on the `stable` channel — [v0.28.0-alpha · Windows x64,
 - **Strategies.** In Studio you can choose a built-in strategy or a version from your catalog. Chat can help write a Python strategy. Replay shows how signals behave on saved market data. Run Replay successfully to make your strategy available for selection in Studio if it uses the new format. Calculating historical trade performance requires a separate tool.
 - **Chat and research.** Chat works with a connected AI core, files, the knowledge library, and web search. Sources and platform data used are shown beneath responses. The trading agent running in the Control Desk makes execution decisions.
 - **App.** The interface is available in English, Ukrainian, and Russian. Updates download in the background. In the About window, you can see the version, install an update, or create an anonymized diagnostic report.
+- **Review a draft with ATLAS.** In a trading agent’s chat, ask ATLAS to edit the draft in Studio and check its signals on saved market data. The check leaves the active strategy in place.
 <!-- /showcase:available -->
 
 ## Planned
@@ -28,6 +29,7 @@ FirstInstall packages on the `stable` channel — [v0.28.0-alpha · Windows x64,
 - **Portfolio and capital management.** Coordinate agents across instruments and sessions, allocate capital, and limit portfolio drawdown.
 - **More platforms.** Add a dedicated TradeLocker connection and expand the catalog of trading platforms and prop firms.
 - **Saved workflows.** Repeat sequences of actions for agent setup, market research, and risk management.
+- **TradeLocker readiness checks.** For TradeLocker, we plan to check connectivity, the availability of account and market data, and which trading operations are permitted.
 <!-- /showcase:planned -->
 
 ## In design

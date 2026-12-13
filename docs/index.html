@@ -762,12 +762,12 @@
         <!-- showcase:roadmap-filters -->
         <div class="filter-bar">
           <div class="filter-buttons" role="group" aria-label="Фильтр направлений по статусу">
-            <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">Все направления (16)</button>
-            <button class="filter-btn" type="button" data-filter="released" aria-pressed="false">В выпуске (13)</button>
-            <button class="filter-btn" type="button" data-filter="planned" aria-pressed="false">Запланировано (2)</button>
+            <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">Все направления (18)</button>
+            <button class="filter-btn" type="button" data-filter="released" aria-pressed="false">В выпуске (14)</button>
+            <button class="filter-btn" type="button" data-filter="planned" aria-pressed="false">Запланировано (3)</button>
             <button class="filter-btn" type="button" data-filter="deferred" aria-pressed="false">Отложено (1)</button>
           </div>
-          <span id="filter-count" class="filter-count" aria-live="polite">Показано направлений: 16 из 16</span>
+          <span id="filter-count" class="filter-count" aria-live="polite">Показано направлений: 18 из 18</span>
         </div>
         <!-- /showcase:roadmap-filters -->
 
@@ -900,6 +900,22 @@
               <h3 class="matrix-item__title">Редактор, бэктесты, сертификат и домен</h3>
             </div>
             <p class="matrix-item__text">Встроенный редактор стратегий, движок исторических прогонов, сертификат Windows Authenticode и отдельный домен отложены.</p>
+          </article>
+
+          <article class="matrix-item" data-status="released">
+            <div class="matrix-item__head">
+              <span class="badge badge--released">В выпуске</span>
+              <h3 class="matrix-item__title">Проверка черновика с ATLAS</h3>
+            </div>
+            <p class="matrix-item__text">В чате торгового агента попросите ATLAS изменить черновик в Студии и проверить его сигналы на сохранённых рыночных данных. Проверка сохраняет действующую стратегию без изменений.</p>
+          </article>
+
+          <article class="matrix-item" data-status="planned">
+            <div class="matrix-item__head">
+              <span class="badge badge--planned">Запланировано</span>
+              <h3 class="matrix-item__title">Проверка подключения TradeLocker</h3>
+            </div>
+            <p class="matrix-item__text">Для TradeLocker планируем проверять связь с платформой, доступность данных счёта и рыночных котировок, а также разрешённые торговые операции.</p>
           </article>
           <!-- /showcase:roadmap-matrix -->
         </div>

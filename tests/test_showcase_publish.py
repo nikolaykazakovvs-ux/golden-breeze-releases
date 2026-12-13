@@ -24,6 +24,7 @@ import json
 import os
 import pathlib
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -37,6 +38,7 @@ if str(REPO_ROOT / "tools") not in sys.path:
     sys.path.insert(0, str(REPO_ROOT / "tools"))
 
 import showcase_publish as sp  # noqa: E402
+import showcase_input as si  # noqa: E402
 
 
 def _git(cwd: pathlib.Path, *args: str, input_bytes: bytes | None = None) -> bytes:
@@ -76,8 +78,16 @@ def _create_isolated_fixture_repo(dest: pathlib.Path) -> tuple[str, str, dict[st
         stderr=subprocess.PIPE,
         check=True,
     )
+    shutil.copy2(
+        REPO_ROOT / "showcase" / "approved.json",
+        dest / "showcase" / "approved.json",
+    )
     _git(dest, "add", "-A")
     _git(dest, "commit", "-q", "-m", "fixture base")
+    return _read_fixture_head(dest)
+
+
+def _read_fixture_head(dest: pathlib.Path) -> tuple[str, str, dict[str, tuple[str, str]], dict[str, bytes]]:
     base_oid = _git(dest, "rev-parse", "HEAD").decode("ascii").strip()
     tree_oid = _git(dest, "rev-parse", "HEAD^{tree}").decode("ascii").strip()
 
@@ -703,6 +713,22 @@ class TestWorkflowContract(unittest.TestCase):
             self.assertIn("permissions: {}", relay)
             self.assertNotIn("secrets.", relay)
         self.assertIn("repository_dispatch:", self.text)
+        self.assertIn("- showcase-approved-v1", self.text)
+        self.assertEqual(
+            self.text.count("python tools/showcase_input.py --repo-root ."),
+            3,
+        )
+        integrity = self.workflow_path.with_name(
+            "showcase-integrity.yml"
+        ).read_text(encoding="utf-8")
+        self.assertIn(
+            "python tools/showcase_input.py --repo-root . --verify-candidate ../candidate/showcase/approved.json",
+            integrity,
+        )
+        self.assertIn(
+            "git add --update -- README*.md CHANGELOG.md docs/ showcase/approved.json",
+            integrity,
+        )
         self.assertIn("workflow_dispatch:", self.text)
         self.assertIn("cron: '0 10 * * *'", self.text)
         self.assertIn("timezone: 'Europe/Kyiv'", self.text)
@@ -1082,6 +1108,64 @@ class TestPublishStateMachine(unittest.TestCase):
                 output.write(b"New release note.\n")
             result = self._publish(wc, state)
             self.assertEqual((old["state"], result.pr_number), ("closed", 102))
+
+    def test_editorial_pr_requires_a_verified_approved_snapshot(self):
+        from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
+
+        key = Ed25519PrivateKey.generate()
+        snapshot, _, _, payload = si.validate_snapshot_obj({
+            "schema": 1,
+            "revision": 1,
+            "items": [{
+                "id": "released-feature",
+                "status": "released",
+                "tag": "v0.29.0-alpha",
+                "text": {locale: ["Released feature", "Available on all platforms."]
+                         for locale in ("en", "uk", "ru", "es", "pt-BR", "zh-CN")},
+            }],
+        })
+        signature = base64.b64encode(key.sign(si.build_signed_message(payload))).decode("ascii")
+        signed = si.format_approved_envelope_bytes(snapshot, signature)
+        cases = (
+            ("empty snapshot", b"{}\n", (), "EXISTING_SHOWCASE_PR_OPEN"),
+            ("signed snapshot", signed, (), None),
+            ("signed snapshot, unsafe PR", signed, (si.APPROVED_REL_PATH,), "EXISTING_SHOWCASE_PR_OPEN"),
+        )
+        for name, approved, extra_paths, error in cases:
+            with self.subTest(name=name), tempfile.TemporaryDirectory(prefix="pub-editorial-") as td:
+                wc = pathlib.Path(td) / "wc"
+                _git(wc.parent, "clone", "-q", str(self.fixture_dir), str(wc))
+                (wc / si.EXPORT_KEY_REL_PATH).write_bytes(base64.b64encode(key.public_key().public_bytes_raw()) + b"\n")
+                (wc / si.APPROVED_REL_PATH).write_bytes(approved)
+                _git(wc, "add", si.EXPORT_KEY_REL_PATH, si.APPROVED_REL_PATH)
+                _git(wc, "commit", "-qm", "Persist approved snapshot", "--allow-empty")
+                base, tree, entries, blobs = _read_fixture_head(wc)
+                state = FakeGitHubAndPagesState(base_oid=base, base_tree_oid=tree, base_entries=entries,
+                                               base_showcase_blobs=blobs)
+                editorial_head = "1" * 40
+                state.tree_entries_by_commit[editorial_head] = dict(entries)
+                for path in ("showcase/releases.json", *extra_paths):
+                    state.tree_entries_by_commit[editorial_head][path] = ("100644", "2" * 40)
+                repo = {"full_name": sp.CANONICAL_REPO}
+                state.pulls[50] = {
+                    "number": 50, "state": "open", "merged": False, "user": {"type": "User"},
+                    "head": {"ref": "docs/showcase-notes-v029", "sha": editorial_head, "repo": repo},
+                    "base": {"ref": "main", "sha": base, "repo": repo},
+                }
+
+                # Only the rendered output changes when the final platform ships.
+                (wc / "README.md").write_bytes(blobs["README.md"] + b"\nReleased feature\n")
+                if error:
+                    with self.assertRaises(sp.ShowcasePublishError) as blocked:
+                        self._publish(wc, state)
+                    self.assertEqual(blocked.exception.code, error)
+                    self.assertEqual((state.create_pr_calls, state.merge_pr_calls), (0, 0))
+                else:
+                    result = self._publish(wc, state)
+                    self.assertEqual(result.status, "published_and_verified")
+                    self.assertEqual(result.changed_paths, ("README.md",))
+                    self.assertNotEqual(result.pr_number, 50)
+                self.assertEqual((state.pulls[50]["state"], state.close_pr_calls), ("open", []))
 
     def test_distinct_trees_sharing_prefix_never_compete_for_a_ref(self):
         prefix = "a" * 12

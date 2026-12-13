@@ -110,7 +110,7 @@ class ShowcaseRenderTest(unittest.TestCase):
 
     def test_split_tags_late_platform_rollback_and_idempotence(self):
         facts = deepcopy(FIXTURE)
-        tag = "v0.28.0-alpha"
+        tag = "v0.28.1-alpha"
         facts["platforms"]["win-x64"] = installer("win-x64", tag, 12, 410_011_111)
         initial = self.snapshots()
         self.render(facts)

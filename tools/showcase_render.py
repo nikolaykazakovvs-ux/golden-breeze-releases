@@ -10,6 +10,12 @@ from pathlib import Path
 import re
 import sys
 
+TOOLS_DIR = Path(__file__).resolve().parent
+if str(TOOLS_DIR) not in sys.path:
+    sys.path.insert(0, str(TOOLS_DIR))
+
+from showcase_input import ApprovedItem, load_approved_state
+
 
 RELEASES = "https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases"
 PLATFORMS = {"win-x64": "Windows x64", "mac-arm64": "macOS (Apple Silicon)",
@@ -193,6 +199,43 @@ def read_date(value):
     return date.fromisoformat(value)
 
 
+def semver_key(tag):
+    require(isinstance(tag, str) and TAG.fullmatch(tag), f"Invalid version tag: {tag}")
+    core, _, pre = tag[1:].partition("-")
+    major, minor, patch = (int(part) for part in core.split("."))
+    if not pre:
+        return (major, minor, patch, 1, ())
+    parts = tuple((0, int(tok)) if tok.isdigit() else (1, tok) for tok in pre.split("."))
+    return (major, minor, patch, 0, parts)
+
+
+def select_approved_items(items: tuple[ApprovedItem, ...], installers):
+    by_status: dict[str, list[ApprovedItem]] = {status: [] for status in STATUSES}
+    platform_keys = {platform: semver_key(installers[platform].tag) for platform in PLATFORMS}
+    for item in items:
+        if item.status == "released":
+            assert item.tag is not None
+            target = semver_key(item.tag)
+            if all(platform_keys[platform] >= target for platform in PLATFORMS):
+                by_status["released"].append(item)
+        else:
+            by_status[item.status].append(item)
+    return by_status
+
+
+def format_approved_bullet(title: str, desc: str, lang: str, status_label: str | None = None) -> str:
+    if lang == "zh-CN":
+        clean_title = title.rstrip("。！？：；.!?:;") or title
+        if status_label:
+            return f"**{clean_title}（{status_label}）：**{desc}"
+        return f"**{clean_title}：**{desc}"
+    if status_label:
+        clean_title = title.rstrip(".!?:;") or title
+        return f"**{clean_title} ({status_label}).** {desc}"
+    suffix = "" if title[-1] in ".!?:;" else "."
+    return f"**{title}{suffix}** {desc}"
+
+
 def inline_html(line):
     parts = re.split(r"(`[^`]+`|\*\*[^*]+\*\*|(?<!\*)\*[^*]+\*(?!\*))", line)
     result = [escape(parts[0])]
@@ -301,11 +344,36 @@ def fact_fields(installers, notes, project, lang, kind):
     return fields
 
 
-def project_fields(project, lang, kind):
+def project_fields(project, approved_by_status, lang, kind):
     if kind != "site":
         result = {}
+        raw_labels = project["labels"][lang]
         for name, form in COPY_SECTIONS[kind].items():
-            lines = project["copy"][kind][name][lang]
+            lines = list(project["copy"][kind][name][lang])
+            if kind == "readme" and name == "features":
+                lines.extend(
+                    format_approved_bullet(*item.text[lang], lang)
+                    for item in approved_by_status["released"]
+                )
+            elif kind == "readme" and name == "roadmap":
+                lines.extend(
+                    format_approved_bullet(*item.text[lang], lang, raw_labels["planned"])
+                    for item in approved_by_status["planned"]
+                )
+                lines.extend(
+                    format_approved_bullet(*item.text[lang], lang, raw_labels["deferred"])
+                    for item in approved_by_status["deferred"]
+                )
+            elif kind == "roadmap" and name == "available":
+                lines.extend(
+                    format_approved_bullet(*item.text[lang], lang)
+                    for item in approved_by_status["released"]
+                )
+            elif kind == "roadmap" and name in ("planned", "deferred"):
+                lines.extend(
+                    format_approved_bullet(*item.text[lang], lang)
+                    for item in approved_by_status[name]
+                )
             if form == "paragraphs":
                 body = "\n\n".join(lines)
             elif form == "bullets":
@@ -317,19 +385,36 @@ def project_fields(project, lang, kind):
         return result
 
     labels = {key: escape(value) for key, value in project["labels"][lang].items()}
-    matrix = project["matrix"]
-    result = {f"count_{status}": str(sum(row["status"] == status for row in matrix)) for status in STATUSES}
-    result["count_all"] = str(len(matrix))
+    base_matrix = project["matrix"]
+    approved_matrix = [
+        item for status in STATUSES for item in approved_by_status[status]
+    ]
+    counts = {
+        status: sum(row["status"] == status for row in base_matrix) + len(approved_by_status[status])
+        for status in STATUSES
+    }
+    result = {f"count_{status}": str(counts[status]) for status in STATUSES}
+    result["count_all"] = str(len(base_matrix) + len(approved_matrix))
     result.update({f"label_{key}": labels[key] for key in (*STATUSES, "all", "showing")})
-    result["matrix"] = "\n\n".join(
+    rendered_matrix = [
         f'''          <article class="matrix-item" data-status="{row['status']}">
             <div class="matrix-item__head">
               <span class="badge badge--{row['status']}">{labels[row['status']]}</span>
               <h3 class="matrix-item__title">{inline_html(row['text'][lang][0])}</h3>
             </div>
             <p class="matrix-item__text">{inline_html(row['text'][lang][1])}</p>
-          </article>''' for row in matrix
+          </article>''' for row in base_matrix
+    ]
+    rendered_matrix.extend(
+        f'''          <article class="matrix-item" data-status="{item.status}">
+            <div class="matrix-item__head">
+              <span class="badge badge--{item.status}">{labels[item.status]}</span>
+              <h3 class="matrix-item__title">{escape(item.text[lang][0])}</h3>
+            </div>
+            <p class="matrix-item__text">{escape(item.text[lang][1])}</p>
+          </article>''' for item in approved_matrix
     )
+    result["matrix"] = "\n\n".join(rendered_matrix)
     cards = []
     for row in project["cards"]:
         title, body = map(inline_html, row["text"][lang])
@@ -469,6 +554,8 @@ def render(root, facts_path):
     installers = read_installers(facts_path)
     project = read_project(root / "showcase/project.json")
     notes = read_notes(root / "showcase/releases.json")
+    approved_state = load_approved_state(root)
+    approved_by_status = select_approved_items(approved_state.items, installers)
     layout = read_json(root / "showcase/layout.json")
     require(isinstance(layout, dict) and layout.keys() == TARGETS.keys(), "layout.json: unexpected target set")
     updates = {}
@@ -481,7 +568,10 @@ def render(root, facts_path):
             rendered = render_changelog(source, installers, notes)
         else:
             lang, kind = TARGETS[filename]
-            fields = fact_fields(installers, notes, project, lang, kind) | project_fields(project, lang, kind)
+            fields = (
+                fact_fields(installers, notes, project, lang, kind)
+                | project_fields(project, approved_by_status, lang, kind)
+            )
             blocks = layout[filename]
             require(isinstance(blocks, dict) and all(isinstance(lines, list) and all(isinstance(line, str) for line in lines)
                     for lines in blocks.values()), f"{filename}: invalid layout blocks")
