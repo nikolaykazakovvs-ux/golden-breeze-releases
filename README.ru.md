@@ -15,23 +15,23 @@
 ## Скачать
 
 <!-- showcase:installers -->
-Установщики FirstInstall в канале `stable` — [v0.27.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha)
+Установщики FirstInstall в канале `stable` — [v0.28.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.0-alpha)
 
 | Платформа | Установщик | Размер | Дата выпуска |
 |---|---|---|---|
-| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.27.0-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha.exe) | 390,4 МиБ (409 386 264 байт) | 11.12.2026 |
-| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) или новее | [`GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg) | 587,1 МиБ (615 609 561 байт) | 11.12.2026 |
-| macOS — Intel, macOS 14.0 (Sonoma) или новее | [`GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg) | 625,3 МиБ (655 646 701 байт) | 11.12.2026 |
+| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.28.0-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.28.0-alpha/GoldenBreeze-FirstInstall-0.28.0-alpha.exe) | 390,5 МиБ (409 443 581 байт) | 13.12.2026 |
+| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) или новее | [`GoldenBreeze-FirstInstall-0.28.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.28.0-alpha/GoldenBreeze-FirstInstall-0.28.0-alpha-mac-arm64.dmg) | 587,3 МиБ (615 843 912 байт) | 13.12.2026 |
+| macOS — Intel, macOS 14.0 (Sonoma) или новее | [`GoldenBreeze-FirstInstall-0.28.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.28.0-alpha/GoldenBreeze-FirstInstall-0.28.0-alpha-mac-x64.dmg) | 625,3 МиБ (655 720 570 байт) | 13.12.2026 |
 
 ```text
-GoldenBreeze-FirstInstall-0.27.0-alpha.exe
-6e8d59728fbf554e0239055218db417576aa10dbc59c05506486277af8865cf0
+GoldenBreeze-FirstInstall-0.28.0-alpha.exe
+ec89a743c51e1673142056c2aa236badb90ce9541ccd646a42757bcd332d63a9
 
-GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg
-e9bfa2a1d7343e3ae744817b3f81a0778e15ab3cc9c0dbaa4f1df3f12109843a
+GoldenBreeze-FirstInstall-0.28.0-alpha-mac-arm64.dmg
+36c570c646668bd13282856446a60cf1b4c57f5c5dd19a428894444bb5f458c8
 
-GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg
-a3da159a1a50f60d0da4b56ba15c5a6a0c7f945fbba1d09bff9c8231ccc9ea70
+GoldenBreeze-FirstInstall-0.28.0-alpha-mac-x64.dmg
+e123e2b19255288106098fd855c040c01aced1aa7658ef0216eb8404bc3a1a84
 ```
 <!-- /showcase:installers -->
 
@@ -47,14 +47,14 @@ Windows (PowerShell):
 
 <!-- showcase:verification-commands -->
 ```powershell
-Get-FileHash .\GoldenBreeze-FirstInstall-0.27.0-alpha.exe -Algorithm SHA256
+Get-FileHash .\GoldenBreeze-FirstInstall-0.28.0-alpha.exe -Algorithm SHA256
 ```
 
 macOS (Терминал):
 
 ```bash
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.28.0-alpha-mac-arm64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.28.0-alpha-mac-x64.dmg
 ```
 <!-- /showcase:verification-commands -->
 
@@ -99,12 +99,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg
 ## Что нового в текущем выпуске
 
 <!-- showcase:release-notes -->
-**[v0.27.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha)**
-
-> **Перед запуском агента после обновления.** Когда вы нажимаете «Запустить», агент начинает торговлю через привязанный счёт, даже если он был сохранён в режиме «Мониторинг и анализ · без сделок» или «Исполнение выключено». Агент может отправлять ордера на этот счёт. После обновления агент остаётся остановленным до ручного запуска. Проверки счёта и лимиты риска продолжают действовать.
-
-- В Пульте режимы «Широкий» и «Только график» дают графику больше места. В Студии карточка «Создать стратегию» открывает диалог выбранного агента с его инструментом и таймфреймом. Replay сохраняет привязанный счёт. Чтобы выбрать период по истории брокера, нажмите «Прочитать доступный диапазон брокера». Для обычных брокерских счетов доступен встроенный риск‑профиль «Стандартный счёт (5% в день / 10% всего)». Пульт и Настройки отдельно показывают состояние подключения MT5 и разрешение на торговлю. Если агент остановился сам, Пульт показывает время и причину остановки.
-- Пульт обновляет список агентов автоматически. В журнале видны решения выбранного агента на его счёте, включая решения прежних версий конфигурации. Сводка показывает последнее решение рабочей конфигурации. Карточка риска и подробности используют один снимок с отметкой времени и показывают, если сведения устарели. После нажатия «Остановить» агент повторно проверяет позиции у брокера и завершает сопровождение, когда эта проверка подтверждает отсутствие позиций.
+[Заметки к выпуску · v0.28.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.0-alpha)
 <!-- /showcase:release-notes -->
 
 Полная история версий с `v0.16.0-alpha` — в [CHANGELOG.md (EN)](CHANGELOG.md) и на странице [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).

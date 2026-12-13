@@ -15,23 +15,23 @@ Set up agents and strategies for MetaTrader 5 accounts. In the Control Desk, you
 ## Download
 
 <!-- showcase:installers -->
-FirstInstall packages on the `stable` channel — [v0.27.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha)
+FirstInstall packages on the `stable` channel — [v0.28.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.0-alpha)
 
 | Platform | Installer | Size | Release date |
 |---|---|---|---|
-| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.27.0-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha.exe) | 390.4 MiB (409,386,264 bytes) | 2026-12-11 |
-| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) or later | [`GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg) | 587.1 MiB (615,609,561 bytes) | 2026-12-11 |
-| macOS — Intel, macOS 14.0 (Sonoma) or later | [`GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg) | 625.3 MiB (655,646,701 bytes) | 2026-12-11 |
+| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.28.0-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.28.0-alpha/GoldenBreeze-FirstInstall-0.28.0-alpha.exe) | 390.5 MiB (409,443,581 bytes) | 2026-12-13 |
+| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) or later | [`GoldenBreeze-FirstInstall-0.28.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.28.0-alpha/GoldenBreeze-FirstInstall-0.28.0-alpha-mac-arm64.dmg) | 587.3 MiB (615,843,912 bytes) | 2026-12-13 |
+| macOS — Intel, macOS 14.0 (Sonoma) or later | [`GoldenBreeze-FirstInstall-0.28.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.28.0-alpha/GoldenBreeze-FirstInstall-0.28.0-alpha-mac-x64.dmg) | 625.3 MiB (655,720,570 bytes) | 2026-12-13 |
 
 ```text
-GoldenBreeze-FirstInstall-0.27.0-alpha.exe
-6e8d59728fbf554e0239055218db417576aa10dbc59c05506486277af8865cf0
+GoldenBreeze-FirstInstall-0.28.0-alpha.exe
+ec89a743c51e1673142056c2aa236badb90ce9541ccd646a42757bcd332d63a9
 
-GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg
-e9bfa2a1d7343e3ae744817b3f81a0778e15ab3cc9c0dbaa4f1df3f12109843a
+GoldenBreeze-FirstInstall-0.28.0-alpha-mac-arm64.dmg
+36c570c646668bd13282856446a60cf1b4c57f5c5dd19a428894444bb5f458c8
 
-GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg
-a3da159a1a50f60d0da4b56ba15c5a6a0c7f945fbba1d09bff9c8231ccc9ea70
+GoldenBreeze-FirstInstall-0.28.0-alpha-mac-x64.dmg
+e123e2b19255288106098fd855c040c01aced1aa7658ef0216eb8404bc3a1a84
 ```
 <!-- /showcase:installers -->
 
@@ -47,14 +47,14 @@ Windows (PowerShell):
 
 <!-- showcase:verification-commands -->
 ```powershell
-Get-FileHash .\GoldenBreeze-FirstInstall-0.27.0-alpha.exe -Algorithm SHA256
+Get-FileHash .\GoldenBreeze-FirstInstall-0.28.0-alpha.exe -Algorithm SHA256
 ```
 
 macOS (Terminal):
 
 ```bash
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.28.0-alpha-mac-arm64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.28.0-alpha-mac-x64.dmg
 ```
 <!-- /showcase:verification-commands -->
 
@@ -99,12 +99,7 @@ The Control Desk separates normal stopping, position management, and emergency s
 ## What's New in This Release
 
 <!-- showcase:release-notes -->
-**[v0.27.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha)**
-
-> **Before starting an agent after updating.** When you click **Start**, the agent trades through its linked account, even if it was previously saved in **Monitoring and analysis · no orders** or **Execution off**. It can submit orders on that account. The agent remains stopped after updating until you start it manually. Account checks and risk limits still apply.
-
-- The Control Desk’s **Wide** and **Chart only** modes give the chart more room. Studio’s **Create a strategy** card opens the selected agent’s conversation with its instrument and timeframe. Replay keeps the linked account. Select **Read available broker range** to use a range based on the broker’s history. Regular broker accounts can use the built-in **Standard account (5% daily / 10% total)** risk profile. The Control Desk and Settings show the MT5 connection and trading permissions separately. When an agent stops on its own, the Control Desk shows when and why.
-- The Control Desk refreshes its agent list automatically. The history shows decisions from the selected agent on its account, including decisions made under older configurations. The summary shows the latest decision for the active configuration. The risk card and details display the same figures and timestamp, with a label when the data is stale. After you click **Stop**, the agent checks its positions with the broker again. Protection ends when that check confirms that no positions remain.
+[Release notes · v0.28.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.0-alpha)
 <!-- /showcase:release-notes -->
 
 Full release history since `v0.16.0-alpha` is available in [CHANGELOG.md (EN)](CHANGELOG.md) and on [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).

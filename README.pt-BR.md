@@ -15,23 +15,23 @@ Configure agentes e estratégias para contas do MetaTrader 5. No Painel de contr
 ## Download
 
 <!-- showcase:installers -->
-Pacotes FirstInstall no canal `stable` — [v0.27.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha)
+Pacotes FirstInstall no canal `stable` — [v0.28.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.0-alpha)
 
 | Plataforma | Instalador | Tamanho | Data de lançamento |
 |---|---|---|---|
-| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.27.0-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha.exe) | 390,4 MiB (409.386.264 bytes) | 11.12.2026 |
-| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) ou posterior | [`GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg) | 587,1 MiB (615.609.561 bytes) | 11.12.2026 |
-| macOS — Intel, macOS 14.0 (Sonoma) ou posterior | [`GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg) | 625,3 MiB (655.646.701 bytes) | 11.12.2026 |
+| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.28.0-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.28.0-alpha/GoldenBreeze-FirstInstall-0.28.0-alpha.exe) | 390,5 MiB (409.443.581 bytes) | 13.12.2026 |
+| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) ou posterior | [`GoldenBreeze-FirstInstall-0.28.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.28.0-alpha/GoldenBreeze-FirstInstall-0.28.0-alpha-mac-arm64.dmg) | 587,3 MiB (615.843.912 bytes) | 13.12.2026 |
+| macOS — Intel, macOS 14.0 (Sonoma) ou posterior | [`GoldenBreeze-FirstInstall-0.28.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.28.0-alpha/GoldenBreeze-FirstInstall-0.28.0-alpha-mac-x64.dmg) | 625,3 MiB (655.720.570 bytes) | 13.12.2026 |
 
 ```text
-GoldenBreeze-FirstInstall-0.27.0-alpha.exe
-6e8d59728fbf554e0239055218db417576aa10dbc59c05506486277af8865cf0
+GoldenBreeze-FirstInstall-0.28.0-alpha.exe
+ec89a743c51e1673142056c2aa236badb90ce9541ccd646a42757bcd332d63a9
 
-GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg
-e9bfa2a1d7343e3ae744817b3f81a0778e15ab3cc9c0dbaa4f1df3f12109843a
+GoldenBreeze-FirstInstall-0.28.0-alpha-mac-arm64.dmg
+36c570c646668bd13282856446a60cf1b4c57f5c5dd19a428894444bb5f458c8
 
-GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg
-a3da159a1a50f60d0da4b56ba15c5a6a0c7f945fbba1d09bff9c8231ccc9ea70
+GoldenBreeze-FirstInstall-0.28.0-alpha-mac-x64.dmg
+e123e2b19255288106098fd855c040c01aced1aa7658ef0216eb8404bc3a1a84
 ```
 <!-- /showcase:installers -->
 
@@ -47,14 +47,14 @@ Windows (PowerShell):
 
 <!-- showcase:verification-commands -->
 ```powershell
-Get-FileHash .\GoldenBreeze-FirstInstall-0.27.0-alpha.exe -Algorithm SHA256
+Get-FileHash .\GoldenBreeze-FirstInstall-0.28.0-alpha.exe -Algorithm SHA256
 ```
 
 macOS (Terminal):
 
 ```bash
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.28.0-alpha-mac-arm64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.28.0-alpha-mac-x64.dmg
 ```
 <!-- /showcase:verification-commands -->
 
@@ -99,12 +99,7 @@ O Painel de Controle separa a parada normal, a gestão de posições e o desliga
 ## Novidades desta versão
 
 <!-- showcase:release-notes -->
-**[v0.27.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha)**
-
-> **Antes de iniciar um agente após a atualização.** Ao clicar em **Start** (Iniciar), o agente opera pela conta vinculada, mesmo que tenha sido salvo em modo de monitoramento e análise ou com a execução desativada. Ele pode enviar ordens para essa conta. Após a atualização, o agente permanece parado até receber um comando manual de início. As verificações da conta e os limites de risco continuam valendo.
-
-- Os modos de tela larga e somente gráfico do Painel de Controle dão mais espaço ao gráfico. O cartão **Criar uma estratégia** do Agent Studio abre a conversa do agente selecionado com o instrumento e o período gráfico correspondentes. O Replay mantém a conta vinculada. Selecione **Read available broker range** (Consultar o intervalo disponível na corretora) para escolher um período com base no histórico da corretora. Contas comuns de corretora podem usar o perfil **Conta padrão (5% ao dia / 10% no total)**. O Painel de Controle e as Configurações mostram separadamente a conexão do MT5 e a permissão para operar. Quando um agente para por conta própria, o Painel de Controle mostra o horário e o motivo.
-- O Painel de Controle atualiza a lista de agentes automaticamente. O histórico mostra as decisões do agente selecionado na conta correspondente, inclusive as tomadas em configurações anteriores. O resumo mostra a última decisão da configuração ativa. O cartão de risco e os detalhes exibem os mesmos valores e horário, com um aviso quando os dados estão desatualizados. Ao clicar em **Stop** (Parar), o agente consulta novamente suas posições na corretora. A proteção termina quando essa consulta confirma que nenhuma posição permanece aberta.
+[Notas da versão · v0.28.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.0-alpha)
 <!-- /showcase:release-notes -->
 
 O histórico completo desde `v0.16.0-alpha` está em [CHANGELOG.md (EN)](CHANGELOG.md) e no [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).
