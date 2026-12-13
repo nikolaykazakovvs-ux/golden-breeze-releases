@@ -100,7 +100,16 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.28.0-alpha-mac-x64.dmg
 ## 当前版本更新
 
 <!-- showcase:release-notes -->
-[发行说明 · v0.28.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.0-alpha)
+**[v0.28.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.0-alpha)**
+
+- 在针对特定交易代理的对话中，主代理 ATLAS 现在可以读取其设置和诊断信息，在工作室中编辑草稿并使用历史数据进行检验。检验草稿不会改动正在运行的策略。
+- 在 Windows 上，用户现在可以直接在设置中安装 Claude Code、Codex、Antigravity 和 Kimi Code 并向服务商确认登录。启动时 Golden Breeze 会在后台获取 Antigravity 模型列表，保留用户已保存的选择，并在列表过期时提示更新。
+- 分析市场时，代理会从经过验证的交易资料库导入内容中向模型传入最多三条相关片段。本地日志会记录已传入片段的标识符，并在模型的说明依据中单独标出对这些片段的引用。
+- 每段对话都会各自保留未发送的输入内容，断线重试时会沿用原请求的标识符，同时聊天界面会显示回复进度、等待状态和取消操作。ATLAS 会区分上下文缩减与触及服务商限额后的请求停止，并在部分上下文未能装入请求时写入日志。
+- 在控制台中，刷新已连接账户时余额和净值不再消失，准备按钮也不会变回连接账户，断开账户后市场卡片尺寸不变且已展开的检查项保持打开。窗口宽度可缩小至 640 逻辑像素以占满 1280 像素工作区的一半，资料库中的长标题和链接会自动换行，菜单打开时搜索和按钮依然可用。
+- 数据库备份现已包含安装标识符，迁移到空白配置后资料库和对话仍可正常访问。系统会阻止将备份恢复到其他所有者的配置之上。
+- 若本地服务器在启动时异常退出，应用会自动重试启动一次，再次失败时仍提供手动启动入口和附带退出码的报告。空白日志不再覆盖上一次的服务器日志，请求日志会隐藏会话校验参数，报告则会隐藏 Windows 计算机名和用户名及其缩写路径。
+- 在 Windows 上，MT5 工作进程在启动自有终端前会检查进程组终止机制，并在断开连接及下次启动时清理已结束终端的过期记录，不会影响用户自有终端。在设置中，MT5 准备状态与账户状态会通过单次请求一并刷新，Claude 登录检查只执行一次即可获取状态和账户信息，窗口隐藏时后台轮询也会暂停。
 <!-- /showcase:release-notes -->
 
 自 `v0.16.0-alpha` 起的完整版本记录请见 [CHANGELOG.md（EN）](CHANGELOG.md) 与 [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases)。
