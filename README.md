@@ -99,7 +99,16 @@ The Control Desk separates normal stopping, position management, and emergency s
 ## What's New in This Release
 
 <!-- showcase:release-notes -->
-[Release notes · v0.28.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.0-alpha)
+**[v0.28.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.0-alpha)**
+
+- In a conversation about a specific trading agent, the lead agent ATLAS can now read its settings and diagnostics, edit its draft in Studio, and test that draft on historical data. Checking a draft leaves the active strategy unchanged.
+- On Windows, you can install Claude Code, Codex, Antigravity, and Kimi Code directly from Settings and confirm sign-in with the provider. On startup, Golden Breeze fetches Antigravity models in the background, keeps your saved selection, and prompts you to refresh the list if it becomes outdated.
+- During market analysis, the agent passes up to three relevant excerpts from verified trading library imports to the model. The local log records the IDs of the excerpts sent and separately highlights references to them in the model reasoning.
+- Each conversation keeps its own unsent text, reuses the original request ID when retrying after a connection drop, and shows response progress, waiting, and cancellation in chat. ATLAS distinguishes between context trimming and stopping at a provider limit, and logs when part of the context did not fit into the request.
+- On the Control Desk, refreshing a connected account no longer clears balance and equity or switches the Prepare button to Connect Account, while disconnecting keeps the Market card size and expanded Checks open. You can narrow the window down to 640 logical pixels to fit half of a 1280-pixel workspace, with long library titles and links wrapping cleanly and search and buttons remaining accessible even when the menu is open.
+- Database backups now include the installation ID so your library and conversations stay accessible after moving to an empty profile. Restoring a backup over another owner's profile is blocked.
+- If the local server crashes on startup, the app automatically retries launching it once, keeping manual launch and a report with the exit code available if it fails again. Empty logs no longer overwrite the previous server log, request logs hide session verification parameters, and reports mask Windows computer and user names including shortened paths.
+- On Windows, the MT5 worker checks group shutdown before starting its own terminal and clears stale records of exited terminals on disconnect and next launch without affecting user terminals. In Settings, MT5 preparation and account status refresh in a single request, Claude sign-in checks once for both status and account details, and background polling pauses while the window is hidden.
 <!-- /showcase:release-notes -->
 
 Full release history since `v0.16.0-alpha` is available in [CHANGELOG.md (EN)](CHANGELOG.md) and on [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).

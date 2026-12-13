@@ -99,7 +99,16 @@ O Painel de Controle separa a parada normal, a gestão de posições e o desliga
 ## Novidades desta versão
 
 <!-- showcase:release-notes -->
-[Notas da versão · v0.28.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.0-alpha)
+**[v0.28.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.0-alpha)**
+
+- Em uma conversa sobre um agente de trading específico, o agente principal ATLAS agora pode ler suas configurações e diagnósticos, editar o rascunho no Studio e testá-lo em dados históricos. A verificação do rascunho não altera a estratégia ativa.
+- No Windows, agora é possível instalar Claude Code, Codex, Antigravity e Kimi Code diretamente pelas configurações e confirmar o login no provedor. Ao iniciar, o Golden Breeze obtém os modelos do Antigravity em segundo plano, mantém a escolha salva do usuário e sugere atualizar a lista se ela estiver desatualizada.
+- Ao analisar o mercado, o agente envia ao modelo até três trechos relevantes de importações verificadas da biblioteca de trading. O registro local grava os identificadores dos trechos enviados e destaca separadamente as referências a eles na justificativa do modelo.
+- Cada conversa preserva seu próprio texto não enviado, reutiliza o identificador da solicitação original ao tentar novamente após uma queda de conexão e exibe no chat o andamento da resposta, a espera e o cancelamento. O ATLAS diferencia o corte de contexto da interrupção ao atingir o limite do provedor e registra quando parte do contexto não coube na solicitação.
+- No Painel de Controle, atualizar uma conta conectada não faz mais o saldo e o patrimônio desaparecerem nem troca o botão Preparar por Conectar conta, e ao desconectar o cartão Mercado mantém o tamanho e as Verificações abertas permanecem expandidas. A janela pode ser reduzida até 640 pixels lógicos para ocupar metade de uma área de trabalho de 1280 pixels, com quebra de linha para títulos e links longos na biblioteca e busca e botões acessíveis mesmo com o menu aberto.
+- Os backups do banco de dados agora incluem o identificador da instalação para que a biblioteca e as conversas continuem disponíveis após a migração para um perfil vazio. A restauração sobre o perfil de outro proprietário é bloqueada.
+- Se o servidor local encerrar com erro ao iniciar, o aplicativo tenta iniciá-lo novamente uma vez e, em caso de nova falha, mantém disponíveis o início manual e um relatório com o código de saída. Um registro vazio não substitui mais o registro anterior do servidor, o registro de solicitações oculta o parâmetro de verificação de sessão e os relatórios ocultam nomes de computadores e usuários do Windows, incluindo caminhos abreviados.
+- No Windows, o processo de trabalho do MT5 verifica o encerramento em grupo antes de abrir seu próprio terminal e limpa registros antigos de terminais encerrados ao desconectar e na próxima inicialização sem afetar terminais do usuário. Nas configurações, a preparação do MT5 e o estado das contas são atualizados em uma única solicitação, a verificação de login do Claude roda uma só vez para o status e os dados da conta, e a consulta em segundo plano é pausada quando a janela está oculta.
 <!-- /showcase:release-notes -->
 
 O histórico completo desde `v0.16.0-alpha` está em [CHANGELOG.md (EN)](CHANGELOG.md) e no [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).
