@@ -15,23 +15,23 @@
 ## 下载
 
 <!-- showcase:installers -->
-`stable` 通道的 FirstInstall 安装包 — [v0.27.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha)
+`stable` 通道的 FirstInstall 安装包 — [v0.28.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.0-alpha)
 
 | 平台 | 安装包 | 大小 | 发布日 |
 |---|---|---|---|
-| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.27.0-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha.exe) | 390.4 MiB（409,386,264 字节） | 2026-12-11 |
-| macOS — Apple Silicon (M1+)，macOS 14.0（Sonoma）或更高版本 | [`GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg) | 587.1 MiB（615,609,561 字节） | 2026-12-11 |
-| macOS — Intel，macOS 14.0（Sonoma）或更高版本 | [`GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.27.0-alpha/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg) | 625.3 MiB（655,646,701 字节） | 2026-12-11 |
+| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.28.0-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.28.0-alpha/GoldenBreeze-FirstInstall-0.28.0-alpha.exe) | 390.5 MiB（409,443,581 字节） | 2026-12-13 |
+| macOS — Apple Silicon (M1+)，macOS 14.0（Sonoma）或更高版本 | [`GoldenBreeze-FirstInstall-0.28.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.28.0-alpha/GoldenBreeze-FirstInstall-0.28.0-alpha-mac-arm64.dmg) | 587.3 MiB（615,843,912 字节） | 2026-12-13 |
+| macOS — Intel，macOS 14.0（Sonoma）或更高版本 | [`GoldenBreeze-FirstInstall-0.28.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.28.0-alpha/GoldenBreeze-FirstInstall-0.28.0-alpha-mac-x64.dmg) | 625.3 MiB（655,720,570 字节） | 2026-12-13 |
 
 ```text
-GoldenBreeze-FirstInstall-0.27.0-alpha.exe
-6e8d59728fbf554e0239055218db417576aa10dbc59c05506486277af8865cf0
+GoldenBreeze-FirstInstall-0.28.0-alpha.exe
+ec89a743c51e1673142056c2aa236badb90ce9541ccd646a42757bcd332d63a9
 
-GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg
-e9bfa2a1d7343e3ae744817b3f81a0778e15ab3cc9c0dbaa4f1df3f12109843a
+GoldenBreeze-FirstInstall-0.28.0-alpha-mac-arm64.dmg
+36c570c646668bd13282856446a60cf1b4c57f5c5dd19a428894444bb5f458c8
 
-GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg
-a3da159a1a50f60d0da4b56ba15c5a6a0c7f945fbba1d09bff9c8231ccc9ea70
+GoldenBreeze-FirstInstall-0.28.0-alpha-mac-x64.dmg
+e123e2b19255288106098fd855c040c01aced1aa7658ef0216eb8404bc3a1a84
 ```
 <!-- /showcase:installers -->
 
@@ -47,14 +47,14 @@ Windows（PowerShell）：
 
 <!-- showcase:verification-commands -->
 ```powershell
-Get-FileHash .\GoldenBreeze-FirstInstall-0.27.0-alpha.exe -Algorithm SHA256
+Get-FileHash .\GoldenBreeze-FirstInstall-0.28.0-alpha.exe -Algorithm SHA256
 ```
 
 macOS（终端）：
 
 ```bash
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-arm64.dmg
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.28.0-alpha-mac-arm64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.28.0-alpha-mac-x64.dmg
 ```
 <!-- /showcase:verification-commands -->
 
@@ -99,12 +99,7 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.27.0-alpha-mac-x64.dmg
 ## 当前版本更新
 
 <!-- showcase:release-notes -->
-**[v0.27.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha)**
-
-> **更新后启动智能体之前。** 点击 **Start**（启动）后，智能体将通过绑定账户交易，即使之前保存的是监控分析模式或停用状态。智能体可以向该账户提交订单。更新后，智能体会保持停止，直到您手动启动。账户检查与风险限额仍然适用。
-
-- 控制台的宽屏和仅图表模式为图表留出更多空间。智能体工作室的**创建策略**卡片会打开所选智能体的对话，并填入交易品种和时间周期。Replay 保留绑定账户。点击 **Read available broker range**（读取经纪商可用区间），可根据经纪商的历史数据设置回放区间。普通经纪商账户可使用内置的**标准账户（每日 5%／总计 10%）**风险配置。控制台与设置页面分别显示 MT5 连接状态与交易权限。如果智能体自行停止，控制台会显示停止时间和原因。
-- 控制台会自动刷新智能体列表。决策历史按选定智能体及其账户显示，包含旧版配置下产生的决策。摘要显示当前配置的最新决策。风险卡片与详情显示相同的数值和时间，并标明过时的数据。点击 **Stop**（停止）后，智能体会再次向经纪商查询持仓，确认没有剩余持仓后才结束保护。
+[发行说明 · v0.28.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.0-alpha)
 <!-- /showcase:release-notes -->
 
 自 `v0.16.0-alpha` 起的完整版本记录请见 [CHANGELOG.md（EN）](CHANGELOG.md) 与 [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases)。

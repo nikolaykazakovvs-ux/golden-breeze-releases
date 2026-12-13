@@ -4,6 +4,14 @@ User-facing release history for published Golden Breeze releases since `v0.16.0-
 
 Full release packages and checksums are available on [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).
 
+## [v0.28.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.0-alpha) — 2026-12-13
+
+*Platforms: Windows x64, macOS (Apple Silicon), macOS (Intel).*
+
+<!-- showcase-release-details -->
+[Read the release notes](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.0-alpha).
+<!-- /showcase-release-details -->
+
 ## [v0.27.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha) — 2026-12-11
 
 *Platforms: Windows x64 and macOS (Apple Silicon, Intel).*
