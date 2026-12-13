@@ -1084,6 +1084,7 @@ class VerificationResult:
     changed_blob_oids: dict[str, str]
     changed_contents: dict[str, bytes]
     canonical_showcase_files: dict[str, bytes]
+    has_verified_approved_snapshot: bool
 
     def to_manifest_dict(self) -> dict[str, Any]:
         return {
@@ -1320,10 +1321,11 @@ def verify_workspace(
                 f"APPROVED_{exc.code}", exc.detail
             ) from None
 
+    approved_bytes = canonical_files[APPROVED_REL_PATH]
     try:
         verify_approved_transition_bytes(
             base_approved_bytes=head_blobs[APPROVED_REL_PATH],
-            candidate_approved_bytes=canonical_files[APPROVED_REL_PATH],
+            candidate_approved_bytes=approved_bytes,
             public_key_bytes=trusted_pub_bytes,
         )
     except ShowcaseInputError as exc:
@@ -1398,6 +1400,8 @@ def verify_workspace(
         changed_blob_oids=changed_blob_oids,
         changed_contents=changed_contents,
         canonical_showcase_files=canonical_files,
+        # Verification accepts the canonical empty store without a signature.
+        has_verified_approved_snapshot=approved_bytes.strip() != b"{}",
     )
 
 
@@ -1932,14 +1936,16 @@ def _is_same_repo_pr(pr: Mapping[str, Any], full_repo: str) -> bool:
     )
 
 
-def _publication_pulls(client: GitHubAppClient, paths: tuple[str, ...]) -> list[dict[str, Any]]:
+def _publication_pulls(
+    client: GitHubAppClient, verification: VerificationResult
+) -> list[dict[str, Any]]:
     """Do not adopt or close an unrelated human release-notes PR.
 
     Only a verified signed input may proceed alongside separate editorial work.
     Keep competing generated branches and incomplete file lists fail-closed.
     """
     pulls = client.list_open_pulls()
-    if APPROVED_REL_PATH not in paths:
+    if not verification.has_verified_approved_snapshot:
         return pulls
     relevant = []
     for pr in pulls:
@@ -2561,7 +2567,7 @@ def publish_showcase(
 
     # A newer main can have the same tree as the old base. Keep the old ref
     # intact and use a branch keyed by both the expected tree and the new base.
-    open_pulls = _publication_pulls(client, verification.changed_paths)
+    open_pulls = _publication_pulls(client, verification)
     variants = _branch_options(verification.expected_tree_oid, verification.base_oid)
     # Reuse a signed candidate with this base, or an unused name. Leave
     # other people's branches and interrupted empty refs untouched.
@@ -2681,7 +2687,7 @@ def publish_showcase(
         )
 
     if existing_pr is None:
-        refreshed_pulls = _publication_pulls(client, verification.changed_paths)
+        refreshed_pulls = _publication_pulls(client, verification)
         existing_pr, competing_prs = _find_open_showcase_prs(
             refreshed_pulls, full_repo=repo, target_branch=branch_name
         )
@@ -2711,7 +2717,7 @@ def publish_showcase(
         except (TransientTransportError, ApiStatusError) as exc:
             if isinstance(exc, ApiStatusError) and exc.status_code != 422:
                 raise
-            recovered_pulls = _publication_pulls(client, verification.changed_paths)
+            recovered_pulls = _publication_pulls(client, verification)
             recovered_pr, competing_prs = _find_open_showcase_prs(
                 recovered_pulls, full_repo=repo, target_branch=branch_name
             )
