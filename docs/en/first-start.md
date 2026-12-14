@@ -3,7 +3,7 @@
 **Language / Мова / Язык:** **English** · [Українська (docs/uk/first-start.md)](../uk/first-start.md) · [Русский (docs/first-start.md)](../first-start.md)
 
 <!-- showcase:release-overview -->
-FirstInstall packages on the `stable` channel — [v0.28.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.0-alpha)
+FirstInstall packages on the `stable` channel — [v0.28.0-alpha · Windows x64](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.0-alpha) · [v0.28.1-alpha · macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.1-alpha)
 <!-- /showcase:release-overview -->
 
 [Product website](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [Capabilities and roadmap](./roadmap.md) · [Changelog (EN)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/CHANGELOG.md)
@@ -32,25 +32,25 @@ Reference `SHA-256` value for `v0.28.0-alpha` (Windows):
 ### Install on macOS
 
 <!-- showcase:macos-releases -->
-Release notes — [v0.28.0-alpha · macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.0-alpha)
+Release notes — [v0.28.1-alpha · macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.1-alpha)
 <!-- /showcase:macos-releases -->
 
 <!-- showcase:macos-installers -->
 You need macOS 14.0 (Sonoma) or later. Open Apple menu → About This Mac. An Apple chip (M1 or later) means Apple Silicon. An Intel processor means Intel.
 
-- **Apple Silicon (`mac-arm64`):** macOS 14.0 (Sonoma) or later — [`GoldenBreeze-FirstInstall-0.28.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.28.0-alpha/GoldenBreeze-FirstInstall-0.28.0-alpha-mac-arm64.dmg) (`615,843,912` bytes / `587.3 MiB`)
-- **SHA-256 (`mac-arm64`):** `36c570c646668bd13282856446a60cf1b4c57f5c5dd19a428894444bb5f458c8`
-- **Checksum file:** [`GoldenBreeze-FirstInstall-0.28.0-alpha-mac-arm64.dmg.sha256`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.28.0-alpha/GoldenBreeze-FirstInstall-0.28.0-alpha-mac-arm64.dmg.sha256)
+- **Apple Silicon (`mac-arm64`):** macOS 14.0 (Sonoma) or later — [`GoldenBreeze-FirstInstall-0.28.1-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.28.1-alpha/GoldenBreeze-FirstInstall-0.28.1-alpha-mac-arm64.dmg) (`615,789,455` bytes / `587.3 MiB`)
+- **SHA-256 (`mac-arm64`):** `27b79082e6ef1c94338dddeb65eab60347035c7c2ef3afef331a0e5eab17fe75`
+- **Checksum file:** [`GoldenBreeze-FirstInstall-0.28.1-alpha-mac-arm64.dmg.sha256`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.28.1-alpha/GoldenBreeze-FirstInstall-0.28.1-alpha-mac-arm64.dmg.sha256)
 
-- **Intel (`mac-x64`):** macOS 14.0 (Sonoma) or later — [`GoldenBreeze-FirstInstall-0.28.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.28.0-alpha/GoldenBreeze-FirstInstall-0.28.0-alpha-mac-x64.dmg) (`655,720,570` bytes / `625.3 MiB`)
-- **SHA-256 (`mac-x64`):** `e123e2b19255288106098fd855c040c01aced1aa7658ef0216eb8404bc3a1a84`
-- **Checksum file:** [`GoldenBreeze-FirstInstall-0.28.0-alpha-mac-x64.dmg.sha256`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.28.0-alpha/GoldenBreeze-FirstInstall-0.28.0-alpha-mac-x64.dmg.sha256)
+- **Intel (`mac-x64`):** macOS 14.0 (Sonoma) or later — [`GoldenBreeze-FirstInstall-0.28.1-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.28.1-alpha/GoldenBreeze-FirstInstall-0.28.1-alpha-mac-x64.dmg) (`655,794,223` bytes / `625.4 MiB`)
+- **SHA-256 (`mac-x64`):** `a8f64d1f671cee1f01c301c288f71dac4f3baaac474019dca20ee3b39842a581`
+- **Checksum file:** [`GoldenBreeze-FirstInstall-0.28.1-alpha-mac-x64.dmg.sha256`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.28.1-alpha/GoldenBreeze-FirstInstall-0.28.1-alpha-mac-x64.dmg.sha256)
 
 Check the `SHA-256` in macOS Terminal before opening the image (use the name of the file you downloaded; the value must match the one above):
 
 ```bash
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.28.0-alpha-mac-arm64.dmg
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.28.0-alpha-mac-x64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.28.1-alpha-mac-arm64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.28.1-alpha-mac-x64.dmg
 ```
 <!-- /showcase:macos-installers -->
 
