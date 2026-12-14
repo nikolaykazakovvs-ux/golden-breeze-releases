@@ -15,23 +15,23 @@
 ## Скачать
 
 <!-- showcase:installers -->
-Установщики FirstInstall в канале `stable` — [v0.28.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.0-alpha)
+Установщики FirstInstall в канале `stable` — [v0.28.0-alpha · Windows x64](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.0-alpha) · [v0.28.1-alpha · macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.1-alpha)
 
 | Платформа | Установщик | Размер | Дата выпуска |
 |---|---|---|---|
 | Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.28.0-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.28.0-alpha/GoldenBreeze-FirstInstall-0.28.0-alpha.exe) | 390,5 МиБ (409 443 581 байт) | 13.12.2026 |
-| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) или новее | [`GoldenBreeze-FirstInstall-0.28.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.28.0-alpha/GoldenBreeze-FirstInstall-0.28.0-alpha-mac-arm64.dmg) | 587,3 МиБ (615 843 912 байт) | 13.12.2026 |
-| macOS — Intel, macOS 14.0 (Sonoma) или новее | [`GoldenBreeze-FirstInstall-0.28.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.28.0-alpha/GoldenBreeze-FirstInstall-0.28.0-alpha-mac-x64.dmg) | 625,3 МиБ (655 720 570 байт) | 13.12.2026 |
+| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) или новее | [`GoldenBreeze-FirstInstall-0.28.1-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.28.1-alpha/GoldenBreeze-FirstInstall-0.28.1-alpha-mac-arm64.dmg) | 587,3 МиБ (615 789 455 байт) | 14.12.2026 |
+| macOS — Intel, macOS 14.0 (Sonoma) или новее | [`GoldenBreeze-FirstInstall-0.28.1-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.28.1-alpha/GoldenBreeze-FirstInstall-0.28.1-alpha-mac-x64.dmg) | 625,4 МиБ (655 794 223 байт) | 14.12.2026 |
 
 ```text
 GoldenBreeze-FirstInstall-0.28.0-alpha.exe
 ec89a743c51e1673142056c2aa236badb90ce9541ccd646a42757bcd332d63a9
 
-GoldenBreeze-FirstInstall-0.28.0-alpha-mac-arm64.dmg
-36c570c646668bd13282856446a60cf1b4c57f5c5dd19a428894444bb5f458c8
+GoldenBreeze-FirstInstall-0.28.1-alpha-mac-arm64.dmg
+27b79082e6ef1c94338dddeb65eab60347035c7c2ef3afef331a0e5eab17fe75
 
-GoldenBreeze-FirstInstall-0.28.0-alpha-mac-x64.dmg
-e123e2b19255288106098fd855c040c01aced1aa7658ef0216eb8404bc3a1a84
+GoldenBreeze-FirstInstall-0.28.1-alpha-mac-x64.dmg
+a8f64d1f671cee1f01c301c288f71dac4f3baaac474019dca20ee3b39842a581
 ```
 <!-- /showcase:installers -->
 
@@ -53,8 +53,8 @@ Get-FileHash .\GoldenBreeze-FirstInstall-0.28.0-alpha.exe -Algorithm SHA256
 macOS (Терминал):
 
 ```bash
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.28.0-alpha-mac-arm64.dmg
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.28.0-alpha-mac-x64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.28.1-alpha-mac-arm64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.28.1-alpha-mac-x64.dmg
 ```
 <!-- /showcase:verification-commands -->
 
@@ -100,7 +100,9 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.28.0-alpha-mac-x64.dmg
 ## Что нового в текущем выпуске
 
 <!-- showcase:release-notes -->
-[Заметки к выпуску · v0.28.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.0-alpha)
+[Заметки к выпуску · v0.28.0-alpha · Windows x64](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.0-alpha)
+
+[Заметки к выпуску · v0.28.1-alpha · macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.1-alpha)
 <!-- /showcase:release-notes -->
 
 Полная история версий с `v0.16.0-alpha` — в [CHANGELOG.md (EN)](CHANGELOG.md) и на странице [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).

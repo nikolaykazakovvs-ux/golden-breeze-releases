@@ -7,7 +7,7 @@ Golden Breeze — платформа для трейдингу, де кільк�
 [Встановлення та перший запуск](./first-start.md) · [Історія змін (EN)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/CHANGELOG.md)
 
 <!-- showcase:release-overview -->
-Пакети FirstInstall у каналі `stable` — [v0.28.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.0-alpha)
+Пакети FirstInstall у каналі `stable` — [v0.28.0-alpha · Windows x64](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.0-alpha) · [v0.28.1-alpha · macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.1-alpha)
 
 ## Доступні можливості
 <!-- /showcase:release-overview -->
