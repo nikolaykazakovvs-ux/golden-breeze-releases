@@ -934,6 +934,7 @@ def _assert_clean_allowed_worktree(repo_root: pathlib.Path) -> None:
     raw = _run_readonly_cmd(
         [
             "git",
+            "--no-optional-locks",  # Do not refresh the index while checking a proposed tree.
             "status",
             "--porcelain=v1",
             "-z",

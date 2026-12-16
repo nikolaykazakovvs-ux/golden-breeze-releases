@@ -848,6 +848,12 @@ class TestWorkspaceVerification(unittest.TestCase):
             updated_lf = orig_changelog.replace(b"\r\n", b"\n") + b"\n<!-- verified-sync -->\n"
             (wc / "CHANGELOG.md").write_bytes(updated_lf.replace(b"\n", b"\r\n"))
 
+            # Force Git to recheck clean tracked content instead of trusting cached file metadata.
+            # Plain 'git status' may otherwise appear read-only depending on checkout timing.
+            readme = wc / "README.md"
+            stamp = readme.stat().st_mtime_ns - 10_000_000_000
+            os.utime(readme, ns=(stamp, stamp))
+            index_before = (wc / ".git" / "index").read_bytes()
             index_mtime_before = (wc / ".git" / "index").stat().st_mtime_ns
             delta_res = sp.verify_workspace(
                 wc, env={"GITHUB_REPOSITORY": sp.CANONICAL_REPO}
@@ -855,6 +861,7 @@ class TestWorkspaceVerification(unittest.TestCase):
             index_mtime_after = (wc / ".git" / "index").stat().st_mtime_ns
 
             self.assertEqual(index_mtime_before, index_mtime_after)
+            self.assertEqual(index_before, (wc / ".git" / "index").read_bytes())
             self.assertTrue(delta_res.has_delta)
             self.assertEqual(delta_res.changed_paths, ("CHANGELOG.md",))
             self.assertNotIn(b"\r\n", delta_res.changed_contents["CHANGELOG.md"])

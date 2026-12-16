@@ -200,6 +200,14 @@ class ShowcaseRenderTest(unittest.TestCase):
         path = "showcase/project.json"
         project = json.loads(self.read(path))
         project["matrix_as_of"] = "2026-12-10"
+        # Signed plans appear even if a different release is selected for the installers.
+        approved = json.loads(self.read("showcase/approved.json")).get("snapshot", {}).get("items", [])
+        planned = sum(row["status"] == "planned" for row in [*project["matrix"], *approved])
+        before = self.read("docs/en/index.html")
+        self.assertIn(f">Planned ({planned})</button>", before)
+        total = re.search(r">All tracks \([0-9]+\)</button>", before)
+        self.assertIsNotNone(total)
+        self.assertNotEqual(project["matrix"][0]["status"], "planned")
         project["matrix"][0]["status"] = "planned"
         replacement = {"en": "FirstInstall & updates", "ru": "FirstInstall и обновления",
                        "uk": "FirstInstall і оновлення"}
@@ -212,7 +220,8 @@ class ShowcaseRenderTest(unittest.TestCase):
         self.check_parity()
         landing = self.read("docs/en/index.html")
         self.assertIn("FirstInstall &amp; updates", landing)
-        self.assertIn(">Planned (3)</button>", landing)
+        self.assertIn(f">Planned ({planned + 1})</button>", landing)
+        self.assertIn(total.group(0), landing)
         self.assertIn("2026-12-10", landing)
         for path in READMES:
             self.assertRegex(self.read(path), r"(?m)^1\. .* SHA-256\.$")
