@@ -15,23 +15,23 @@ Set up agents and strategies for MetaTrader 5 accounts. In the Control Desk, you
 ## Download
 
 <!-- showcase:installers -->
-FirstInstall packages on the `stable` channel — [v0.28.2-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.2-alpha)
+FirstInstall packages on the `stable` channel — [v0.29.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.29.0-alpha)
 
 | Platform | Installer | Size | Release date |
 |---|---|---|---|
-| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.28.2-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.28.2-alpha/GoldenBreeze-FirstInstall-0.28.2-alpha.exe) | 390.5 MiB (409,476,118 bytes) | 2026-12-16 |
-| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) or later | [`GoldenBreeze-FirstInstall-0.28.2-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.28.2-alpha/GoldenBreeze-FirstInstall-0.28.2-alpha-mac-arm64.dmg) | 587.1 MiB (615,640,190 bytes) | 2026-12-16 |
-| macOS — Intel, macOS 14.0 (Sonoma) or later | [`GoldenBreeze-FirstInstall-0.28.2-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.28.2-alpha/GoldenBreeze-FirstInstall-0.28.2-alpha-mac-x64.dmg) | 625.4 MiB (655,818,277 bytes) | 2026-12-16 |
+| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.29.0-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.29.0-alpha/GoldenBreeze-FirstInstall-0.29.0-alpha.exe) | 390.5 MiB (409,482,903 bytes) | 2026-12-16 |
+| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) or later | [`GoldenBreeze-FirstInstall-0.29.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.29.0-alpha/GoldenBreeze-FirstInstall-0.29.0-alpha-mac-arm64.dmg) | 587.3 MiB (615,792,315 bytes) | 2026-12-16 |
+| macOS — Intel, macOS 14.0 (Sonoma) or later | [`GoldenBreeze-FirstInstall-0.29.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.29.0-alpha/GoldenBreeze-FirstInstall-0.29.0-alpha-mac-x64.dmg) | 625.4 MiB (655,810,658 bytes) | 2026-12-16 |
 
 ```text
-GoldenBreeze-FirstInstall-0.28.2-alpha.exe
-34926c9b4df918e24b9389fb9e5a314fbf1f8692b57586703da78fb311711b3c
+GoldenBreeze-FirstInstall-0.29.0-alpha.exe
+b8c9d45540d81d7f41e13677337c70a46dffd6705f7066226add60b03ea6d347
 
-GoldenBreeze-FirstInstall-0.28.2-alpha-mac-arm64.dmg
-da38502064378bb783684a7c823837b460e1c1c3f9758ffd3910274a513a07e2
+GoldenBreeze-FirstInstall-0.29.0-alpha-mac-arm64.dmg
+86c0ab0fdbe7119f962c837ace987eeda1630736e88f3442e67d63e5c4e6452f
 
-GoldenBreeze-FirstInstall-0.28.2-alpha-mac-x64.dmg
-593e61c97b7bee0051221fbbb0ed272a399e5513d4e553543a29283d7884bd15
+GoldenBreeze-FirstInstall-0.29.0-alpha-mac-x64.dmg
+4acd9f54fa30e1a096ce69da0c49789f7d615c882fea9f388152850bbac7637a
 ```
 <!-- /showcase:installers -->
 
@@ -47,14 +47,14 @@ Windows (PowerShell):
 
 <!-- showcase:verification-commands -->
 ```powershell
-Get-FileHash .\GoldenBreeze-FirstInstall-0.28.2-alpha.exe -Algorithm SHA256
+Get-FileHash .\GoldenBreeze-FirstInstall-0.29.0-alpha.exe -Algorithm SHA256
 ```
 
 macOS (Terminal):
 
 ```bash
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.28.2-alpha-mac-arm64.dmg
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.28.2-alpha-mac-x64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.29.0-alpha-mac-arm64.dmg
+shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.29.0-alpha-mac-x64.dmg
 ```
 <!-- /showcase:verification-commands -->
 
@@ -100,7 +100,7 @@ The Control Desk separates normal stopping, position management, and emergency s
 ## What's New in This Release
 
 <!-- showcase:release-notes -->
-[Release notes · v0.28.2-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.2-alpha)
+[Release notes · v0.29.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.29.0-alpha)
 <!-- /showcase:release-notes -->
 
 Full release history since `v0.16.0-alpha` is available in [CHANGELOG.md (EN)](CHANGELOG.md) and on [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).
