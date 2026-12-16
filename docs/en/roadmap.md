@@ -7,7 +7,7 @@ Golden Breeze is a trading platform where multiple AI agents can analyze markets
 [Installation and first start](./first-start.md) · [Changelog (EN)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/CHANGELOG.md)
 
 <!-- showcase:release-overview -->
-FirstInstall packages on the `stable` channel — [v0.28.2-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.2-alpha)
+FirstInstall packages on the `stable` channel — [v0.29.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.29.0-alpha)
 
 ## Available capabilities
 <!-- /showcase:release-overview -->
