@@ -15,17 +15,17 @@
 ## 下载
 
 <!-- showcase:installers -->
-`stable` 通道的 FirstInstall 安装包 — [v0.29.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.29.0-alpha)
+`stable` 通道的 FirstInstall 安装包 — [v0.29.1-alpha · Windows x64](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.29.1-alpha) · [v0.29.0-alpha · macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.29.0-alpha)
 
 | 平台 | 安装包 | 大小 | 发布日 |
 |---|---|---|---|
-| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.29.0-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.29.0-alpha/GoldenBreeze-FirstInstall-0.29.0-alpha.exe) | 390.5 MiB（409,482,903 字节） | 2026-12-16 |
+| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.29.1-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.29.1-alpha/GoldenBreeze-FirstInstall-0.29.1-alpha.exe) | 390.5 MiB（409,487,912 字节） | 2026-12-19 |
 | macOS — Apple Silicon (M1+)，macOS 14.0（Sonoma）或更高版本 | [`GoldenBreeze-FirstInstall-0.29.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.29.0-alpha/GoldenBreeze-FirstInstall-0.29.0-alpha-mac-arm64.dmg) | 587.3 MiB（615,792,315 字节） | 2026-12-16 |
 | macOS — Intel，macOS 14.0（Sonoma）或更高版本 | [`GoldenBreeze-FirstInstall-0.29.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.29.0-alpha/GoldenBreeze-FirstInstall-0.29.0-alpha-mac-x64.dmg) | 625.4 MiB（655,810,658 字节） | 2026-12-16 |
 
 ```text
-GoldenBreeze-FirstInstall-0.29.0-alpha.exe
-b8c9d45540d81d7f41e13677337c70a46dffd6705f7066226add60b03ea6d347
+GoldenBreeze-FirstInstall-0.29.1-alpha.exe
+abe2fb6d7a5c8c9b796cf4f38277504f9c21992643664503dc8d4bae8812e1b0
 
 GoldenBreeze-FirstInstall-0.29.0-alpha-mac-arm64.dmg
 86c0ab0fdbe7119f962c837ace987eeda1630736e88f3442e67d63e5c4e6452f
@@ -47,7 +47,7 @@ Windows（PowerShell）：
 
 <!-- showcase:verification-commands -->
 ```powershell
-Get-FileHash .\GoldenBreeze-FirstInstall-0.29.0-alpha.exe -Algorithm SHA256
+Get-FileHash .\GoldenBreeze-FirstInstall-0.29.1-alpha.exe -Algorithm SHA256
 ```
 
 macOS（终端）：
@@ -100,7 +100,9 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.29.0-alpha-mac-x64.dmg
 ## 当前版本更新
 
 <!-- showcase:release-notes -->
-[发行说明 · v0.29.0-alpha · Windows x64, macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.29.0-alpha)
+[发行说明 · v0.29.1-alpha · Windows x64](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.29.1-alpha)
+
+[发行说明 · v0.29.0-alpha · macOS (Apple Silicon), macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.29.0-alpha)
 <!-- /showcase:release-notes -->
 
 自 `v0.16.0-alpha` 起的完整版本记录请见 [CHANGELOG.md（EN）](CHANGELOG.md) 与 [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases)。
