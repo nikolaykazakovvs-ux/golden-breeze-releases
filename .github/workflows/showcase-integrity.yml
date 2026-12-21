@@ -27,15 +27,22 @@ jobs:
           path: candidate
           persist-credentials: false
 
-      - name: Check archive parity, links and script syntax
+      - name: Check locale parity and archived links
         run: |
-          python3 -I -B verifier/tools/check_bilingual.py candidate
           node --check candidate/docs/app.js
-
-      - name: Assert VPS-only public distribution contract
-        run: |
           if [ -f verifier/tools/check_vps_cutover.py ]; then
+            python3 -I -B verifier/tools/check_bilingual.py --vps-only candidate
             python3 -I -B verifier/tools/check_vps_cutover.py candidate
           else
-            echo "Cutover PR: validate the new contract in independent review; the base has no trusted cutover checker yet."
+            python3 -I -B verifier/tools/check_bilingual.py verifier
+            echo "First cutover: independently review candidate VPS links and locale checks before merge."
+          fi
+
+      - name: Verify any proposed approved snapshot with the trusted base
+        run: |
+          if ! cmp --silent verifier/showcase/approved.json candidate/showcase/approved.json; then
+            python3 -m venv "${RUNNER_TEMP}/showcase-verify"
+            "${RUNNER_TEMP}/showcase-verify/bin/python" -m pip install 'cryptography==50.0.1'
+            "${RUNNER_TEMP}/showcase-verify/bin/python" -I -B verifier/tools/showcase_input.py \
+              --repo-root verifier --verify-candidate candidate/showcase/approved.json
           fi

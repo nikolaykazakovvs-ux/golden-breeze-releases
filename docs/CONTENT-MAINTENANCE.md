@@ -20,3 +20,14 @@
 4. Проверку ссылок и локальной статики выполнять без скачивания установщиков и без запуска продуктовых сценариев. Архивные команды публикации не запускать; рабочая проверка PR не пишет в репозиторий и не развёртывает сайт.
 
 Однократное снятие прежнего сайта оформлено в [инструкции GitHub Pages](github-pages.md).
+
+### Evidence and approval for a VPS showcase change
+
+An independently reviewed change must start with the approved snapshot from
+the product repository. Verify its signature using the trusted public key from
+the base checkout and reject a changed payload at the same revision or a
+revision older than the already accepted snapshot. Review the projection against
+the snapshot and actual provenance for each architecture; check RU, UK, and EN,
+hashes/package URLs, and stale links before separately approving the VPS
+deployment. Do not commit credentials or private signing keys. A signed
+snapshot or a green repository check is not evidence that the VPS was updated.

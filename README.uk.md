@@ -10,59 +10,11 @@
 
 Налаштовуйте агентів і стратегії для рахунків MetaTrader 5. З Пульта можна запускати й зупиняти торгові сесії, бачити рішення агентів, позиції та стан рахунку.
 
-[Вебвітрина (UA)](https://golden-breeze.cognitorops.com/uk/) · [Web Showcase (EN)](https://golden-breeze.cognitorops.com/en/) · [Вебвітрина (RU)](https://golden-breeze.cognitorops.com/) · [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases) · [Історія змін (EN)](CHANGELOG.md) · [Перший запуск](docs/uk/first-start.md) · [Стан і розвиток](docs/uk/roadmap.md) · [Зворотний зв'язок і партнерство](#зворотний-звязок-і-партнерство)
+[Вебвітрина (UA)](https://golden-breeze.cognitorops.com/uk/) · [Web Showcase (EN)](https://golden-breeze.cognitorops.com/en/) · [Вебвітрина (RU)](https://golden-breeze.cognitorops.com/) · [Архів випусків GitHub](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases) · [Історія змін (EN)](CHANGELOG.md) · [Перший запуск](docs/uk/first-start.md) · [Стан і розвиток](docs/uk/roadmap.md) · [Зворотний зв'язок і партнерство](#зворотний-звязок-і-партнерство)
 
 ## Завантажити
 
-[Актуальні інсталятори на офіційній вітрині](https://golden-breeze.cognitorops.com/uk/#download). Версії та посилання нижче належать до архіву GitHub Releases, а не до актуального списку інсталяторів.
-
-<!-- showcase:installers -->
-Пакети FirstInstall у каналі `stable` — [v0.29.1-alpha · Windows x64](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.29.1-alpha) · [v0.30.0-alpha · macOS (Apple Silicon)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.30.0-alpha) · [v0.29.0-alpha · macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.29.0-alpha)
-
-| Платформа | Інсталятор | Розмір | Дата випуску |
-|---|---|---|---|
-| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.29.1-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.29.1-alpha/GoldenBreeze-FirstInstall-0.29.1-alpha.exe) | 390,5 МіБ (409 487 912 байтів) | 19.12.2026 |
-| macOS — Apple Silicon (M1+), macOS 14.0 (Sonoma) або новіша | [`GoldenBreeze-FirstInstall-0.30.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.30.0-alpha/GoldenBreeze-FirstInstall-0.30.0-alpha-mac-arm64.dmg) | 584,4 МіБ (612 831 923 байтів) | 20.12.2026 |
-| macOS — Intel, macOS 14.0 (Sonoma) або новіша | [`GoldenBreeze-FirstInstall-0.29.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.29.0-alpha/GoldenBreeze-FirstInstall-0.29.0-alpha-mac-x64.dmg) | 625,4 МіБ (655 810 658 байтів) | 16.12.2026 |
-
-```text
-GoldenBreeze-FirstInstall-0.29.1-alpha.exe
-abe2fb6d7a5c8c9b796cf4f38277504f9c21992643664503dc8d4bae8812e1b0
-
-GoldenBreeze-FirstInstall-0.30.0-alpha-mac-arm64.dmg
-1b58e21a044d19eb9519fb4299899aee0284bc64c36e172847e263787f2a9cb5
-
-GoldenBreeze-FirstInstall-0.29.0-alpha-mac-x64.dmg
-4acd9f54fa30e1a096ce69da0c49789f7d615c882fea9f388152850bbac7637a
-```
-<!-- /showcase:installers -->
-
-Не знаєте, який у вас Mac? Відкрийте меню Apple → «Про цей Mac»: чип Apple (M1 і новіше) — це Apple Silicon, процесор Intel — Intel. Архіви **Source code**, які автоматично створює GitHub, не є інсталятором програми.
-
-Після першого встановлення застосунок сам знаходить нові версії та оновлюється за кнопкою **«Оновити»** із перевіркою криптографічного підпису. Якщо програма на macOS не запропонувала оновлення, просто завантажте свіжий `.dmg` із таблиці вище.
-
-## Перевірка справжності
-
-Перед запуском звірте `SHA-256` завантаженого файлу з блоком контрольних сум під таблицею завантаження вище — він підтверджує побайтовий збіг з опублікованим пакетом.
-
-Windows (PowerShell):
-
-<!-- showcase:verification-commands -->
-```powershell
-Get-FileHash .\GoldenBreeze-FirstInstall-0.29.1-alpha.exe -Algorithm SHA256
-```
-
-macOS (Термінал):
-
-```bash
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.30.0-alpha-mac-arm64.dmg
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.29.0-alpha-mac-x64.dmg
-```
-<!-- /showcase:verification-commands -->
-
-**Windows:** інсталятор `.exe` не підписано платним сертифікатом Authenticode, тому Windows SmartScreen може показати попередження. Якщо `SHA-256` збігся, натисніть *«Докладніше» → «Усе одно виконати»*. У Windows 11 з активним *Smart App Control* непідписані файли блокуються системою.
-
-**macOS:** образ `.dmg` не має підпису коду, а застосунок підписано власним сертифікатом проєкту без Apple Developer ID та нотаризації Apple. Під час першого запуску закрийте попередження, відкрийте «Системні налаштування» → «Конфіденційність і безпека» та натисніть **«Усе одно відкрити»**.
+[Актуальні інсталятори на офіційній вітрині](https://golden-breeze.cognitorops.com/uk/#download)
 
 ## Швидкий старт
 
@@ -98,16 +50,6 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.29.0-alpha-mac-x64.dmg
 - **Інтерфейс та обслуговування:** перемикання мов (`RU` · `UA` · `EN`), світла й темна теми, фонове оновлення за кнопкою **«Оновити»** з відкатом у разі збою та надсилання знеособленого діагностичного звіту (`#GB-XXXXXX`) із вікна «Про програму».
 - **Перевірка чернетки з ATLAS.** У чаті торгового агента попросіть ATLAS відредагувати чернетку в Студії та перевірити її сигнали на збережених ринкових даних. Чинна стратегія під час перевірки залишається без змін.
 <!-- /showcase:features -->
-
-## Що нового в поточному випуску
-
-<!-- showcase:release-notes -->
-[Нотатки до випуску · v0.29.1-alpha · Windows x64](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.29.1-alpha)
-
-[Нотатки до випуску · v0.30.0-alpha · macOS (Apple Silicon)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.30.0-alpha)
-
-[Нотатки до випуску · v0.29.0-alpha · macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.29.0-alpha)
-<!-- /showcase:release-notes -->
 
 Повна історія версій із `v0.16.0-alpha` — у [CHANGELOG.md (EN)](CHANGELOG.md) та на сторінці [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).
 

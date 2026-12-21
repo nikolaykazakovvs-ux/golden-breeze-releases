@@ -30,12 +30,16 @@ def problems(root):
             errors.append(f"{rel}: link directly to official VPS download section")
         if OLD_SITE in content:
             errors.append(f"{rel}: obsolete Pages URL in live docs")
-        if not any(u.startswith(REPO + "/releases/download/") for u in urls):
-            errors.append(f"{rel}: historical installer links must remain")
+        if REPO + "/releases" not in urls:
+            errors.append(f"{rel}: link to historic GitHub Releases index")
+        if re.search(r"/releases/(?:download|tag|latest)\b|GoldenBreeze-FirstInstall-", content):
+            errors.append(f"{rel}: pinned or direct installer references in live docs")
     for rel, path in zip(("docs/first-start.md", "docs/uk/first-start.md", "docs/en/first-start.md"), WEB_PATHS):
         t = read(rel)
-        if PUBLIC_SITE + path not in t or OLD_SITE in t:
-            errors.append(f"{rel}: link to its canonical VPS locale")
+        if PUBLIC_SITE + path + "#download)" not in t or OLD_SITE in t:
+            errors.append(f"{rel}: link to its canonical VPS download section")
+        if re.search(r"/releases/(?:download|tag|latest)\b|GoldenBreeze-FirstInstall-", t):
+            errors.append(f"{rel}: pinned or direct installer references in live docs")
 
     for rel in ("docs/index.html", "docs/uk/index.html", "docs/en/index.html", "docs/styles.css",
                 "docs/app.js", "docs/sitemap.xml", "CHANGELOG.md", "showcase/approved.json"):

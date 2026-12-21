@@ -14,6 +14,7 @@ import sys
 import tempfile
 from typing import Any
 import unittest
+from legacy_showcase_fixture import restore_legacy_templates
 
 from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
 from cryptography.hazmat.primitives.serialization import (
@@ -162,6 +163,7 @@ def _init_git_fixture(dest: Path, *, export_pub_b64: str | None = None) -> None:
         stderr=subprocess.PIPE,
         check=True,
     )
+    restore_legacy_templates(REPO_ROOT, dest)
     for py_file in (REPO_ROOT / "tools").glob("*.py"):
         (dest / "tools" / py_file.name).write_bytes(
             py_file.read_bytes().replace(b"\r\n", b"\n")

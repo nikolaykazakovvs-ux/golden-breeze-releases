@@ -32,6 +32,7 @@ import threading
 from typing import Any
 import unittest
 import urllib.parse
+from legacy_showcase_fixture import restore_legacy_templates
 
 REPO_ROOT = pathlib.Path(__file__).resolve().parents[1]
 if str(REPO_ROOT / "tools") not in sys.path:
@@ -78,6 +79,7 @@ def _create_isolated_fixture_repo(dest: pathlib.Path) -> tuple[str, str, dict[st
         stderr=subprocess.PIPE,
         check=True,
     )
+    restore_legacy_templates(REPO_ROOT, dest)
     shutil.copy2(
         REPO_ROOT / "showcase" / "approved.json",
         dest / "showcase" / "approved.json",
