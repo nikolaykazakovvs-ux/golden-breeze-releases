@@ -10,57 +10,11 @@
 
 为 MetaTrader 5 账户配置智能体和策略。在控制台中，您可以启动或停止交易会话，查看智能体决策、持仓和账户状态。
 
-[网页展台（英文）](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [网页展台（乌克兰文）](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [网页展台（俄文）](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases) · [更新日志（EN）](CHANGELOG.md) · [快速上手指南（英文）](docs/en/first-start.md) · [状态与路线图（英文）](docs/en/roadmap.md) · [反馈与合作](#反馈与合作)
+[网页展台（英文）](https://golden-breeze.cognitorops.com/en/) · [网页展台（乌克兰文）](https://golden-breeze.cognitorops.com/uk/) · [网页展台（俄文）](https://golden-breeze.cognitorops.com/) · [GitHub 历史版本](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases) · [更新日志（EN）](CHANGELOG.md) · [快速上手指南（英文）](docs/en/first-start.md) · [状态与路线图（英文）](docs/en/roadmap.md) · [反馈与合作](#反馈与合作)
 
 ## 下载
 
-<!-- showcase:installers -->
-`stable` 通道的 FirstInstall 安装包 — [v0.29.1-alpha · Windows x64](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.29.1-alpha) · [v0.30.0-alpha · macOS (Apple Silicon)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.30.0-alpha) · [v0.29.0-alpha · macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.29.0-alpha)
-
-| 平台 | 安装包 | 大小 | 发布日 |
-|---|---|---|---|
-| Windows x64 (10 / 11) | [`GoldenBreeze-FirstInstall-0.29.1-alpha.exe`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.29.1-alpha/GoldenBreeze-FirstInstall-0.29.1-alpha.exe) | 390.5 MiB（409,487,912 字节） | 2026-12-19 |
-| macOS — Apple Silicon (M1+)，macOS 14.0（Sonoma）或更高版本 | [`GoldenBreeze-FirstInstall-0.30.0-alpha-mac-arm64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.30.0-alpha/GoldenBreeze-FirstInstall-0.30.0-alpha-mac-arm64.dmg) | 584.4 MiB（612,831,923 字节） | 2026-12-20 |
-| macOS — Intel，macOS 14.0（Sonoma）或更高版本 | [`GoldenBreeze-FirstInstall-0.29.0-alpha-mac-x64.dmg`](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/download/v0.29.0-alpha/GoldenBreeze-FirstInstall-0.29.0-alpha-mac-x64.dmg) | 625.4 MiB（655,810,658 字节） | 2026-12-16 |
-
-```text
-GoldenBreeze-FirstInstall-0.29.1-alpha.exe
-abe2fb6d7a5c8c9b796cf4f38277504f9c21992643664503dc8d4bae8812e1b0
-
-GoldenBreeze-FirstInstall-0.30.0-alpha-mac-arm64.dmg
-1b58e21a044d19eb9519fb4299899aee0284bc64c36e172847e263787f2a9cb5
-
-GoldenBreeze-FirstInstall-0.29.0-alpha-mac-x64.dmg
-4acd9f54fa30e1a096ce69da0c49789f7d615c882fea9f388152850bbac7637a
-```
-<!-- /showcase:installers -->
-
-不确定您的 Mac 类型？打开左上角 Apple 菜单 →“关于本机”：Apple 芯片（M1 及更新型号）选择 Apple Silicon，Intel 处理器选择 Intel。GitHub 自动生成的 **Source code** 压缩包不是程序安装包。
-
-首次安装后，程序会自动发现新版本，并可通过**“更新”**按钮在校验加密签名后完成更新。如果 macOS 上的程序未提示更新，请直接从上表下载最新的 `.dmg`。
-
-## 校验真实性
-
-运行安装包前，请将已下载文件的 `SHA-256` 与上方下载表下的校验和区块核对，以确认文件与已发布安装包逐字节一致。
-
-Windows（PowerShell）：
-
-<!-- showcase:verification-commands -->
-```powershell
-Get-FileHash .\GoldenBreeze-FirstInstall-0.29.1-alpha.exe -Algorithm SHA256
-```
-
-macOS（终端）：
-
-```bash
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.30.0-alpha-mac-arm64.dmg
-shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.29.0-alpha-mac-x64.dmg
-```
-<!-- /showcase:verification-commands -->
-
-**Windows：** `.exe` 安装包尚未使用付费 Authenticode 证书签名，因此 Windows SmartScreen 可能弹出提示。核对 `SHA-256` 一致后，点击*“更多信息” → “仍要运行”*。在启用 *Smart App Control* 的 Windows 11 上，系统会阻止未签名文件。
-
-**macOS：** `.dmg` 镜像本身不含代码签名，应用使用项目自有证书签名，尚无 Apple Developer ID 和 Apple 公证。首次打开时请关闭警告，进入“系统设置” → “隐私与安全性”，点击**“仍要打开”**。
+[官方下载（英文）](https://golden-breeze.cognitorops.com/en/#download)
 
 ## 快速上手
 
@@ -96,16 +50,6 @@ shasum -a 256 ~/Downloads/GoldenBreeze-FirstInstall-0.29.0-alpha-mac-x64.dmg
 - **界面与维护：** 三语界面（`RU` · `UA` · `EN`）、浅色与深色主题、通过**“更新”**按钮后台更新并在失败时回滚，以及在“关于”窗口一键发送匿名诊断报告（`#GB-XXXXXX`）。
 - **使用 ATLAS 验证草稿：**在交易智能体的对话中，请 ATLAS 在工作室中编辑草稿，并用已保存的历史行情验证信号。验证过程会保留当前使用的策略。
 <!-- /showcase:features -->
-
-## 当前版本更新
-
-<!-- showcase:release-notes -->
-[发行说明 · v0.29.1-alpha · Windows x64](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.29.1-alpha)
-
-[发行说明 · v0.30.0-alpha · macOS (Apple Silicon)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.30.0-alpha)
-
-[发行说明 · v0.29.0-alpha · macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.29.0-alpha)
-<!-- /showcase:release-notes -->
 
 自 `v0.16.0-alpha` 起的完整版本记录请见 [CHANGELOG.md（EN）](CHANGELOG.md) 与 [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases)。
 

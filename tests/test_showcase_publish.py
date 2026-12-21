@@ -1,7 +1,7 @@
 """Offline unit and loopback integration tests for showcase cloud delivery.
 
 Exercises:
-  - `.github/workflows/showcase.yml` static security invariants (SHA-pinned
+  - `archive/github-pages-automation/showcase.yml` static security invariants (SHA-pinned
     actions, triggers, Europe/Kyiv schedule, read-only GITHUB_TOKEN, single-repo
     scoped GitHub App token only on delta, zero payload/event script injection,
     zero artifact execution).
@@ -32,6 +32,7 @@ import threading
 from typing import Any
 import unittest
 import urllib.parse
+from legacy_showcase_fixture import restore_legacy_templates
 
 REPO_ROOT = pathlib.Path(__file__).resolve().parents[1]
 if str(REPO_ROOT / "tools") not in sys.path:
@@ -78,6 +79,7 @@ def _create_isolated_fixture_repo(dest: pathlib.Path) -> tuple[str, str, dict[st
         stderr=subprocess.PIPE,
         check=True,
     )
+    restore_legacy_templates(REPO_ROOT, dest)
     shutil.copy2(
         REPO_ROOT / "showcase" / "approved.json",
         dest / "showcase" / "approved.json",
@@ -680,11 +682,11 @@ class FakeClock:
 
 
 class TestWorkflowContract(unittest.TestCase):
-    """Audits `.github/workflows/showcase.yml` against security & trigger rules."""
+    """Audits `archive/github-pages-automation/showcase.yml` against security & trigger rules."""
 
     def setUp(self) -> None:
         self.workflow_path = (
-            REPO_ROOT / ".github" / "workflows" / "showcase.yml"
+            REPO_ROOT / "archive" / "github-pages-automation" / "showcase.yml"
         )
         self.text = self.workflow_path.read_text(encoding="utf-8")
 

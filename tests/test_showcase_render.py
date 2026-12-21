@@ -11,6 +11,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from legacy_showcase_fixture import restore_legacy_templates
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -52,6 +53,8 @@ class ShowcaseRenderTest(unittest.TestCase):
             shutil.copytree(ROOT / dirname, self.root / dirname)
         for fname in (*READMES, "CHANGELOG.md"):
             shutil.copyfile(ROOT / fname, self.root / fname)
+
+        restore_legacy_templates(ROOT, self.root)
 
         # A newly approved source may be one automated PR ahead of the output.
         self.render()

@@ -33,7 +33,8 @@ import unicodedata
 from urllib.parse import urlsplit, unquote
 
 SELF_TEST = "--self-test" in sys.argv[1:]
-_args = [a for a in sys.argv[1:] if a != "--self-test"]
+VPS_ONLY = "--vps-only" in sys.argv[1:]
+_args = [a for a in sys.argv[1:] if a not in {"--self-test", "--vps-only"}]
 ROOT = pathlib.Path(_args[0] if _args else ".").resolve()
 
 README_LANGS = [
@@ -542,7 +543,7 @@ for p, my_lang in README_LANGS:
                 errors.append(f"{p}: missing link to {target_p} ({lang_name})")
 
 # 3. Dynamic fact parity across all active READMEs
-if existing_readmes:
+if existing_readmes and not VPS_ONLY:
     ref_r = "README.md" if "README.md" in existing_readmes else existing_readmes[0]
     ref_t = text(ref_r)
     ref_tags = set(extract_release_tags(ref_t))
@@ -563,7 +564,7 @@ if existing_readmes:
             errors.append(f"Installer byte size mismatch between {r} ({r_bytes}) and {ref_r} ({ref_bytes})")
 
 # 3b. README vs showcase pages: same platforms, current version and SHA per platform
-if "README.md" in existing_readmes:
+if "README.md" in existing_readmes and not VPS_ONLY:
     for page in DOC_TRIPLETS[0]:
         if (ROOT / page).exists():
             errors.extend(readme_page_errors("README.md", text("README.md"), page, text(page)))
