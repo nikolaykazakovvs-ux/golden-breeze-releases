@@ -6,7 +6,7 @@
 FirstInstall packages on the `stable` channel — [v0.29.1-alpha · Windows x64](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.29.1-alpha) · [v0.30.0-alpha · macOS (Apple Silicon)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.30.0-alpha) · [v0.29.0-alpha · macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.29.0-alpha)
 <!-- /showcase:release-overview -->
 
-[Product website](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [Capabilities and roadmap](./roadmap.md) · [Changelog (EN)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/CHANGELOG.md)
+[Product website](https://golden-breeze.cognitorops.com/en/) · [Capabilities and roadmap](./roadmap.md) · [Changelog (EN)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/CHANGELOG.md)
 
 ## 1. Install on Windows
 

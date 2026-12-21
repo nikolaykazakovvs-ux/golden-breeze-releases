@@ -1,7 +1,7 @@
 """Offline unit and loopback integration tests for showcase cloud delivery.
 
 Exercises:
-  - `.github/workflows/showcase.yml` static security invariants (SHA-pinned
+  - `archive/github-pages-automation/showcase.yml` static security invariants (SHA-pinned
     actions, triggers, Europe/Kyiv schedule, read-only GITHUB_TOKEN, single-repo
     scoped GitHub App token only on delta, zero payload/event script injection,
     zero artifact execution).
@@ -680,11 +680,11 @@ class FakeClock:
 
 
 class TestWorkflowContract(unittest.TestCase):
-    """Audits `.github/workflows/showcase.yml` against security & trigger rules."""
+    """Audits `archive/github-pages-automation/showcase.yml` against security & trigger rules."""
 
     def setUp(self) -> None:
         self.workflow_path = (
-            REPO_ROOT / ".github" / "workflows" / "showcase.yml"
+            REPO_ROOT / "archive" / "github-pages-automation" / "showcase.yml"
         )
         self.text = self.workflow_path.read_text(encoding="utf-8")
 

@@ -10,9 +10,11 @@
 
 Настраивайте агентов и стратегии для счетов MetaTrader 5. В Пульте можно запускать и останавливать торговые сессии, видеть решения агентов, позиции и состояние счёта.
 
-[Веб-витрина (RU)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/) · [Вебвітрина (UA)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/uk/) · [Web Showcase (EN)](https://nikolaykazakovvs-ux.github.io/golden-breeze-releases/en/) · [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases) · [История изменений (EN)](CHANGELOG.md) · [Первый запуск](docs/first-start.md) · [Состояние и развитие](docs/roadmap.md) · [Обратная связь и партнёрство](#обратная-связь-и-партнёрство)
+[Веб-витрина (RU)](https://golden-breeze.cognitorops.com/) · [Вебвітрина (UA)](https://golden-breeze.cognitorops.com/uk/) · [Web Showcase (EN)](https://golden-breeze.cognitorops.com/en/) · [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases) · [История изменений (EN)](CHANGELOG.md) · [Первый запуск](docs/first-start.md) · [Состояние и развитие](docs/roadmap.md) · [Обратная связь и партнёрство](#обратная-связь-и-партнёрство)
 
 ## Скачать
+
+[Актуальные установщики на официальной витрине](https://golden-breeze.cognitorops.com/#download). Версии и ссылки ниже относятся к архиву GitHub Releases, а не к актуальному списку установщиков.
 
 <!-- showcase:installers -->
 Установщики FirstInstall в канале `stable` — [v0.29.1-alpha · Windows x64](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.29.1-alpha) · [v0.30.0-alpha · macOS (Apple Silicon)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.30.0-alpha) · [v0.29.0-alpha · macOS (Intel)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.29.0-alpha)
