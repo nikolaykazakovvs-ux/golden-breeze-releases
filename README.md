@@ -31,13 +31,14 @@ Set up agents and strategies for MetaTrader 5 accounts. In the Control Desk, you
 ## How to Stop
 
 <!-- showcase:stop-intro -->
-The Control Desk separates normal stopping, position management, and emergency shutdown:
+One press of **Stop** in the Control Desk stops every agent of the program, not only the selected one:
 <!-- /showcase:stop-intro -->
 
 <!-- showcase:stop -->
-- **“Stop”** halts new entries while keeping protection and `trailing-stop` active on open positions until the broker confirms zero open positions.
-- **Revoking order permission** and **closing positions** are separate explicit actions.
-- **Emergency Core Stop** takes two confirmations. Once the Control Desk confirms the core stopped, active position management, including trailing stops, ends. Open positions and existing broker-side stop-loss and take-profit orders remain in place.
+- New entries are refused at once, the agents' pending entry orders are cancelled at the broker, and the trading loops end. If the broker has not confirmed the cancellation, the Control Desk shows a warning.
+- **Position management ends too, including `trailing-stop`.** Open positions stay at the broker with the stop at its last level and the last take-profit. To close a position, use MetaTrader 5.
+- If the core does not answer within 30 seconds, the app ends its processes by force. Manual orders and orders of other programs are left alone.
+- This applies from version 0.30.0. In 0.29.0 and 0.29.1, including the current macOS Intel installer (0.29.0), **Stop** stops only the selected agent and keeps managing open positions; the core has a separate emergency stop.
 <!-- /showcase:stop -->
 
 ## What It Can Do

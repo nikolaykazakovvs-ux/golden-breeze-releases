@@ -31,13 +31,14 @@ Configure agentes e estratégias para contas do MetaTrader 5. No Painel de contr
 ## Como parar
 
 <!-- showcase:stop-intro -->
-O Painel de Controle separa a parada normal, a gestão de posições e o desligamento de emergência:
+Um único clique em **«Parar»** no Painel de Controle interrompe todos os agentes do programa, não apenas o selecionado:
 <!-- /showcase:stop-intro -->
 
 <!-- showcase:stop -->
-- **«Parar»** interrompe novas entradas, mas mantém a proteção e o `trailing-stop` nas posições abertas até a corretora confirmar zero posições abertas.
-- **Revogar permissão de ordens** e **fechar posições** são ações separadas e explícitas.
-- **Parada de emergência do núcleo** exige duas confirmações. Quando o Painel de Controle confirma a parada, o núcleo encerra o acompanhamento ativo das posições, incluindo o `trailing-stop`. As posições abertas e as ordens de stop-loss e take-profit já registradas na corretora permanecem.
+- Novas entradas são recusadas imediatamente, as ordens de entrada pendentes dos agentes são canceladas na corretora e os ciclos de negociação terminam. Se a corretora não confirmar o cancelamento, o Painel de Controle exibe um aviso.
+- **O gerenciamento de posições também termina, incluindo o `trailing-stop`.** As posições abertas permanecem na corretora com o stop no último nível e o último take-profit. Para fechar uma posição, use o MetaTrader 5.
+- Se o núcleo não responder em 30 segundos, o aplicativo encerra seus processos à força. Ordens manuais e de outros programas não são afetadas.
+- Funciona assim a partir da versão 0.30.0. Na 0.29.0 e na 0.29.1, incluindo o instalador atual para macOS Intel (0.29.0), **«Parar»** interrompe apenas o agente selecionado e mantém o gerenciamento das posições abertas; o núcleo tem uma parada de emergência separada.
 <!-- /showcase:stop -->
 
 ## O que ele faz

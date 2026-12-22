@@ -136,54 +136,60 @@
       },
       "stop-intro": {
         "en": [
-          "The Control Desk separates normal stopping, position management, and emergency shutdown:"
+          "One press of **Stop** in the Control Desk stops every agent of the program, not only the selected one:"
         ],
         "ru": [
-          "В Пульте разделены обычная остановка, управление позициями и аварийное выключение:"
+          "Одно нажатие **«Остановить»** в Пульте останавливает всех агентов программы, а не только выбранного:"
         ],
         "uk": [
-          "У Пульті розділено звичайну зупинку, керування позиціями та аварійне вимкнення:"
+          "Одне натискання **«Зупинити»** в Пульті зупиняє всіх агентів програми, а не лише вибраного:"
         ],
         "es": [
-          "El Panel de Control separa la parada normal, la gestión de posiciones y el apagado de emergencia:"
+          "Una sola pulsación de **«Detener»** en el Panel de Control detiene a todos los agentes del programa, no solo al seleccionado:"
         ],
         "pt-BR": [
-          "O Painel de Controle separa a parada normal, a gestão de posições e o desligamento de emergência:"
+          "Um único clique em **«Parar»** no Painel de Controle interrompe todos os agentes do programa, não apenas o selecionado:"
         ],
         "zh-CN": [
-          "控制台将常规停止、持仓管理与紧急停机清晰分开："
+          "在控制台按一次 **“停止”**，会停止程序中的所有智能体，而不仅是当前选中的智能体："
         ]
       },
       "stop": {
         "en": [
-          "**“Stop”** halts new entries while keeping protection and `trailing-stop` active on open positions until the broker confirms zero open positions.",
-          "**Revoking order permission** and **closing positions** are separate explicit actions.",
-          "**Emergency Core Stop** takes two confirmations. Once the Control Desk confirms the core stopped, active position management, including trailing stops, ends. Open positions and existing broker-side stop-loss and take-profit orders remain in place."
+          "New entries are refused at once, the agents' pending entry orders are cancelled at the broker, and the trading loops end. If the broker has not confirmed the cancellation, the Control Desk shows a warning.",
+          "**Position management ends too, including `trailing-stop`.** Open positions stay at the broker with the stop at its last level and the last take-profit. To close a position, use MetaTrader 5.",
+          "If the core does not answer within 30 seconds, the app ends its processes by force. Manual orders and orders of other programs are left alone.",
+          "This applies from version 0.30.0. In 0.29.0 and 0.29.1, including the current macOS Intel installer (0.29.0), **Stop** stops only the selected agent and keeps managing open positions; the core has a separate emergency stop."
         ],
         "ru": [
-          "**«Остановить»** прекращает поиск новых входов, но сохраняет защиту и подтягивание стопа (`trailing-stop`) для уже открытых позиций, пока брокер не подтвердит, что позиций нет.",
-          "**«Снять допуск к ордерам»** и **«Закрыть позиции»** выполняются как отдельные явные действия.",
-          "**Аварийная остановка ядра** требует двух подтверждений. Когда Пульт подтверждает остановку, ядро прекращает активное сопровождение, включая следящий стоп. Открытые позиции и уже выставленные у брокера стоп-лосс и тейк-профит сохраняются."
+          "Новые входы запрещаются сразу, отложенные входы агентов отменяются у брокера, торговые циклы завершаются. Если брокер не подтвердил отмену, Пульт покажет предупреждение.",
+          "**Сопровождение позиций тоже завершается, включая `trailing-stop`.** Открытые позиции остаются у брокера со стопом на последнем уровне и последним тейк-профитом. Закрыть позицию можно в MetaTrader 5.",
+          "Если ядро не ответит за 30 секунд, программа завершит его процессы принудительно. Ручные и чужие заявки не затрагиваются.",
+          "Так работает начиная с версии 0.30.0. В 0.29.0 и 0.29.1, включая текущий установщик для macOS Intel (0.29.0), **«Остановить»** останавливает только выбранного агента и сохраняет сопровождение открытых позиций, а для ядра есть отдельная аварийная остановка."
         ],
         "uk": [
-          "**«Зупинити»** припиняє пошук нових входів, але зберігає захист і підтягування стопу (`trailing-stop`) для вже відкритих позицій, доки брокер не підтвердить, що позицій немає.",
-          "**«Зняти допуск до ордерів»** та **«Закрити позиції»** виконуються як окремі явні дії.",
-          "**Аварійна зупинка ядра** потребує двох підтверджень. Коли Пульт підтверджує зупинку, ядро припиняє активний супровід, зокрема ковзний стоп. Відкриті позиції та вже виставлені у брокера стоп-лос і тейк-профіт залишаються."
+          "Нові входи забороняються одразу, відкладені входи агентів скасовуються у брокера, торгові цикли завершуються. Якщо брокер не підтвердив скасування, Пульт покаже попередження.",
+          "**Супровід позицій теж завершується, зокрема `trailing-stop`.** Відкриті позиції залишаються у брокера зі стопом на останньому рівні та останнім тейк-профітом. Закрити позицію можна в MetaTrader 5.",
+          "Якщо ядро не відповість за 30 секунд, програма завершить його процеси примусово. Ручні й чужі заявки не зачіпаються.",
+          "Так працює починаючи з версії 0.30.0. У 0.29.0 та 0.29.1, зокрема в поточному інсталяторі для macOS Intel (0.29.0), **«Зупинити»** зупиняє лише вибраного агента й зберігає супровід відкритих позицій, а для ядра є окрема аварійна зупинка."
         ],
         "es": [
-          "**«Detener»** detiene nuevas entradas, pero mantiene la protección y el `trailing-stop` en las posiciones abiertas hasta que el bróker confirme cero posiciones abiertas.",
-          "**Revocar el permiso de órdenes** y **cerrar posiciones** son acciones separadas y explícitas.",
-          "**Parada de emergencia del núcleo** requiere dos confirmaciones. Cuando el Panel de Control confirma la parada, el núcleo deja de gestionar las posiciones, incluido el seguimiento del `trailing-stop`. Las posiciones abiertas y las órdenes stop-loss y take-profit ya colocadas en el bróker se mantienen."
+          "Las nuevas entradas se rechazan de inmediato, las órdenes de entrada pendientes de los agentes se cancelan en el bróker y los ciclos de trading terminan. Si el bróker no ha confirmado la cancelación, el Panel de Control muestra una advertencia.",
+          "**La gestión de posiciones también termina, incluido el `trailing-stop`.** Las posiciones abiertas permanecen en el bróker con el stop en su último nivel y el último take-profit. Para cerrar una posición, use MetaTrader 5.",
+          "Si el núcleo no responde en 30 segundos, la aplicación cierra sus procesos de forma forzada. Las órdenes manuales y las de otros programas no se tocan.",
+          "Funciona así a partir de la versión 0.30.0. En la 0.29.0 y la 0.29.1, incluido el instalador actual para macOS Intel (0.29.0), **«Detener»** detiene solo al agente seleccionado y mantiene la gestión de las posiciones abiertas; el núcleo tiene una parada de emergencia independiente."
         ],
         "pt-BR": [
-          "**«Parar»** interrompe novas entradas, mas mantém a proteção e o `trailing-stop` nas posições abertas até a corretora confirmar zero posições abertas.",
-          "**Revogar permissão de ordens** e **fechar posições** são ações separadas e explícitas.",
-          "**Parada de emergência do núcleo** exige duas confirmações. Quando o Painel de Controle confirma a parada, o núcleo encerra o acompanhamento ativo das posições, incluindo o `trailing-stop`. As posições abertas e as ordens de stop-loss e take-profit já registradas na corretora permanecem."
+          "Novas entradas são recusadas imediatamente, as ordens de entrada pendentes dos agentes são canceladas na corretora e os ciclos de negociação terminam. Se a corretora não confirmar o cancelamento, o Painel de Controle exibe um aviso.",
+          "**O gerenciamento de posições também termina, incluindo o `trailing-stop`.** As posições abertas permanecem na corretora com o stop no último nível e o último take-profit. Para fechar uma posição, use o MetaTrader 5.",
+          "Se o núcleo não responder em 30 segundos, o aplicativo encerra seus processos à força. Ordens manuais e de outros programas não são afetadas.",
+          "Funciona assim a partir da versão 0.30.0. Na 0.29.0 e na 0.29.1, incluindo o instalador atual para macOS Intel (0.29.0), **«Parar»** interrompe apenas o agente selecionado e mantém o gerenciamento das posições abertas; o núcleo tem uma parada de emergência separada."
         ],
         "zh-CN": [
-          "**“停止”**仅停止新的开仓信号，同时继续为已开仓位提供保护与移动止损（`trailing-stop`），直到经纪商确认无未平仓位。",
-          "**撤销下单许可**与**平仓**均为独立且需要手动确认的操作。",
-          "**内核紧急停止**需要两次确认。控制台确认内核已停止后，内核将停止主动管理持仓，包括移动止损。未平仓位及已在经纪商端挂出的止损和止盈订单会保留。"
+          "立即拒绝新的开仓，在经纪商端撤销智能体的挂单，并结束交易循环。如果经纪商尚未确认撤单，控制台会显示警告。",
+          "**持仓管理也会结束，包括 `trailing-stop`**。未平仓位保留在经纪商端，止损停在最后的价位，止盈保持最后的设置。如需平仓，请使用 MetaTrader 5。",
+          "如果内核在 30 秒内没有响应，程序会强制结束其进程。手动订单和其他程序的订单不受影响。",
+          "以上行为自 0.30.0 版本起适用。在 0.29.0 和 0.29.1（包括当前的 macOS Intel 安装包 0.29.0）中，**“停止”** 只停止当前选中的智能体，并继续管理未平仓位；内核另有单独的紧急停止。"
         ]
       },
       "features": {
@@ -364,7 +370,7 @@
           "Connect a MetaTrader 5 (MT5) account in Settings. Demo and Real accounts are supported. The Control Desk shows the account type reported by your broker. Signing in to FTMO links that program’s risk rules to the account.",
           "In Studio, select the agent’s strategy, instrument, account, and risk limits. Apply the settings and open the Control Desk.",
           "For a look at the market without sending orders, select **One-shot market check (no trades)**. It uses closed candles and can run while the market is closed.",
-          "Select **Prepare launch**. If the agent can’t start, the Control Desk shows the reason and what to do. When ready, select **Start**. The agent can now send orders to the broker through the account assigned to it."
+          "Select **Prepare**. If the agent can’t start, the Control Desk shows the reason and what to do. When ready, select **Start**. The agent can now send orders to the broker through the account assigned to it."
         ],
         "ru": [
           "Откройте Golden Breeze. Язык интерфейса (RU, UA или EN) выбирается в верхней панели. Установщик включает всё необходимое для запуска программы.",
@@ -372,7 +378,7 @@
           "Подключите счёт MetaTrader 5 (MT5) в настройках. Поддерживаются Demo и Real. Пульт показывает тип счёта, который сообщает брокер. При подключении к кабинету FTMO к счёту привязываются правила риска программы FTMO.",
           "В Студии выберите стратегию, инструмент, счёт и лимиты риска агента. Примените настройки и откройте Пульт.",
           "Чтобы посмотреть рынок без отправки ордеров, нажмите **«Разовый разбор рынка (без сделок)»**. Он работает по закрытым свечам и доступен, когда рынок закрыт.",
-          "Нажмите **«Проверить готовность»**. Если запуск недоступен, Пульт покажет причину и подскажет, что сделать. Когда всё готово, нажмите **«Запустить»**. Агент сможет отправлять ордера брокеру со счёта, выбранного для этого агента."
+          "Нажмите **«Подготовить»**. Если запуск недоступен, Пульт покажет причину и подскажет, что сделать. Когда всё готово, нажмите **«Запустить»**. Агент сможет отправлять ордера брокеру со счёта, выбранного для этого агента."
         ],
         "uk": [
           "Відкрийте Golden Breeze. Мову інтерфейсу (RU, UA або EN) можна вибрати у верхній панелі. Інсталятор містить усе потрібне для запуску програми.",
@@ -380,21 +386,27 @@
           "Підключіть рахунок MetaTrader 5 (MT5) у налаштуваннях. Підтримуються Demo і Real. Пульт показує тип рахунку, який повідомляє брокер. Якщо увійти до кабінету FTMO, до рахунку застосовуються правила ризику програми FTMO.",
           "У Студії виберіть стратегію, інструмент, рахунок і ліміти ризику агента. Застосуйте налаштування й відкрийте Пульт.",
           "Щоб переглянути ринок без надсилання ордерів, натисніть **«Разовий розбір ринку (без угод)»**. Він працює на закритих свічках і доступний, коли ринок закритий.",
-          "Натисніть **«Підготувати до запуску»**. Якщо запуск недоступний, Пульт покаже причину й підкаже, що зробити. Коли все готово, натисніть **«Запустити»**. Агент зможе надсилати брокеру ордери з рахунку, вибраного для цього агента."
+          "Натисніть **«Підготувати»**. Якщо запуск недоступний, Пульт покаже причину й підкаже, що зробити. Коли все готово, натисніть **«Запустити»**. Агент зможе надсилати брокеру ордери з рахунку, вибраного для цього агента."
         ]
       },
       "stop": {
         "en": [
-          "Select **Stop** to end new entries. Open positions retain their protection, including trailing stops, until a new check with the broker after Stop confirms that no positions remain. Use the separate close action to close a position.",
-          "**Emergency Core Stop** takes two confirmations. Once the Control Desk confirms the core stopped, active position management, including trailing stops, ends. Open positions and existing broker-side stop-loss and take-profit orders remain in place."
+          "One press of **Stop** in the Control Desk stops every agent of the program, not only the selected one. New entries are refused at once, the agents' pending entry orders are cancelled at the broker, and the trading loops end. If the broker has not confirmed the cancellation, the Control Desk shows a warning.",
+          "**Position management ends too, including `trailing-stop`.** Open positions stay at the broker with the stop at its last level and the last take-profit. To close a position, use MetaTrader 5.",
+          "If the core does not answer within 30 seconds, the app ends its processes by force. Manual orders and orders of other programs are left alone.",
+          "This applies from version 0.30.0. In 0.29.0 and 0.29.1, including the current macOS Intel installer (0.29.0), **Stop** stops only the selected agent and keeps managing open positions; the core has a separate emergency stop."
         ],
         "ru": [
-          "Нажмите **«Остановить»**, чтобы прекратить открытие новых позиций. Открытые позиции остаются под защитой, включая следящий стоп, до свежей проверки у брокера после остановки, подтверждающей отсутствие открытых позиций. Для закрытия позиции используйте отдельное действие.",
-          "**Аварийная остановка ядра** требует двух подтверждений. Когда Пульт подтверждает остановку, ядро прекращает активное сопровождение, включая следящий стоп. Открытые позиции и уже выставленные у брокера стоп-лосс и тейк-профит сохраняются."
+          "Одно нажатие **«Остановить»** в Пульте останавливает всех агентов программы, а не только выбранного. Новые входы запрещаются сразу, отложенные входы агентов отменяются у брокера, торговые циклы завершаются. Если брокер не подтвердил отмену, Пульт покажет предупреждение.",
+          "**Сопровождение позиций тоже завершается, включая `trailing-stop`.** Открытые позиции остаются у брокера со стопом на последнем уровне и последним тейк-профитом. Закрыть позицию можно в MetaTrader 5.",
+          "Если ядро не ответит за 30 секунд, программа завершит его процессы принудительно. Ручные и чужие заявки не затрагиваются.",
+          "Так работает начиная с версии 0.30.0. В 0.29.0 и 0.29.1, включая текущий установщик для macOS Intel (0.29.0), **«Остановить»** останавливает только выбранного агента и сохраняет сопровождение открытых позиций, а для ядра есть отдельная аварийная остановка."
         ],
         "uk": [
-          "Натисніть **«Зупинити»**, щоб припинити відкривати нові позиції. Відкриті позиції залишаються під захистом, зокрема під ковзним стопом, до повторної перевірки у брокера після зупинки, яка підтвердить відсутність відкритих позицій. Для закриття позиції скористайтеся окремою дією.",
-          "**Аварійна зупинка ядра** потребує двох підтверджень. Коли Пульт підтверджує зупинку, ядро припиняє активний супровід, зокрема ковзний стоп. Відкриті позиції та вже виставлені у брокера стоп-лос і тейк-профіт залишаються."
+          "Одне натискання **«Зупинити»** в Пульті зупиняє всіх агентів програми, а не лише вибраного. Нові входи забороняються одразу, відкладені входи агентів скасовуються у брокера, торгові цикли завершуються. Якщо брокер не підтвердив скасування, Пульт покаже попередження.",
+          "**Супровід позицій теж завершується, зокрема `trailing-stop`.** Відкриті позиції залишаються у брокера зі стопом на останньому рівні та останнім тейк-профітом. Закрити позицію можна в MetaTrader 5.",
+          "Якщо ядро не відповість за 30 секунд, програма завершить його процеси примусово. Ручні й чужі заявки не зачіпаються.",
+          "Так працює починаючи з версії 0.30.0. У 0.29.0 та 0.29.1, зокрема в поточному інсталяторі для macOS Intel (0.29.0), **«Зупинити»** зупиняє лише вибраного агента й зберігає супровід відкритих позицій, а для ядра є окрема аварійна зупинка."
         ]
       },
       "updates": {
@@ -412,7 +424,7 @@
     "roadmap": {
       "available": {
         "en": [
-          "**MT5 chart and decision details.** Version 0.23.0 lets you switch timeframes from M1 to D1, add indicators and toggle the strategy’s drawing.",
+          "**MT5 chart and decision details.** You can switch timeframes from M1 to D1, add indicators and toggle the strategy’s drawing.",
           "**Trading agents.** Set the strategy, instrument, account, and risk limits in Studio. In the Control Desk, select **Start** to let an agent send orders through its assigned account. MetaTrader 5 (MT5) Demo and Real accounts are supported. Signing in to FTMO applies the program’s risk rules.",
           "**Agents running in parallel.** Each agent has its own trading cycle. Agents on the same account share risk limits. The app runs a separate background MT5 instance for each account. If a connection drops and is restored, start trading again manually.",
           "**Market and decisions.** The Control Desk shows live MT5 candles, the active strategy’s levels, signals, agent decisions, trades, and positions. The one-shot market check analyzes closed candles without sending orders.",
@@ -421,7 +433,7 @@
           "**App.** The interface is available in English, Ukrainian, and Russian. Updates download in the background. In the About window, you can see the version, install an update, or create an anonymized diagnostic report."
         ],
         "ru": [
-          "**График MT5 и разбор решений.** В версии 0.23.0 можно менять таймфрейм от M1 до D1, добавлять индикаторы и управлять видимостью рисунка стратегии.",
+          "**График MT5 и разбор решений.** Можно менять таймфрейм от M1 до D1, добавлять индикаторы и управлять видимостью рисунка стратегии.",
           "**Торговый агент.** В Студии задаются стратегия, инструмент, счёт и лимиты риска. В Пульте кнопка **«Запустить»** разрешает агенту отправлять ордера через привязанный счёт. Поддерживаются счета MetaTrader 5 (MT5) типов Demo и Real. При подключении к кабинету FTMO применяются правила риска программы FTMO.",
           "**Параллельная работа.** У каждого агента свой торговый цикл. Агенты на одном счёте используют общий лимит риска. Для каждого счёта программа запускает свой фоновый экземпляр MT5. После восстановления потерянного соединения запуск торговли нужно подтвердить снова.",
           "**Рынок и решения.** Пульт показывает живые свечи MT5, уровни применённой стратегии, сигналы, решения агента, сделки и позиции. Разовый разбор рынка анализирует закрытые свечи и не отправляет ордера.",
@@ -430,7 +442,7 @@
           "**Приложение.** Интерфейс доступен на русском, украинском и английском. Обновление загружается в фоне. В окне «О программе» можно узнать версию, запустить обновление и сформировать обезличенный диагностический отчёт."
         ],
         "uk": [
-          "**Графік MT5 і розбір рішень.** У версії 0.23.0 можна змінювати таймфрейм від M1 до D1, додавати індикатори й показувати або приховувати побудови стратегії.",
+          "**Графік MT5 і розбір рішень.** Можна змінювати таймфрейм від M1 до D1, додавати індикатори й показувати або приховувати побудови стратегії.",
           "**Торговий агент.** У Студії задаються стратегія, інструмент, рахунок і ліміти ризику. У Пульті кнопка **«Запустити»** дозволяє агенту надсилати ордери через прив’язаний рахунок. Підтримуються рахунки MetaTrader 5 (MT5) типів Demo і Real. Якщо увійти до кабінету FTMO, застосовуються правила ризику програми FTMO.",
           "**Паралельна робота.** Кожен агент має власний торговий цикл. Агенти на одному рахунку використовують спільний ліміт ризику. Для кожного рахунку програма запускає окремий фоновий екземпляр MT5. Після відновлення втраченого з’єднання запуск торгівлі потрібно підтвердити знову.",
           "**Ринок і рішення.** Пульт показує живі свічки MT5, рівні застосованої стратегії, сигнали, рішення агента, угоди та позиції. Разовий розбір ринку аналізує закриті свічки й не надсилає ордерів.",
@@ -616,15 +628,15 @@
       "text": {
         "en": [
           "Strategy catalogue and Control Panel",
-          "Choose built-in and custom strategy versions. In the Control Panel, you can connect an account, prepare to run, stop new entries, revoke order permission, or close positions."
+          "Choose built-in and custom strategy versions. In the Control Desk, you can connect an account, prepare to run, start an agent, and stop every agent with one button."
         ],
         "ru": [
           "Каталог стратегий и Пульт",
-          "Выбирайте встроенные и авторские версии стратегий. В Пульте можно подключить счёт, подготовить запуск, остановить новые входы, снять допуск к ордерам или закрыть позиции."
+          "Выбирайте встроенные и авторские версии стратегий. В Пульте можно подключить счёт, подготовить запуск, запустить агента и одной кнопкой остановить всех агентов."
         ],
         "uk": [
           "Каталог стратегій і Пульт",
-          "Обирайте вбудовані й авторські версії стратегій. У Пульті можна підключити рахунок, підготувати запуск, зупинити нові входи, зняти допуск до ордерів або закрити позиції."
+          "Обирайте вбудовані й авторські версії стратегій. У Пульті можна підключити рахунок, підготувати запуск, запустити агента й однією кнопкою зупинити всіх агентів."
         ]
       }
     },
@@ -706,15 +718,15 @@
       "text": {
         "en": [
           "MT5 chart and decision details",
-          "The chart shows strategy levels, signals, agent decisions, broker executions, and open position details. Symbols come from the terminal’s Market Watch. Version 0.23.0 lets you switch timeframes from M1 to D1, add indicators and toggle the strategy’s drawing."
+          "The chart shows strategy levels, signals, agent decisions, broker executions, and open position details. Symbols come from the terminal’s Market Watch. You can switch timeframes from M1 to D1, add indicators and toggle the strategy’s drawing."
         ],
         "ru": [
           "График MT5 и разбор решений",
-          "На графике видны уровни стратегии, сигналы, решения агента, исполнение брокером и параметры открытых позиций. Доступны символы из «Обзора рынка» терминала. В версии 0.23.0 можно менять таймфрейм от M1 до D1, добавлять индикаторы и управлять видимостью рисунка стратегии."
+          "На графике видны уровни стратегии, сигналы, решения агента, исполнение брокером и параметры открытых позиций. Доступны символы из «Обзора рынка» терминала. Можно менять таймфрейм от M1 до D1, добавлять индикаторы и управлять видимостью рисунка стратегии."
         ],
         "uk": [
           "Графік MT5 і розбір рішень",
-          "На графіку видно рівні стратегії, сигнали, рішення агента, виконання брокером і параметри відкритих позицій. Доступні символи з «Огляду ринку» термінала. У версії 0.23.0 можна змінювати таймфрейм від M1 до D1, додавати індикатори й показувати або приховувати побудови стратегії."
+          "На графіку видно рівні стратегії, сигнали, рішення агента, виконання брокером і параметри відкритих позицій. Доступні символи з «Огляду ринку» термінала. Можна змінювати таймфрейм від M1 до D1, додавати індикатори й показувати або приховувати побудови стратегії."
         ]
       }
     },
