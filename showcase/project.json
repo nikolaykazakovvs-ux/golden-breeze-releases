@@ -148,48 +148,48 @@
           "Una sola pulsación de **«Detener»** en el Panel de Control detiene a todos los agentes del programa, no solo al seleccionado:"
         ],
         "pt-BR": [
-          "Um único clique em **«Parar»** no Painel de Controle para todos os agentes do programa, não apenas o selecionado:"
+          "Um único clique em **«Parar»** no Painel de Controle interrompe todos os agentes do programa, não apenas o selecionado:"
         ],
         "zh-CN": [
-          "在控制台按一次**“停止”**，会停止程序中的所有智能体，而不仅是当前选中的智能体："
+          "在控制台按一次 **“停止”**，会停止程序中的所有智能体，而不仅是当前选中的智能体："
         ]
       },
       "stop": {
         "en": [
-          "New entries are refused at once, the agents' pending entry orders are cancelled at the broker, and the trading loops end.",
+          "New entries are refused at once, the agents' pending entry orders are cancelled at the broker, and the trading loops end. If the broker has not confirmed the cancellation, the Control Desk shows a warning.",
           "**Position management ends too, including `trailing-stop`.** Open positions stay at the broker with the stop at its last level and the last take-profit. To close a position, use MetaTrader 5.",
           "If the core does not answer within 30 seconds, the app ends its processes by force. Manual orders and orders of other programs are left alone.",
-          "This applies from version 0.30.0. In 0.29.0 (macOS Intel), **Stop** keeps managing open positions, and the core has a separate emergency stop."
+          "This applies from version 0.30.0. In 0.29.0 and 0.29.1, including the current macOS Intel installer (0.29.0), **Stop** stops only the selected agent and keeps managing open positions; the core has a separate emergency stop."
         ],
         "ru": [
-          "Новые входы запрещаются сразу, отложенные входы агентов отменяются у брокера, торговые циклы завершаются.",
+          "Новые входы запрещаются сразу, отложенные входы агентов отменяются у брокера, торговые циклы завершаются. Если брокер не подтвердил отмену, Пульт покажет предупреждение.",
           "**Сопровождение позиций тоже завершается, включая `trailing-stop`.** Открытые позиции остаются у брокера со стопом на последнем уровне и последним тейк-профитом. Закрыть позицию можно в MetaTrader 5.",
           "Если ядро не ответит за 30 секунд, программа завершит его процессы принудительно. Ручные и чужие заявки не затрагиваются.",
-          "Так работает начиная с версии 0.30.0. В 0.29.0 (macOS Intel) **«Остановить»** сохраняет сопровождение открытых позиций, а для ядра есть отдельная аварийная остановка."
+          "Так работает начиная с версии 0.30.0. В 0.29.0 и 0.29.1, включая текущий установщик для macOS Intel (0.29.0), **«Остановить»** останавливает только выбранного агента и сохраняет сопровождение открытых позиций, а для ядра есть отдельная аварийная остановка."
         ],
         "uk": [
-          "Нові входи забороняються одразу, відкладені входи агентів скасовуються у брокера, торгові цикли завершуються.",
+          "Нові входи забороняються одразу, відкладені входи агентів скасовуються у брокера, торгові цикли завершуються. Якщо брокер не підтвердив скасування, Пульт покаже попередження.",
           "**Супровід позицій теж завершується, зокрема `trailing-stop`.** Відкриті позиції залишаються у брокера зі стопом на останньому рівні та останнім тейк-профітом. Закрити позицію можна в MetaTrader 5.",
           "Якщо ядро не відповість за 30 секунд, програма завершить його процеси примусово. Ручні й чужі заявки не зачіпаються.",
-          "Так працює починаючи з версії 0.30.0. У 0.29.0 (macOS Intel) **«Зупинити»** зберігає супровід відкритих позицій, а для ядра є окрема аварійна зупинка."
+          "Так працює починаючи з версії 0.30.0. У 0.29.0 та 0.29.1, зокрема в поточному інсталяторі для macOS Intel (0.29.0), **«Зупинити»** зупиняє лише вибраного агента й зберігає супровід відкритих позицій, а для ядра є окрема аварійна зупинка."
         ],
         "es": [
-          "Las nuevas entradas se rechazan de inmediato, las órdenes de entrada pendientes de los agentes se cancelan en el bróker y los ciclos de trading terminan.",
+          "Las nuevas entradas se rechazan de inmediato, las órdenes de entrada pendientes de los agentes se cancelan en el bróker y los ciclos de trading terminan. Si el bróker no ha confirmado la cancelación, el Panel de Control muestra una advertencia.",
           "**La gestión de posiciones también termina, incluido el `trailing-stop`.** Las posiciones abiertas permanecen en el bróker con el stop en su último nivel y el último take-profit. Para cerrar una posición, use MetaTrader 5.",
           "Si el núcleo no responde en 30 segundos, la aplicación cierra sus procesos de forma forzada. Las órdenes manuales y las de otros programas no se tocan.",
-          "Funciona así a partir de la versión 0.30.0. En la 0.29.0 (macOS Intel), **«Detener»** mantiene la gestión de las posiciones abiertas y el núcleo tiene una parada de emergencia independiente."
+          "Funciona así a partir de la versión 0.30.0. En la 0.29.0 y la 0.29.1, incluido el instalador actual para macOS Intel (0.29.0), **«Detener»** detiene solo al agente seleccionado y mantiene la gestión de las posiciones abiertas; el núcleo tiene una parada de emergencia independiente."
         ],
         "pt-BR": [
-          "Novas entradas são recusadas imediatamente, as ordens de entrada pendentes dos agentes são canceladas na corretora e os ciclos de negociação terminam.",
+          "Novas entradas são recusadas imediatamente, as ordens de entrada pendentes dos agentes são canceladas na corretora e os ciclos de negociação terminam. Se a corretora não confirmar o cancelamento, o Painel de Controle exibe um aviso.",
           "**O gerenciamento de posições também termina, incluindo o `trailing-stop`.** As posições abertas permanecem na corretora com o stop no último nível e o último take-profit. Para fechar uma posição, use o MetaTrader 5.",
           "Se o núcleo não responder em 30 segundos, o aplicativo encerra seus processos à força. Ordens manuais e de outros programas não são afetadas.",
-          "Funciona assim a partir da versão 0.30.0. Na 0.29.0 (macOS Intel), **«Parar»** mantém o gerenciamento das posições abertas, e o núcleo tem uma parada de emergência separada."
+          "Funciona assim a partir da versão 0.30.0. Na 0.29.0 e na 0.29.1, incluindo o instalador atual para macOS Intel (0.29.0), **«Parar»** interrompe apenas o agente selecionado e mantém o gerenciamento das posições abertas; o núcleo tem uma parada de emergência separada."
         ],
         "zh-CN": [
-          "立即拒绝新的开仓，在经纪商端撤销智能体的挂单，并结束交易循环。",
-          "**持仓管理也会结束，包括 `trailing-stop`。**未平仓位保留在经纪商端，止损停在最后的价位，止盈保持最后的设置。如需平仓，请使用 MetaTrader 5。",
+          "立即拒绝新的开仓，在经纪商端撤销智能体的挂单，并结束交易循环。如果经纪商尚未确认撤单，控制台会显示警告。",
+          "**持仓管理也会结束，包括 `trailing-stop`**。未平仓位保留在经纪商端，止损停在最后的价位，止盈保持最后的设置。如需平仓，请使用 MetaTrader 5。",
           "如果内核在 30 秒内没有响应，程序会强制结束其进程。手动订单和其他程序的订单不受影响。",
-          "以上行为自 0.30.0 版本起适用。在 0.29.0（macOS Intel）中，**“停止”**会继续管理未平仓位，内核另有单独的紧急停止。"
+          "以上行为自 0.30.0 版本起适用。在 0.29.0 和 0.29.1（包括当前的 macOS Intel 安装包 0.29.0）中，**“停止”** 只停止当前选中的智能体，并继续管理未平仓位；内核另有单独的紧急停止。"
         ]
       },
       "features": {
@@ -391,22 +391,22 @@
       },
       "stop": {
         "en": [
-          "One press of **Stop** in the Control Desk stops every agent of the program, not only the selected one. New entries are refused at once, the agents' pending entry orders are cancelled at the broker, and the trading loops end.",
+          "One press of **Stop** in the Control Desk stops every agent of the program, not only the selected one. New entries are refused at once, the agents' pending entry orders are cancelled at the broker, and the trading loops end. If the broker has not confirmed the cancellation, the Control Desk shows a warning.",
           "**Position management ends too, including `trailing-stop`.** Open positions stay at the broker with the stop at its last level and the last take-profit. To close a position, use MetaTrader 5.",
           "If the core does not answer within 30 seconds, the app ends its processes by force. Manual orders and orders of other programs are left alone.",
-          "This applies from version 0.30.0. In 0.29.0 (macOS Intel), **Stop** keeps managing open positions, and the core has a separate emergency stop."
+          "This applies from version 0.30.0. In 0.29.0 and 0.29.1, including the current macOS Intel installer (0.29.0), **Stop** stops only the selected agent and keeps managing open positions; the core has a separate emergency stop."
         ],
         "ru": [
-          "Одно нажатие **«Остановить»** в Пульте останавливает всех агентов программы, а не только выбранного. Новые входы запрещаются сразу, отложенные входы агентов отменяются у брокера, торговые циклы завершаются.",
+          "Одно нажатие **«Остановить»** в Пульте останавливает всех агентов программы, а не только выбранного. Новые входы запрещаются сразу, отложенные входы агентов отменяются у брокера, торговые циклы завершаются. Если брокер не подтвердил отмену, Пульт покажет предупреждение.",
           "**Сопровождение позиций тоже завершается, включая `trailing-stop`.** Открытые позиции остаются у брокера со стопом на последнем уровне и последним тейк-профитом. Закрыть позицию можно в MetaTrader 5.",
           "Если ядро не ответит за 30 секунд, программа завершит его процессы принудительно. Ручные и чужие заявки не затрагиваются.",
-          "Так работает начиная с версии 0.30.0. В 0.29.0 (macOS Intel) **«Остановить»** сохраняет сопровождение открытых позиций, а для ядра есть отдельная аварийная остановка."
+          "Так работает начиная с версии 0.30.0. В 0.29.0 и 0.29.1, включая текущий установщик для macOS Intel (0.29.0), **«Остановить»** останавливает только выбранного агента и сохраняет сопровождение открытых позиций, а для ядра есть отдельная аварийная остановка."
         ],
         "uk": [
-          "Одне натискання **«Зупинити»** в Пульті зупиняє всіх агентів програми, а не лише вибраного. Нові входи забороняються одразу, відкладені входи агентів скасовуються у брокера, торгові цикли завершуються.",
+          "Одне натискання **«Зупинити»** в Пульті зупиняє всіх агентів програми, а не лише вибраного. Нові входи забороняються одразу, відкладені входи агентів скасовуються у брокера, торгові цикли завершуються. Якщо брокер не підтвердив скасування, Пульт покаже попередження.",
           "**Супровід позицій теж завершується, зокрема `trailing-stop`.** Відкриті позиції залишаються у брокера зі стопом на останньому рівні та останнім тейк-профітом. Закрити позицію можна в MetaTrader 5.",
           "Якщо ядро не відповість за 30 секунд, програма завершить його процеси примусово. Ручні й чужі заявки не зачіпаються.",
-          "Так працює починаючи з версії 0.30.0. У 0.29.0 (macOS Intel) **«Зупинити»** зберігає супровід відкритих позицій, а для ядра є окрема аварійна зупинка."
+          "Так працює починаючи з версії 0.30.0. У 0.29.0 та 0.29.1, зокрема в поточному інсталяторі для macOS Intel (0.29.0), **«Зупинити»** зупиняє лише вибраного агента й зберігає супровід відкритих позицій, а для ядра є окрема аварійна зупинка."
         ]
       },
       "updates": {
@@ -628,7 +628,7 @@
       "text": {
         "en": [
           "Strategy catalogue and Control Panel",
-          "Choose built-in and custom strategy versions. In the Control Panel, you can connect an account, prepare to run, start an agent, and stop every agent with one button."
+          "Choose built-in and custom strategy versions. In the Control Desk, you can connect an account, prepare to run, start an agent, and stop every agent with one button."
         ],
         "ru": [
           "Каталог стратегий и Пульт",

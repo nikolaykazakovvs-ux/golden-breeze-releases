@@ -35,10 +35,10 @@ Una sola pulsación de **«Detener»** en el Panel de Control detiene a todos lo
 <!-- /showcase:stop-intro -->
 
 <!-- showcase:stop -->
-- Las nuevas entradas se rechazan de inmediato, las órdenes de entrada pendientes de los agentes se cancelan en el bróker y los ciclos de trading terminan.
+- Las nuevas entradas se rechazan de inmediato, las órdenes de entrada pendientes de los agentes se cancelan en el bróker y los ciclos de trading terminan. Si el bróker no ha confirmado la cancelación, el Panel de Control muestra una advertencia.
 - **La gestión de posiciones también termina, incluido el `trailing-stop`.** Las posiciones abiertas permanecen en el bróker con el stop en su último nivel y el último take-profit. Para cerrar una posición, use MetaTrader 5.
 - Si el núcleo no responde en 30 segundos, la aplicación cierra sus procesos de forma forzada. Las órdenes manuales y las de otros programas no se tocan.
-- Funciona así a partir de la versión 0.30.0. En la 0.29.0 (macOS Intel), **«Detener»** mantiene la gestión de las posiciones abiertas y el núcleo tiene una parada de emergencia independiente.
+- Funciona así a partir de la versión 0.30.0. En la 0.29.0 y la 0.29.1, incluido el instalador actual para macOS Intel (0.29.0), **«Detener»** detiene solo al agente seleccionado y mantiene la gestión de las posiciones abiertas; el núcleo tiene una parada de emergencia independiente.
 <!-- /showcase:stop -->
 
 ## Qué puede hacer

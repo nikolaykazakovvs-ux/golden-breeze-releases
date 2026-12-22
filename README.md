@@ -35,10 +35,10 @@ One press of **Stop** in the Control Desk stops every agent of the program, not 
 <!-- /showcase:stop-intro -->
 
 <!-- showcase:stop -->
-- New entries are refused at once, the agents' pending entry orders are cancelled at the broker, and the trading loops end.
+- New entries are refused at once, the agents' pending entry orders are cancelled at the broker, and the trading loops end. If the broker has not confirmed the cancellation, the Control Desk shows a warning.
 - **Position management ends too, including `trailing-stop`.** Open positions stay at the broker with the stop at its last level and the last take-profit. To close a position, use MetaTrader 5.
 - If the core does not answer within 30 seconds, the app ends its processes by force. Manual orders and orders of other programs are left alone.
-- This applies from version 0.30.0. In 0.29.0 (macOS Intel), **Stop** keeps managing open positions, and the core has a separate emergency stop.
+- This applies from version 0.30.0. In 0.29.0 and 0.29.1, including the current macOS Intel installer (0.29.0), **Stop** stops only the selected agent and keeps managing open positions; the core has a separate emergency stop.
 <!-- /showcase:stop -->
 
 ## What It Can Do
