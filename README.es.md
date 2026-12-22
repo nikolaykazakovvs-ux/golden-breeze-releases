@@ -31,13 +31,14 @@ Configure agentes y estrategias para cuentas de MetaTrader 5. En el Panel de con
 ## Cómo detener
 
 <!-- showcase:stop-intro -->
-El Panel de Control separa la parada normal, la gestión de posiciones y el apagado de emergencia:
+Una sola pulsación de **«Detener»** en el Panel de Control detiene a todos los agentes del programa, no solo al seleccionado:
 <!-- /showcase:stop-intro -->
 
 <!-- showcase:stop -->
-- **«Detener»** detiene nuevas entradas, pero mantiene la protección y el `trailing-stop` en las posiciones abiertas hasta que el bróker confirme cero posiciones abiertas.
-- **Revocar el permiso de órdenes** y **cerrar posiciones** son acciones separadas y explícitas.
-- **Parada de emergencia del núcleo** requiere dos confirmaciones. Cuando el Panel de Control confirma la parada, el núcleo deja de gestionar las posiciones, incluido el seguimiento del `trailing-stop`. Las posiciones abiertas y las órdenes stop-loss y take-profit ya colocadas en el bróker se mantienen.
+- Las nuevas entradas se rechazan de inmediato, las órdenes de entrada pendientes de los agentes se cancelan en el bróker y los ciclos de trading terminan.
+- **La gestión de posiciones también termina, incluido el `trailing-stop`.** Las posiciones abiertas permanecen en el bróker con el stop en su último nivel y el último take-profit. Para cerrar una posición, use MetaTrader 5.
+- Si el núcleo no responde en 30 segundos, la aplicación cierra sus procesos de forma forzada. Las órdenes manuales y las de otros programas no se tocan.
+- Funciona así a partir de la versión 0.30.0. En la 0.29.0 (macOS Intel), **«Detener»** mantiene la gestión de las posiciones abiertas y el núcleo tiene una parada de emergencia independiente.
 <!-- /showcase:stop -->
 
 ## Qué puede hacer
