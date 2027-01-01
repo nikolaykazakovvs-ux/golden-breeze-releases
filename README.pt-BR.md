@@ -52,7 +52,7 @@ Um único clique em **«Parar»** no Painel de Controle interrompe todos os agen
 - **Revisar um rascunho com o ATLAS.** No chat do agente de negociação, peça ao ATLAS que edite o rascunho no Studio e confira os sinais com dados históricos salvos. A estratégia ativa permanece inalterada.
 <!-- /showcase:features -->
 
-O histórico completo desde `v0.16.0-alpha` está em [CHANGELOG.md (EN)](CHANGELOG.md) e no [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).
+O histórico completo desde `v0.16.0-alpha` está em [CHANGELOG.md (EN)](CHANGELOG.md). O [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases) inclui as versões até `v0.31.0-alpha`.
 
 ## Limitações
 

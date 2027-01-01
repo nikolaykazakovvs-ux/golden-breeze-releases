@@ -52,7 +52,7 @@
 - **Проверка черновика с ATLAS.** В чате торгового агента попросите ATLAS изменить черновик в Студии и проверить его сигналы на сохранённых рыночных данных. Проверка сохраняет действующую стратегию без изменений.
 <!-- /showcase:features -->
 
-Полная история версий с `v0.16.0-alpha` — в [CHANGELOG.md (EN)](CHANGELOG.md) и на странице [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).
+Полная история версий с `v0.16.0-alpha` — в [CHANGELOG.md (EN)](CHANGELOG.md). На странице [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases) — версии до `v0.31.0-alpha` включительно.
 
 ## Ограничения
 

@@ -52,7 +52,7 @@
 - **Перевірка чернетки з ATLAS.** У чаті торгового агента попросіть ATLAS відредагувати чернетку в Студії та перевірити її сигнали на збережених ринкових даних. Чинна стратегія під час перевірки залишається без змін.
 <!-- /showcase:features -->
 
-Повна історія версій із `v0.16.0-alpha` — у [CHANGELOG.md (EN)](CHANGELOG.md) та на сторінці [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).
+Повна історія версій із `v0.16.0-alpha` — у [CHANGELOG.md (EN)](CHANGELOG.md). На сторінці [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases) — версії до `v0.31.0-alpha` включно.
 
 ## Обмеження
 

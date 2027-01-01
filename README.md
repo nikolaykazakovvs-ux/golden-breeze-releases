@@ -52,7 +52,7 @@ One press of **Stop** in the Control Desk stops every agent of the program, not 
 - **Review a draft with ATLAS.** In a trading agent’s chat, ask ATLAS to edit the draft in Studio and check its signals on saved market data. The check leaves the active strategy in place.
 <!-- /showcase:features -->
 
-Full release history since `v0.16.0-alpha` is available in [CHANGELOG.md (EN)](CHANGELOG.md) and on [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).
+Full release history since `v0.16.0-alpha` is available in [CHANGELOG.md (EN)](CHANGELOG.md). [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases) covers versions up to `v0.31.0-alpha`.
 
 ## Limitations
 

@@ -38,7 +38,7 @@
 - 立即拒绝新的开仓，在经纪商端撤销智能体的挂单，并结束交易循环。如果经纪商尚未确认撤单，控制台会显示警告。
 - **持仓管理也会结束，包括 `trailing-stop`**。未平仓位保留在经纪商端，止损停在最后的价位，止盈保持最后的设置。如需平仓，请使用 MetaTrader 5。
 - 如果内核在 30 秒内没有响应，程序会强制结束其进程。手动订单和其他程序的订单不受影响。
-- 以上行为自 0.30.0 版本起适用。在 0.29.0 和 0.29.1中，**“停止”** 只停止当前选中的智能体，并继续管理未平仓位；内核另有单独的紧急停止。
+- 以上行为自 0.30.0 版本起适用。在 0.29.0 和 0.29.1 中，**“停止”** 只停止当前选中的智能体，并继续管理未平仓位；内核另有单独的紧急停止。
 <!-- /showcase:stop -->
 
 ## 核心功能
@@ -52,7 +52,7 @@
 - **使用 ATLAS 验证草稿：**在交易智能体的对话中，请 ATLAS 在工作室中编辑草稿，并用已保存的历史行情验证信号。验证过程会保留当前使用的策略。
 <!-- /showcase:features -->
 
-自 `v0.16.0-alpha` 起的完整版本记录请见 [CHANGELOG.md（EN）](CHANGELOG.md) 与 [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases)。
+自 `v0.16.0-alpha` 起的完整版本记录请见 [CHANGELOG.md（EN）](CHANGELOG.md)。[GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases) 收录截至 `v0.31.0-alpha` 的版本。
 
 ## 已知限制
 

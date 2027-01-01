@@ -2,7 +2,7 @@
 
 User-facing release history for published Golden Breeze releases since `v0.16.0-alpha` (`stable` channel). Dates are publication dates: GitHub Releases up to `v0.31.0-alpha`, the download page from `v0.31.1-alpha`.
 
-Current installers and checksums are on the [official download page](https://golden-breeze.cognitorops.com/en/#download). [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases) keeps the notes and packages of versions up to `v0.31.0-alpha`.
+Current installers and checksums are on the [official download page](https://golden-breeze.cognitorops.com/en/#download). [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases) keeps the notes of versions up to `v0.31.0-alpha` and the packages published there.
 
 ## v0.31.3-alpha — 2026-12-30
 

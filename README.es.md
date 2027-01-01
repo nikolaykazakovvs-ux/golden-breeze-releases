@@ -52,7 +52,7 @@ Una sola pulsación de **«Detener»** en el Panel de Control detiene a todos lo
 - **Revisar un borrador con ATLAS.** En el chat del agente de trading, pide a ATLAS que edite el borrador en Studio y compruebe las señales con datos históricos guardados. La estrategia activa se mantiene sin cambios.
 <!-- /showcase:features -->
 
-El historial completo desde `v0.16.0-alpha` está en [CHANGELOG.md (EN)](CHANGELOG.md) y en [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).
+El historial completo desde `v0.16.0-alpha` está en [CHANGELOG.md (EN)](CHANGELOG.md). [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases) incluye las versiones hasta `v0.31.0-alpha`.
 
 ## Limitaciones
 
