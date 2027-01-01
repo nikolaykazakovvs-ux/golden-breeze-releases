@@ -31,13 +31,14 @@ Configure agentes y estrategias para cuentas de MetaTrader 5. En el Panel de con
 ## Cómo detener
 
 <!-- showcase:stop-intro -->
-El Panel de Control separa la parada normal, la gestión de posiciones y el apagado de emergencia:
+Una sola pulsación de **«Detener»** en el Panel de Control detiene a todos los agentes del programa, no solo al seleccionado:
 <!-- /showcase:stop-intro -->
 
 <!-- showcase:stop -->
-- **«Detener»** detiene nuevas entradas, pero mantiene la protección y el `trailing-stop` en las posiciones abiertas hasta que el bróker confirme cero posiciones abiertas.
-- **Revocar el permiso de órdenes** y **cerrar posiciones** son acciones separadas y explícitas.
-- **Parada de emergencia del núcleo** requiere dos confirmaciones. Cuando el Panel de Control confirma la parada, el núcleo deja de gestionar las posiciones, incluido el seguimiento del `trailing-stop`. Las posiciones abiertas y las órdenes stop-loss y take-profit ya colocadas en el bróker se mantienen.
+- Las nuevas entradas se rechazan de inmediato, las órdenes de entrada pendientes de los agentes se cancelan en el bróker y los ciclos de trading terminan. Si el bróker no ha confirmado la cancelación, el Panel de Control muestra una advertencia.
+- **La gestión de posiciones también termina, incluido el `trailing-stop`.** Las posiciones abiertas permanecen en el bróker con el stop en su último nivel y el último take-profit. Para cerrar una posición, use MetaTrader 5.
+- Si el núcleo no responde en 30 segundos, la aplicación cierra sus procesos de forma forzada. Las órdenes manuales y las de otros programas no se tocan.
+- Funciona así a partir de la versión 0.30.0. En la 0.29.0 y la 0.29.1, **«Detener»** detiene solo al agente seleccionado y mantiene la gestión de las posiciones abiertas; el núcleo tiene una parada de emergencia independiente.
 <!-- /showcase:stop -->
 
 ## Qué puede hacer
@@ -51,13 +52,13 @@ El Panel de Control separa la parada normal, la gestión de posiciones y el apag
 - **Revisar un borrador con ATLAS.** En el chat del agente de trading, pide a ATLAS que edite el borrador en Studio y compruebe las señales con datos históricos guardados. La estrategia activa se mantiene sin cambios.
 <!-- /showcase:features -->
 
-El historial completo desde `v0.16.0-alpha` está en [CHANGELOG.md (EN)](CHANGELOG.md) y en [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).
+El historial completo desde `v0.16.0-alpha` está en [CHANGELOG.md (EN)](CHANGELOG.md). [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases) incluye las versiones hasta `v0.31.0-alpha`.
 
 ## Limitaciones
 
 <!-- showcase:requirements -->
 - **Estado Alpha:** el producto está en desarrollo activo; los formatos de datos, la interfaz y las funciones pueden cambiar.
-- **Requisitos de macOS para operar:** requiere MetaTrader 5 de escritorio de MetaQuotes y Rosetta en Apple Silicon.
+- **Requisitos de macOS:** un Mac con Apple Silicon (M1 o posterior) y macOS 14.0 o posterior. Para operar también se necesitan MetaTrader 5 de escritorio de MetaQuotes y Rosetta. Los Mac con procesador Intel ya no son compatibles.
 - **Replay no es un backtest:** Replay solo cuenta señales de estrategia sobre historial y no simula ejecución de órdenes, beneficio ni rentabilidad.
 - **Modo de trading en papel:** todavía no está disponible en la interfaz del programa.
 - **Compatibilidad de datos:** tras actualizar a `v0.18` o superior, volver a `v0.17.3` o anteriores requiere restaurar una copia de seguridad hecha antes de actualizar.

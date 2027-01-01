@@ -15,12 +15,12 @@ Open the official downloads and choose Windows x64. Verify the SHA-256 against t
 
 ### Install on macOS
 
-Open the official downloads. Choose Apple Silicon for a Mac with an Apple chip, or Intel for a Mac with an Intel processor. macOS 14.0 (Sonoma) or later is required. Verify the SHA-256 against the value published there before opening the image.
+Open the official downloads. Choose macOS. You need a Mac with Apple Silicon (M1 or later) and macOS 14.0 (Sonoma) or later. Intel Macs are no longer supported. Verify the SHA-256 against the value published there before opening the image.
 
 **Installing on macOS**
 
 <!-- showcase:mac-requirements -->
-1. Download the `.dmg` image for your architecture and check its SHA-256 before opening it. The disk image has no code signature.
+1. Download the `.dmg` image and check its SHA-256 before opening it. The disk image has no code signature.
 2. Open the image and copy `Golden Breeze.app` to the Applications folder.
 3. **First launch.** The app uses the project’s own certificate, without Apple Developer ID or notarization. Try opening Golden Breeze and dismiss the warning. In System Settings → Privacy & Security, select Open Anyway next to the Golden Breeze message and confirm.
 4. When you first connect an account, macOS may show a system access prompt — allow it.
@@ -35,15 +35,19 @@ Open the official downloads. Choose Apple Silicon for a Mac with an Apple chip, 
 3. Connect a MetaTrader 5 (MT5) account in Settings. Demo and Real accounts are supported. The Control Desk shows the account type reported by your broker. Signing in to FTMO links that program’s risk rules to the account.
 4. In Studio, select the agent’s strategy, instrument, account, and risk limits. Apply the settings and open the Control Desk.
 5. For a look at the market without sending orders, select **One-shot market check (no trades)**. It uses closed candles and can run while the market is closed.
-6. Select **Prepare launch**. If the agent can’t start, the Control Desk shows the reason and what to do. When ready, select **Start**. The agent can now send orders to the broker through the account assigned to it.
+6. Select **Prepare**. If the agent can’t start, the Control Desk shows the reason and what to do. When ready, select **Start**. The agent can now send orders to the broker through the account assigned to it.
 <!-- /showcase:setup -->
 
 ### How to stop
 
 <!-- showcase:stop -->
-Select **Stop** to end new entries. Open positions retain their protection, including trailing stops, until a new check with the broker after Stop confirms that no positions remain. Use the separate close action to close a position.
+One press of **Stop** in the Control Desk stops every agent of the program, not only the selected one. New entries are refused at once, the agents' pending entry orders are cancelled at the broker, and the trading loops end. If the broker has not confirmed the cancellation, the Control Desk shows a warning.
 
-**Emergency Core Stop** takes two confirmations. Once the Control Desk confirms the core stopped, active position management, including trailing stops, ends. Open positions and existing broker-side stop-loss and take-profit orders remain in place.
+**Position management ends too, including `trailing-stop`.** Open positions stay at the broker with the stop at its last level and the last take-profit. To close a position, use MetaTrader 5.
+
+If the core does not answer within 30 seconds, the app ends its processes by force. Manual orders and orders of other programs are left alone.
+
+This applies from version 0.30.0. In 0.29.0 and 0.29.1, **Stop** stops only the selected agent and keeps managing open positions; the core has a separate emergency stop.
 <!-- /showcase:stop -->
 
 ## 3. How to update

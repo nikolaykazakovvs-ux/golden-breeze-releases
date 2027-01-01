@@ -31,13 +31,14 @@
 ## 如何停止
 
 <!-- showcase:stop-intro -->
-控制台将常规停止、持仓管理与紧急停机清晰分开：
+在控制台按一次 **“停止”**，会停止程序中的所有智能体，而不仅是当前选中的智能体：
 <!-- /showcase:stop-intro -->
 
 <!-- showcase:stop -->
-- **“停止”**仅停止新的开仓信号，同时继续为已开仓位提供保护与移动止损（`trailing-stop`），直到经纪商确认无未平仓位。
-- **撤销下单许可**与**平仓**均为独立且需要手动确认的操作。
-- **内核紧急停止**需要两次确认。控制台确认内核已停止后，内核将停止主动管理持仓，包括移动止损。未平仓位及已在经纪商端挂出的止损和止盈订单会保留。
+- 立即拒绝新的开仓，在经纪商端撤销智能体的挂单，并结束交易循环。如果经纪商尚未确认撤单，控制台会显示警告。
+- **持仓管理也会结束，包括 `trailing-stop`**。未平仓位保留在经纪商端，止损停在最后的价位，止盈保持最后的设置。如需平仓，请使用 MetaTrader 5。
+- 如果内核在 30 秒内没有响应，程序会强制结束其进程。手动订单和其他程序的订单不受影响。
+- 以上行为自 0.30.0 版本起适用。在 0.29.0 和 0.29.1 中，**“停止”** 只停止当前选中的智能体，并继续管理未平仓位；内核另有单独的紧急停止。
 <!-- /showcase:stop -->
 
 ## 核心功能
@@ -51,13 +52,13 @@
 - **使用 ATLAS 验证草稿：**在交易智能体的对话中，请 ATLAS 在工作室中编辑草稿，并用已保存的历史行情验证信号。验证过程会保留当前使用的策略。
 <!-- /showcase:features -->
 
-自 `v0.16.0-alpha` 起的完整版本记录请见 [CHANGELOG.md（EN）](CHANGELOG.md) 与 [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases)。
+自 `v0.16.0-alpha` 起的完整版本记录请见 [CHANGELOG.md（EN）](CHANGELOG.md)。[GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases) 收录截至 `v0.31.0-alpha` 的版本。
 
 ## 已知限制
 
 <!-- showcase:requirements -->
 - **Alpha 阶段：** 产品仍在快速迭代，数据格式、界面和功能可能会调整。
-- **macOS 交易要求：** 需要 MetaQuotes 桌面版 MetaTrader 5，以及 Apple Silicon 机型上的 Rosetta。
+- **macOS 要求：** 需要搭载 Apple Silicon（M1 或更新）的 Mac 和 macOS 14.0 或更高版本。交易还需要 MetaQuotes 桌面版 MetaTrader 5 和 Rosetta。不再支持搭载 Intel 处理器的 Mac。
 - **Replay 并非回测：** Replay 仅统计历史 K 线上的策略信号，不模拟成交、盈亏或收益率。
 - **模拟盘模式：** 应用界面中暂未提供内置模拟盘（Paper Trading）模式。
 - **数据兼容性：** 升级到 `v0.18` 及以上版本后，如需退回 `v0.17.3` 或更早版本，必须恢复升级前创建的备份。

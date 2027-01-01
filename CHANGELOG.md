@@ -1,12 +1,50 @@
 # Changelog
 
-User-facing release history for published Golden Breeze releases since `v0.16.0-alpha` (`stable` channel). Dates reflect public GitHub Releases publication dates.
+User-facing release history for published Golden Breeze releases since `v0.16.0-alpha` (`stable` channel). Dates are publication dates: GitHub Releases up to `v0.31.0-alpha`, the download page from `v0.31.1-alpha`.
 
-Full release packages and checksums are available on [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases).
+Current installers and checksums are on the [official download page](https://golden-breeze.cognitorops.com/en/#download). [GitHub Releases](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases) keeps the notes of versions up to `v0.31.0-alpha` and the packages published there.
+
+## v0.31.3-alpha — 2026-12-30
+
+*Platforms: Windows x64, macOS (Apple Silicon).*
+
+<!-- showcase-release-details -->
+The rules of an FTMO account are checked by the agent's own AI core, so a new agent no longer stops at “provider not connected” while its core is connected. The check also repeats by itself.
+
+[Read the release notes](https://golden-breeze.cognitorops.com/downloads/v0.31.3-alpha/release-notes.html#en).
+<!-- /showcase-release-details -->
+
+## v0.31.2-alpha — 2026-12-30
+
+*Platforms: Windows x64, macOS (Apple Silicon).*
+
+<!-- showcase-release-details -->
+The app opens without waiting for a slow account connection, connected accounts reconnect after a restart, and the macOS update no longer stops at a Keychain question.
+
+[Read the release notes](https://golden-breeze.cognitorops.com/downloads/v0.31.2-alpha/release-notes.html#en).
+<!-- /showcase-release-details -->
+
+## v0.31.1-alpha — 2026-12-23
+
+*Platforms: Windows x64, macOS (Apple Silicon).*
+
+<!-- showcase-release-details -->
+The Windows installer checks that every file was unpacked before the first launch. MetaTrader 5 setup on macOS and FTMO sign-in are more reliable.
+
+[Read the release notes](https://golden-breeze.cognitorops.com/downloads/v0.31.1-alpha/release-notes.html#en).
+<!-- /showcase-release-details -->
+
+## [v0.31.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.31.0-alpha) — 2026-12-21
+
+*Platforms: macOS (Apple Silicon).*
+
+<!-- showcase-release-details -->
+[Read the release notes](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.31.0-alpha).
+<!-- /showcase-release-details -->
 
 ## [v0.30.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.30.0-alpha) — 2026-12-20
 
-*Platforms: macOS (Apple Silicon).*
+*Platforms: Windows x64, macOS (Apple Silicon).*
 
 <!-- showcase-release-details -->
 [Read the release notes](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.30.0-alpha).
@@ -20,14 +58,6 @@ Full release packages and checksums are available on [GitHub Releases](https://g
 [Read the release notes](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.29.1-alpha).
 <!-- /showcase-release-details -->
 
-## [v0.28.2-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.2-alpha) — 2026-12-16
-
-*Platforms: Windows x64, macOS (Apple Silicon), macOS (Intel).*
-
-<!-- showcase-release-details -->
-[Read the release notes](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.2-alpha).
-<!-- /showcase-release-details -->
-
 ## [v0.29.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.29.0-alpha) — 2026-12-16
 
 *Platforms: Windows x64, macOS (Apple Silicon), macOS (Intel).*
@@ -36,21 +66,23 @@ Full release packages and checksums are available on [GitHub Releases](https://g
 [Read the release notes](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.29.0-alpha).
 <!-- /showcase-release-details -->
 
+## [v0.28.2-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.2-alpha) — 2026-12-16
+
+*Platforms: Windows x64, macOS (Apple Silicon), macOS (Intel).*
+
+[Read the release notes](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.2-alpha).
+
 ## [v0.28.1-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.1-alpha) — 2026-12-14
 
 *Platforms: macOS (Apple Silicon), macOS (Intel).*
 
-<!-- showcase-release-details -->
 [Read the release notes](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.1-alpha).
-<!-- /showcase-release-details -->
 
 ## [v0.28.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.0-alpha) — 2026-12-13
 
 *Platforms: Windows x64, macOS (Apple Silicon), macOS (Intel).*
 
-<!-- showcase-release-details -->
 [Read the release notes](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.28.0-alpha).
-<!-- /showcase-release-details -->
 
 ## [v0.27.0-alpha](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/releases/tag/v0.27.0-alpha) — 2026-12-11
 
