@@ -7,7 +7,7 @@ Golden Breeze — платформа для трейдинга, где неск�
 [Установка и первый запуск](./first-start.md) · [История изменений (EN)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/CHANGELOG.md)
 
 <!-- showcase:release-overview -->
-Текущая версия установщика для Windows, Apple Silicon и Intel, её размер и `SHA-256` указаны в [официальном разделе загрузок](https://golden-breeze.cognitorops.com/#download). Версии платформ могут различаться.
+Текущая версия установщика для Windows и Mac с Apple Silicon, её размер и `SHA-256` указаны в [официальном разделе загрузок](https://golden-breeze.cognitorops.com/#download). Версии платформ могут различаться.
 
 ## Доступные возможности
 <!-- /showcase:release-overview -->

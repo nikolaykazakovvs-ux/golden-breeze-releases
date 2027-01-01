@@ -38,7 +38,7 @@ One press of **Stop** in the Control Desk stops every agent of the program, not 
 - New entries are refused at once, the agents' pending entry orders are cancelled at the broker, and the trading loops end. If the broker has not confirmed the cancellation, the Control Desk shows a warning.
 - **Position management ends too, including `trailing-stop`.** Open positions stay at the broker with the stop at its last level and the last take-profit. To close a position, use MetaTrader 5.
 - If the core does not answer within 30 seconds, the app ends its processes by force. Manual orders and orders of other programs are left alone.
-- This applies from version 0.30.0. In 0.29.0 and 0.29.1, including the current macOS Intel installer (0.29.0), **Stop** stops only the selected agent and keeps managing open positions; the core has a separate emergency stop.
+- This applies from version 0.30.0. In 0.29.0 and 0.29.1, **Stop** stops only the selected agent and keeps managing open positions; the core has a separate emergency stop.
 <!-- /showcase:stop -->
 
 ## What It Can Do
@@ -58,7 +58,7 @@ Full release history since `v0.16.0-alpha` is available in [CHANGELOG.md (EN)](C
 
 <!-- showcase:requirements -->
 - **Alpha status:** the product is in active development; data formats, UI, and features may evolve.
-- **macOS trading requirements:** requires desktop MetaTrader 5 from MetaQuotes and Rosetta on Apple Silicon.
+- **macOS requirements:** a Mac with Apple Silicon (M1 or later) and macOS 14.0 or later. Trading also requires desktop MetaTrader 5 from MetaQuotes and Rosetta. Intel Macs are no longer supported.
 - **Replay is not a backtest:** Replay counts strategy signals on historical bars only and does not simulate order fills, profit, or returns.
 - **Paper-trading mode:** a user-facing paper-trading mode is not yet available in the app.
 - **Data compatibility:** after upgrading to `v0.18` or newer, returning to `v0.17.3` or earlier requires restoring a backup made before the update.

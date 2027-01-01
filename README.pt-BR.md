@@ -38,7 +38,7 @@ Um único clique em **«Parar»** no Painel de Controle interrompe todos os agen
 - Novas entradas são recusadas imediatamente, as ordens de entrada pendentes dos agentes são canceladas na corretora e os ciclos de negociação terminam. Se a corretora não confirmar o cancelamento, o Painel de Controle exibe um aviso.
 - **O gerenciamento de posições também termina, incluindo o `trailing-stop`.** As posições abertas permanecem na corretora com o stop no último nível e o último take-profit. Para fechar uma posição, use o MetaTrader 5.
 - Se o núcleo não responder em 30 segundos, o aplicativo encerra seus processos à força. Ordens manuais e de outros programas não são afetadas.
-- Funciona assim a partir da versão 0.30.0. Na 0.29.0 e na 0.29.1, incluindo o instalador atual para macOS Intel (0.29.0), **«Parar»** interrompe apenas o agente selecionado e mantém o gerenciamento das posições abertas; o núcleo tem uma parada de emergência separada.
+- Funciona assim a partir da versão 0.30.0. Na 0.29.0 e na 0.29.1, **«Parar»** interrompe apenas o agente selecionado e mantém o gerenciamento das posições abertas; o núcleo tem uma parada de emergência separada.
 <!-- /showcase:stop -->
 
 ## O que ele faz
@@ -58,7 +58,7 @@ O histórico completo desde `v0.16.0-alpha` está em [CHANGELOG.md (EN)](CHANGEL
 
 <!-- showcase:requirements -->
 - **Status Alpha:** o produto está em desenvolvimento ativo; formatos de dados, interface e recursos podem mudar.
-- **Requisitos do macOS para operar:** exige MetaTrader 5 desktop da MetaQuotes e Rosetta no Apple Silicon.
+- **Requisitos do macOS:** um Mac com Apple Silicon (M1 ou posterior) e macOS 14.0 ou posterior. Para operar, também são necessários o MetaTrader 5 desktop da MetaQuotes e o Rosetta. Macs com processador Intel não são mais compatíveis.
 - **Replay não é backtest:** o Replay conta apenas sinais da estratégia no histórico e não simula execução de ordens, lucro ou retorno.
 - **Modo de negociação em papel:** ainda não está disponível na interface do aplicativo.
 - **Compatibilidade de dados:** após atualizar para `v0.18` ou superior, voltar para `v0.17.3` ou anterior exige restaurar o backup feito antes da atualização.

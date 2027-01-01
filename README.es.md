@@ -38,7 +38,7 @@ Una sola pulsación de **«Detener»** en el Panel de Control detiene a todos lo
 - Las nuevas entradas se rechazan de inmediato, las órdenes de entrada pendientes de los agentes se cancelan en el bróker y los ciclos de trading terminan. Si el bróker no ha confirmado la cancelación, el Panel de Control muestra una advertencia.
 - **La gestión de posiciones también termina, incluido el `trailing-stop`.** Las posiciones abiertas permanecen en el bróker con el stop en su último nivel y el último take-profit. Para cerrar una posición, use MetaTrader 5.
 - Si el núcleo no responde en 30 segundos, la aplicación cierra sus procesos de forma forzada. Las órdenes manuales y las de otros programas no se tocan.
-- Funciona así a partir de la versión 0.30.0. En la 0.29.0 y la 0.29.1, incluido el instalador actual para macOS Intel (0.29.0), **«Detener»** detiene solo al agente seleccionado y mantiene la gestión de las posiciones abiertas; el núcleo tiene una parada de emergencia independiente.
+- Funciona así a partir de la versión 0.30.0. En la 0.29.0 y la 0.29.1, **«Detener»** detiene solo al agente seleccionado y mantiene la gestión de las posiciones abiertas; el núcleo tiene una parada de emergencia independiente.
 <!-- /showcase:stop -->
 
 ## Qué puede hacer
@@ -58,7 +58,7 @@ El historial completo desde `v0.16.0-alpha` está en [CHANGELOG.md (EN)](CHANGEL
 
 <!-- showcase:requirements -->
 - **Estado Alpha:** el producto está en desarrollo activo; los formatos de datos, la interfaz y las funciones pueden cambiar.
-- **Requisitos de macOS para operar:** requiere MetaTrader 5 de escritorio de MetaQuotes y Rosetta en Apple Silicon.
+- **Requisitos de macOS:** un Mac con Apple Silicon (M1 o posterior) y macOS 14.0 o posterior. Para operar también se necesitan MetaTrader 5 de escritorio de MetaQuotes y Rosetta. Los Mac con procesador Intel ya no son compatibles.
 - **Replay no es un backtest:** Replay solo cuenta señales de estrategia sobre historial y no simula ejecución de órdenes, beneficio ni rentabilidad.
 - **Modo de trading en papel:** todavía no está disponible en la interfaz del programa.
 - **Compatibilidad de datos:** tras actualizar a `v0.18` o superior, volver a `v0.17.3` o anteriores requiere restaurar una copia de seguridad hecha antes de actualizar.

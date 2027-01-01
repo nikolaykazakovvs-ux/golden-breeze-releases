@@ -7,7 +7,7 @@ Golden Breeze is a trading platform where multiple AI agents can analyze markets
 [Installation and first start](./first-start.md) · [Changelog (EN)](https://github.com/nikolaykazakovvs-ux/golden-breeze-releases/blob/main/CHANGELOG.md)
 
 <!-- showcase:release-overview -->
-The current installer version for Windows, Apple Silicon, and Intel, with its size and `SHA-256`, is listed in the [official download section](https://golden-breeze.cognitorops.com/en/#download). Versions may differ by platform.
+The current installer version for Windows and Mac with Apple Silicon, with its size and `SHA-256`, is listed in the [official download section](https://golden-breeze.cognitorops.com/en/#download). Versions may differ by platform.
 
 ## Available capabilities
 <!-- /showcase:release-overview -->

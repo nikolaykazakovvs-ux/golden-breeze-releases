@@ -15,12 +15,12 @@ Open the official downloads and choose Windows x64. Verify the SHA-256 against t
 
 ### Install on macOS
 
-Open the official downloads. Choose Apple Silicon for a Mac with an Apple chip, or Intel for a Mac with an Intel processor. macOS 14.0 (Sonoma) or later is required. Verify the SHA-256 against the value published there before opening the image.
+Open the official downloads. Choose macOS. You need a Mac with Apple Silicon (M1 or later) and macOS 14.0 (Sonoma) or later. Intel Macs are no longer supported. Verify the SHA-256 against the value published there before opening the image.
 
 **Installing on macOS**
 
 <!-- showcase:mac-requirements -->
-1. Download the `.dmg` image for your architecture and check its SHA-256 before opening it. The disk image has no code signature.
+1. Download the `.dmg` image and check its SHA-256 before opening it. The disk image has no code signature.
 2. Open the image and copy `Golden Breeze.app` to the Applications folder.
 3. **First launch.** The app uses the project’s own certificate, without Apple Developer ID or notarization. Try opening Golden Breeze and dismiss the warning. In System Settings → Privacy & Security, select Open Anyway next to the Golden Breeze message and confirm.
 4. When you first connect an account, macOS may show a system access prompt — allow it.
@@ -47,7 +47,7 @@ One press of **Stop** in the Control Desk stops every agent of the program, not 
 
 If the core does not answer within 30 seconds, the app ends its processes by force. Manual orders and orders of other programs are left alone.
 
-This applies from version 0.30.0. In 0.29.0 and 0.29.1, including the current macOS Intel installer (0.29.0), **Stop** stops only the selected agent and keeps managing open positions; the core has a separate emergency stop.
+This applies from version 0.30.0. In 0.29.0 and 0.29.1, **Stop** stops only the selected agent and keeps managing open positions; the core has a separate emergency stop.
 <!-- /showcase:stop -->
 
 ## 3. How to update
